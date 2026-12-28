@@ -1,0 +1,2633 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>తెలుగు సంప్రదాయ వ్యాకరణ అధ్యయనం</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Mandali&family=Mallanna&family=Ramabhadra&family=NTR&family=Noto+Serif+Telugu:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--fscale:1;color-scheme:light;
+  --bg:#f3ebdb; --bg-2:#ece1cc;
+  --surface:#fffdf7; --surface-2:#f7f0e1; --surface-3:#efe6d3;
+  --line:rgba(74,52,28,.15); --line-strong:rgba(74,52,28,.30);
+  --ink:#2a2216; --ink-dim:#6b5e4a; --ink-faint:#9a8b72;
+  --accent:#a8401a; --accent-2:#c9662f; --accent-soft:#f6e3d6;
+  --gold:#a97b1f; --gold-soft:#f0e2c2; --leaf:#55713f;
+  --font-display:"Ramabhadra","Instrument Serif",Georgia,serif;
+  --font-body:"IBM Plex Sans","Mallanna",system-ui,sans-serif;
+  --font-tel:"Mandali","Noto Serif Telugu",serif;
+  --font-tel-display:"Ramabhadra","Mandali",serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --r-sm:10px; --r-md:14px; --r-lg:20px;
+  --shadow-1:0 1px 2px rgba(60,42,20,.06),0 6px 18px rgba(60,42,20,.06);
+  --shadow-2:0 2px 6px rgba(60,42,20,.08),0 18px 40px rgba(60,42,20,.10);
+  --ring:0 0 0 3px var(--accent-soft);
+  --ease:cubic-bezier(.22,.75,.25,1);
+}
+/* ---- optional palettes, chosen from the nav ---- */
+:root[data-theme="sepia"]{color-scheme:light;
+  --bg:#f6ecd8;--bg-2:#efe2c6;--surface:#fffaf0;--surface-2:#f7edd9;--surface-3:#efe2c8;
+  --line:rgba(90,64,30,.16);--line-strong:rgba(90,64,30,.32);
+  --ink:#33270f;--ink-dim:#6d5c3c;--ink-faint:#9c8a66;
+  --accent:#8a5a12;--accent-2:#a97218;--accent-soft:#f2e2c2;--gold:#8a5a12;--gold-soft:#f0e0bc}
+:root[data-theme="midnight"]{color-scheme:dark;
+  --bg:#0e1420;--bg-2:#131b2a;--surface:#182131;--surface-2:#1e2940;--surface-3:#243049;
+  --line:rgba(255,255,255,.10);--line-strong:rgba(255,255,255,.22);
+  --ink:#e8eefb;--ink-dim:#a8b6cf;--ink-faint:#7d8ba5;
+  --accent:#5b8cff;--accent-2:#7aa2ff;--accent-soft:#1c2b4d;--gold:#c8a44a;--gold-soft:#2a2410}
+:root[data-theme="forest"]{color-scheme:dark;
+  --bg:#0f1712;--bg-2:#141f18;--surface:#182620;--surface-2:#1e2f27;--surface-3:#25382e;
+  --line:rgba(255,255,255,.10);--line-strong:rgba(255,255,255,.22);
+  --ink:#e6f0e8;--ink-dim:#a6bda9;--ink-faint:#7b9481;
+  --accent:#4fae72;--accent-2:#6cc48c;--accent-soft:#1b3326;--gold:#cbb45f;--gold-soft:#2a2a14}
+:root[data-theme="plum"]{color-scheme:dark;
+  --bg:#160f1c;--bg-2:#1d1426;--surface:#221830;--surface-2:#2a1e3b;--surface-3:#332447;
+  --line:rgba(255,255,255,.10);--line-strong:rgba(255,255,255,.22);
+  --ink:#f0e8f8;--ink-dim:#bfaed4;--ink-faint:#9482ab;
+  --accent:#b06cf0;--accent-2:#c48cff;--accent-soft:#2c1c40;--gold:#d9b45f;--gold-soft:#2d2413}
+:root[data-theme="slate"]{color-scheme:light;
+  --bg:#eef0f2;--bg-2:#e5e8ec;--surface:#ffffff;--surface-2:#f4f6f8;--surface-3:#e9ecef;
+  --line:rgba(30,40,55,.14);--line-strong:rgba(30,40,55,.28);
+  --ink:#1c232c;--ink-dim:#55606d;--ink-faint:#8b95a1;
+  --accent:#2f5d8a;--accent-2:#3f77ad;--accent-soft:#dde8f3;--gold:#8a6a1f;--gold-soft:#f0e6c8}
+:root[data-theme="contrast"]{color-scheme:light;
+  --bg:#ffffff;--bg-2:#f2f2f2;--surface:#ffffff;--surface-2:#f7f7f7;--surface-3:#ededed;
+  --line:rgba(0,0,0,.35);--line-strong:rgba(0,0,0,.60);
+  --ink:#000000;--ink-dim:#1a1a1a;--ink-faint:#3d3d3d;
+  --accent:#000000;--accent-2:#333333;--accent-soft:#e6e6e6;--gold:#4a3a00;--gold-soft:#efe9d2}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#15110b; --bg-2:#1b150d;
+  --surface:#211a12; --surface-2:#2a2218; --surface-3:#332a1d;
+  --line:rgba(255,236,208,.11); --line-strong:rgba(255,236,208,.24);
+  --ink:#efe3cf; --ink-dim:#b3a58c; --ink-faint:#857859;
+  --accent:#e28a52; --accent-2:#f0a56f; --accent-soft:#3a2519;
+  --gold:#d8ac5f; --gold-soft:#33280f; --leaf:#9bb884;
+  --shadow-1:0 1px 2px rgba(0,0,0,.35),0 8px 22px rgba(0,0,0,.35);
+  --shadow-2:0 2px 8px rgba(0,0,0,.40),0 20px 44px rgba(0,0,0,.45);
+  --ring:0 0 0 3px rgba(226,138,82,.28);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{overscroll-behavior:none;overflow-x:hidden;max-width:100%}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;position:fixed;inset:0;overflow:hidden;
+  background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(120% 80% at 8% -12%, color-mix(in srgb,var(--accent) 13%, transparent), transparent 55%),
+    radial-gradient(90% 60% at 102% 0%, color-mix(in srgb,var(--gold) 11%, transparent), transparent 52%)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- header ---------- */
+.top{position:relative;z-index:2;display:flex;gap:16px;align-items:center;flex-wrap:wrap;
+  padding:calc(12px + env(safe-area-inset-top)) calc(18px + env(safe-area-inset-right)) 12px calc(18px + env(safe-area-inset-left));
+  background:
+    radial-gradient(150% 240% at 1% -30%, color-mix(in srgb,var(--accent) 30%, transparent), transparent 62%),
+    radial-gradient(130% 220% at 100% -22%, color-mix(in srgb,var(--gold) 30%, transparent), transparent 60%),
+    linear-gradient(180deg, color-mix(in srgb,var(--surface-2) 94%, var(--bg)), var(--bg));
+  border-bottom:1px solid var(--line)}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;
+  background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--gold) 55%, transparent),color-mix(in srgb,var(--accent) 68%, transparent),color-mix(in srgb,var(--gold) 55%, transparent),transparent)}
+.brand{display:flex;gap:13px;align-items:center}
+.logo{height:44px;width:auto;display:block}
+:root[data-theme="dark"] .logo{background:#efe6d3;border-radius:10px;padding:4px 7px;box-sizing:content-box;box-shadow:var(--shadow-1)}
+.brand-txt h1{margin:0;font-family:var(--font-tel-display);font-size:19px;font-weight:600;letter-spacing:.1px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand,.brand-txt{min-width:0}
+.foot{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:center;
+  padding:9px calc(16px + env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+  border-top:1px solid var(--line);background:var(--bg);color:var(--ink-faint);font-size:11.5px;font-family:var(--font-mono);text-align:center}
+.foot .tel{font-family:var(--font-tel);color:var(--ink-dim)}
+.foot .sep{color:var(--gold)}
+@media (max-width:700px){.foot{font-size:11px;gap:2px 8px}}
+.right{margin-left:auto;display:flex;gap:10px;align-items:center;flex:none}
+#themebtn{font-size:15px;line-height:1;padding:9px 12px}
+.btn{font-family:var(--font-body);font-size:13px;font-weight:500;padding:9px 15px;border-radius:var(--r-sm);
+  border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer;
+  transition:transform .14s var(--ease),background .18s,border-color .18s,box-shadow .18s}
+.btn:hover{background:var(--surface-2);border-color:var(--accent);box-shadow:var(--shadow-1)}
+.btn:active{transform:translateY(1px) scale(.985)}
+.btn.primary{background:linear-gradient(180deg,var(--accent-2),var(--accent));color:#fff;border-color:transparent;
+  box-shadow:0 6px 16px color-mix(in srgb,var(--accent) 30%, transparent)}
+.btn.primary:hover{filter:brightness(1.04)}
+.btn:disabled{opacity:.5;cursor:not-allowed;box-shadow:none}
+#clear{font-family:var(--font-body);font-size:13px;font-weight:600;padding:8px 16px;border-radius:999px;
+  background:var(--surface-2);color:var(--ink-dim);border:1px solid var(--line);box-shadow:none}
+#clear:hover{background:var(--surface);border-color:var(--accent);color:var(--ink);box-shadow:none}
+:focus-visible{outline:none;box-shadow:var(--ring)}
+
+/* ---------- connect card ---------- */
+.wrap{max-width:620px;margin:7vh auto;padding:0 22px;width:100%}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;
+  box-shadow:var(--shadow-2);position:relative;overflow:hidden;animation:rise .5s var(--ease) both}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;
+  background:linear-gradient(90deg,var(--gold),var(--accent),var(--gold))}
+.card h2{margin:0 0 4px;font-family:var(--font-tel-display);font-size:23px}
+.card .sub{color:var(--ink-dim);font-size:13.5px;margin:0 0 18px}
+label{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-faint);margin:14px 0 6px}
+.card input{width:100%;padding:10px 12px;border-radius:var(--r-sm);border:1px solid var(--line-strong);
+  background:var(--surface-2);color:var(--ink);font-family:var(--font-mono);font-size:13px;outline:none;
+  transition:border-color .18s,box-shadow .18s}
+.card input:focus{border-color:var(--accent);box-shadow:var(--ring)}
+.row{display:flex;gap:10px;align-items:center;margin-top:20px;flex-wrap:wrap}
+.card .remember{margin:0;display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0;
+  font-family:var(--font-body);font-size:13px;color:var(--ink-dim);cursor:pointer}
+.card .remember input{width:auto;padding:0}
+.msg{font-size:13px;font-family:var(--font-mono);margin-top:12px;min-height:18px}
+.msg.err{color:#c0392b}.msg.ok{color:var(--leaf)}
+.note-sm{font-size:12.5px;color:var(--ink-dim);margin-top:18px;padding-top:14px;border-top:1px solid var(--line);line-height:1.6}
+.note-sm code{font-family:var(--font-mono);font-size:12px;background:var(--surface-2);padding:1px 5px;border-radius:5px;border:1px solid var(--line)}
+
+/* ---------- chat ---------- */
+.chat{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;position:relative;z-index:1;scroll-behavior:smooth;
+  padding:20px calc(16px + env(safe-area-inset-right)) 12px calc(16px + env(safe-area-inset-left))}
+.chat::-webkit-scrollbar{width:11px}
+.chat::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--ink) 20%, transparent);border-radius:20px;
+  border:3px solid transparent;background-clip:content-box}
+.chat::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb,var(--ink) 32%, transparent);background-clip:content-box}
+.thread{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.turn{display:flex;gap:12px;align-items:flex-start;animation:rise .45s var(--ease) both}
+.turn.user{flex-direction:row-reverse}
+.av{width:42px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;font-size:10.5px;line-height:1;
+  font-family:var(--font-tel);position:relative;letter-spacing:-.02em}
+.av.u{background:var(--surface-2);border:1px solid var(--line);color:var(--ink-dim)}
+.av.a{background:linear-gradient(180deg,var(--accent-2),var(--accent));color:#fff;
+  box-shadow:0 4px 12px color-mix(in srgb,var(--accent) 30%, transparent)}
+.av.a.thinking::after{content:"";position:absolute;inset:-3px;border-radius:12px;border:2px solid var(--accent);animation:pulse 1.5s infinite}
+.bub{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px 23px;
+  box-shadow:var(--shadow-1);max-width:min(720px,88%);position:relative}
+.turn.assistant .bub{border-left:4px solid color-mix(in srgb,var(--accent) 62%, transparent)}
+.turn.user .bub{background:linear-gradient(180deg,var(--accent-soft),color-mix(in srgb,var(--accent-soft) 72%, var(--surface)));border-color:transparent}
+.bub p{margin:0 0 13px;font-family:var(--font-tel);font-size:calc(clamp(15.5px,1.05vw + 12px,17.5px) * var(--fscale));line-height:1.9;overflow-wrap:break-word}
+.bub > :last-child{margin-bottom:0}
+.bub .hd{font-family:var(--font-tel-display);font-weight:700;color:var(--accent);margin:24px 0 11px;line-height:1.5;
+  position:relative;padding-left:17px}
+.bub .hd::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:2px;
+  background:var(--gold);transform:rotate(45deg)}
+.bub .hd.h1,.bub .hd.h2{padding-bottom:7px;border-bottom:1px solid color-mix(in srgb,var(--accent) 24%, transparent)}
+.bub .hd.h1{font-size:22px}.bub .hd.h2{font-size:19.5px}.bub .hd.h3{font-size:17.5px}
+.bub .sutra{margin:22px 0;padding:19px 24px;text-align:center;background:var(--surface-2);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  font-family:var(--font-tel-display);font-weight:600;font-size:19.5px;line-height:2.05;position:relative}
+.bub .sutra::before,.bub .sutra::after{content:"\0965";position:absolute;left:50%;transform:translateX(-50%);color:var(--gold);font-size:12px;line-height:1;background:var(--surface);padding:0 8px}
+.bub .sutra::before{top:-8px}
+.bub .sutra::after{bottom:-8px}
+.bub .sutraline{margin:20px 0;padding:16px 20px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
+.bub .sutraline .sutra-txt{font-family:var(--font-tel);font-size:19px;font-weight:400;color:#1d4ed8;line-height:1.9}
+.bub .sutraline .sutra-ref{display:block;margin-top:7px;text-align:right;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.02em;color:var(--ink-dim)}
+/* రూపసాధన ప్రక్రియ — a derivation as a centred flowchart.
+   Each step is a card: a numbered badge marks it, an arrow links it to the next,
+   and the resulting form sits beneath the rule in the result colour. */
+.bub .rupastep{position:relative;margin:0 auto 26px;max-width:660px;padding:16px 22px 15px;text-align:center;
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));border:1px solid var(--line);
+  border-radius:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.bub .rupastep.base{background:linear-gradient(180deg,var(--surface-2),var(--surface-2));border-style:dashed}
+.bub .rupastep .rp-num{position:absolute;left:-11px;top:-11px;width:24px;height:24px;border-radius:50%;
+  background:#1d4ed8;color:#fff;font:600 12px/24px var(--font-mono);text-align:center;
+  box-shadow:0 0 0 3px var(--surface)}
+.bub .rupastep.base .rp-num{background:var(--ink-dim)}
+.bub .rupastep .rp-num.sym{font-size:13px}
+/* the arrow down to the next step */
+.bub .rupastep:after{content:'▼';position:absolute;left:50%;transform:translateX(-50%);bottom:-21px;
+  font-size:12px;line-height:1;color:#1d4ed8;opacity:.65}
+.bub .rupastep:last-child{margin-bottom:0}
+.bub .rupastep:last-child:after{content:''}
+.bub .rupastep .rp-rule{font-family:var(--font-tel);font-size:16.5px;line-height:1.85;color:var(--ink)}
+.bub .rupastep .rp-rule .rp-ref{display:block;margin-top:5px;font-family:var(--font-mono);font-size:11.5px;
+  letter-spacing:.02em;color:var(--ink-dim)}
+.bub .rupastep .rp-out{margin-top:11px;padding-top:10px;border-top:1px dashed var(--line);
+  font-family:var(--font-tel);font-size:18.5px;color:#1d4ed8}
+.bub .rupastep .rp-out:before{content:'→  ';opacity:.6}
+.bub .rupastep:last-child .rp-out{font-weight:600}
+:root[data-theme="dark"] .bub .rupastep .rp-out{color:#8ab4ff}
+:root[data-theme="dark"] .bub .rupastep .rp-num{background:#8ab4ff;color:#0b1220}
+:root[data-theme="dark"] .bub .rupastep:after{color:#8ab4ff}
+:root[data-theme="dark"] .bub .rupastep.base .rp-num{background:var(--ink-dim);color:#fff}
+
+:root[data-theme="dark"] .bub .sutraline .sutra-txt{color:#8ab4ff}
+.bub ul,.bub ol{margin:8px 0 12px;padding-left:24px}
+.bub li{margin:7px 0;font-family:var(--font-tel);font-size:17.5px;line-height:1.85}
+.bub li>ul,.bub li>ol{margin:4px 0;padding-left:20px}
+.bub strong{color:var(--accent);font-weight:700}
+.bub code{font-family:var(--font-mono);font-size:.9em;background:var(--surface-2);padding:1px 6px;border-radius:5px;border:1px solid var(--line)}
+.loading{display:flex;gap:6px;align-items:center;color:var(--ink-dim);font-family:var(--font-mono);font-size:12px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:b 1.2s infinite ease-in-out}
+.dot:nth-child(2){animation-delay:.15s}.dot:nth-child(3){animation-delay:.3s}
+
+/* ---------- welcome ---------- */
+.empty{margin:auto;text-align:center;color:var(--ink-dim);max-width:640px;padding:36px 0;animation:rise .55s var(--ease) both}
+.empty .om{font-family:var(--font-tel-display);color:var(--gold);font-size:24px;opacity:.75;margin-bottom:8px;letter-spacing:.3em}
+.empty h2{font-family:var(--font-tel-display);color:var(--ink);font-size:23px;margin:0 0 8px;line-height:1.5}
+.empty p{margin:0 auto;max-width:480px;font-family:var(--font-tel);font-size:14.5px}
+.eg{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.eg button{font-family:var(--font-tel);font-size:12.5px;padding:10px 15px;border-radius:16px;border:1px solid var(--line-strong);
+  background:var(--surface);color:var(--ink);cursor:pointer;text-align:left;max-width:100%;
+  transition:transform .16s var(--ease),border-color .18s,background .18s,box-shadow .18s;animation:chipIn .5s var(--ease) both}
+.eg button:hover{background:var(--surface-2);border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow-1)}
+.eg button:active{transform:translateY(0) scale(.98)}
+
+/* ---------- composer ---------- */
+.composer{position:relative;z-index:2;border-top:1px solid var(--line);
+  background:linear-gradient(0deg,var(--bg),color-mix(in srgb,var(--bg) 82%, transparent));
+  -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
+  padding:12px calc(14px + env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left))}
+.composer .in{max-width:840px;margin:0 auto;display:flex;gap:10px;align-items:flex-end}
+.composer textarea{flex:1;resize:none;min-height:48px;max-height:170px;padding:13px 16px;border-radius:var(--r-md);
+  border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);font-family:var(--font-tel);
+  font-size:16px;outline:none;line-height:1.5;transition:border-color .18s,box-shadow .18s}
+.composer textarea:focus{border-color:var(--accent);box-shadow:var(--ring)}
+#send{width:48px;height:48px;flex:none;border-radius:var(--r-md);display:grid;place-items:center;padding:0}
+#send svg{width:20px;height:20px}
+
+/* ---------- motion ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes chipIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes b{0%,80%,100%{opacity:.25;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+@keyframes pulse{0%{opacity:.55;transform:scale(1)}70%{opacity:0;transform:scale(1.18)}100%{opacity:0;transform:scale(1.18)}}
+
+@media (max-width:700px){
+  .bub{max-width:92%;padding:16px 20px;border-radius:16px}.empty h2{font-size:20px}
+  .top{flex-wrap:nowrap;gap:10px;padding-left:calc(12px + env(safe-area-inset-left));padding-right:calc(12px + env(safe-area-inset-right))}
+  .brand{gap:10px}.brand-txt h1{font-size:15px}
+  .logo{height:34px}
+  #clear{padding:7px 13px;font-size:12px}
+}
+@media (max-width:400px){.brand-txt h1{font-size:13.5px}.logo{height:30px}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+}
+
+/* ---------- tools row ---------- */
+.tools{position:relative;z-index:2;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none;padding:10px calc(12px + env(safe-area-inset-right)) 10px calc(12px + env(safe-area-inset-left));border-bottom:1px solid var(--line);background:var(--bg)}
+.tools::-webkit-scrollbar{display:none}
+.tool{flex:none;font-family:var(--font-tel);font-size:14px;font-weight:600;letter-spacing:.01em;line-height:1;padding:11px 20px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer;white-space:nowrap;box-shadow:var(--shadow-1);transition:transform .16s var(--ease),background .18s,border-color .18s,box-shadow .18s,color .18s}
+.tool:hover{background:var(--surface-2);border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow-2)}
+.tool:active{transform:translateY(0) scale(.98)}
+.tool.on{background:linear-gradient(180deg,var(--accent-2),var(--accent));color:#fff;border-color:transparent;box-shadow:0 6px 18px color-mix(in srgb,var(--accent) 34%, transparent)}
+@media (max-width:700px){.tool{font-size:12.5px;padding:10px 15px}}
+.tool:active{transform:translateY(1px) scale(.98)}
+.gate{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);padding:24px}
+.gate-card{max-width:420px;width:100%;background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--r-lg);box-shadow:var(--shadow-2);padding:34px 30px;text-align:center}
+.gate-logo{width:86px;height:86px;object-fit:contain;margin:0 auto 14px;display:block}
+.gate-card h2{font-family:var(--font-tel-display);font-size:19px;color:var(--ink);margin:0 0 8px}
+.gate-card p{font-family:var(--font-tel);font-size:14.5px;color:var(--ink-dim);margin:0 0 20px}
+.gate-btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-tel);font-size:15px;font-weight:600;padding:12px 22px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface-2);color:var(--ink);cursor:pointer}
+.gate-btn:hover{border-color:var(--accent);box-shadow:var(--shadow-1)}
+.gate-btn:disabled{opacity:.6;cursor:default}
+.gate-err{font-family:var(--font-tel);font-size:13px;color:#c0392b;margin:14px 0 0;min-height:18px}
+.dash-wrap{overflow-x:auto;margin:6px 0 10px}
+.dash{border-collapse:collapse;font-family:var(--font-tel);font-size:calc(15.5px * var(--fscale))}
+.dash th,.dash td{border:1px solid var(--line);padding:7px 12px;text-align:center}
+.dash thead th{font-family:var(--font-tel-display);color:var(--gold);font-weight:600}
+.dash tbody th{text-align:left;color:var(--ink);font-weight:600;white-space:nowrap}
+.dash input{width:18px;height:18px;accent-color:var(--accent);cursor:pointer}
+.dash-note{font-family:var(--font-tel);font-size:13px;color:var(--ink-faint);min-height:18px}
+.landing-cta{display:flex;justify-content:center;padding:6px 20px 28px}
+.landing-cta .btn{font-size:15.5px;padding:13px 26px}
+.who{display:flex;align-items:center;gap:9px;margin-left:4px}
+.who-pic{width:32px;height:32px;border-radius:50%;object-fit:cover;border:1px solid var(--line-strong);background:var(--surface-2)}
+.who-name{font-family:var(--font-tel);font-size:13.5px;color:var(--ink);max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.navtools{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+.themepop{position:fixed;z-index:95;background:var(--surface);border:1px solid var(--line-strong);border-radius:14px;box-shadow:var(--shadow-2);padding:8px;display:flex;flex-direction:column;gap:2px;min-width:200px;max-height:min(70vh,420px);overflow-y:auto;max-width:calc(100vw - 20px)}
+.thm{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;padding:8px 10px;border-radius:9px;cursor:pointer;font-family:var(--font-tel);font-size:13.5px;color:var(--ink)}
+.thm:hover{background:var(--surface-2)}
+.thm.on{background:var(--accent-soft)}
+.thm .sw{width:20px;height:20px;border-radius:6px;border:1px solid var(--line-strong);flex:none}
+.thm .tick{margin-left:auto;color:var(--accent);font-size:12px}
+.fsbtn{font-family:var(--font-tel-display);font-size:13px;line-height:1;padding:7px 9px;border-radius:9px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer}
+/* ---- right-hand side panel (mobile-first navigation) ---- */
+.navtoggle{display:flex;flex-direction:column;justify-content:center;gap:4px;width:40px;height:36px;
+  padding:0 10px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);cursor:pointer}
+.navtoggle span{display:block;height:2px;border-radius:2px;background:var(--ink);transition:.18s}
+.navtoggle.on span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.navtoggle.on span:nth-child(2){opacity:0}
+.navtoggle.on span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.sidebackdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.38);z-index:70}
+.sidebackdrop.on{display:block}
+.sidepanel{position:fixed;top:0;right:0;height:100dvh;width:288px;max-width:86vw;z-index:71;
+  background:var(--surface);border-left:1px solid var(--line-strong);
+  box-shadow:-10px 0 30px rgba(0,0,0,.16);display:flex;flex-direction:column;
+  transform:translateX(100%);transition:transform .22s ease;visibility:hidden}
+.sidepanel.on{transform:translateX(0);visibility:visible}
+.sp-head{display:flex;align-items:center;gap:9px;padding:16px 14px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.sp-head .who{display:flex;align-items:center;gap:9px;min-width:0;flex:1}
+.sp-head .who-name{max-width:none;font-size:14px;font-weight:600}
+.sp-close{margin-left:auto;border:none;background:transparent;font-size:17px;line-height:1;
+  color:var(--ink-dim);cursor:pointer;padding:4px 6px;border-radius:8px}
+.sp-close:hover{background:var(--surface-2);color:var(--ink)}
+.sp-body{padding:10px;overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:6px}
+.sp-nav{display:flex!important;flex-direction:column;gap:4px;border:none;padding:0;margin:0;background:transparent}
+.sp-nav .tool{width:100%;text-align:left;justify-content:flex-start;padding:11px 13px;border-radius:10px;font-size:14.5px}
+.sp-nav .tool.on{background:var(--accent);color:#fff}
+.sp-nav .navtools{display:flex!important;flex-wrap:wrap;gap:7px;margin:10px 0 0;padding-top:11px;
+  border-top:1px solid var(--line);justify-content:flex-start}
+.sp-foot{padding:12px 14px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.sp-logout{width:100%;padding:11px;border-radius:10px;border:1px solid var(--line-strong);
+  background:var(--surface-2);color:#c0392b;font-family:var(--font-tel);font-size:14px;font-weight:600;cursor:pointer}
+.sp-logout:hover{border-color:#c0392b}
+.chatbar{gap:8px}
+.page-hd .clearbadge{flex:none;margin-left:2px}
+@media (max-width:520px){ .page-hd .clearbadge{font-size:11.5px;padding:7px 10px} .page-hd h2{font-size:15px} }
+.clearbadge{font-family:var(--font-tel);font-size:12.5px;line-height:1;padding:8px 13px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-dim);cursor:pointer}
+.clearbadge:hover{border-color:#c0392b;color:#c0392b}
+.clearbadge:disabled{opacity:.5;cursor:default}
+.navhelp{display:inline-flex;align-items:center;gap:5px;font-family:var(--font-tel);font-size:12.5px;line-height:1;padding:7px 11px;border-radius:9px;border:1px solid var(--line-strong);background:var(--surface);color:var(--accent);cursor:pointer;text-decoration:none;font-weight:600}
+.navhelp:hover{border-color:var(--accent)}
+.navhelp .nh-ic{font-size:13.5px;line-height:1}
+@media (max-width:520px){ .navhelp .nh-tx{display:none} .navhelp{padding:7px 9px} }
+.fsbtn:hover{border-color:var(--accent)}
+.fsbtn:disabled{opacity:.4;cursor:default}
+.quota{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em;color:var(--ink-dim);background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.quota.full{color:#c0392b;border-color:color-mix(in srgb,#c0392b 40%,transparent)}
+@media (max-width:700px){
+  .who-name{display:none}
+  .quota{font-size:11px;padding:2px 8px}
+  .turn{gap:8px}
+  .bub{max-width:96%;padding:14px 15px;border-radius:14px}
+  .bub p{font-size:calc(clamp(14.5px,3.9vw,16.5px) * var(--fscale));line-height:1.82;margin-bottom:11px}
+  #app{overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .chat>.thread{padding:14px 0 4px}
+  .landing-cta{padding:2px 16px calc(22px + env(safe-area-inset-bottom))}
+  .landing-cta .btn{font-size:14.5px;padding:12px 20px}
+  .vwrap{gap:10px}
+  .vbox{font-size:12.5px;line-height:1.8}
+  .page{top:var(--hdr,56px)}
+  .page-body{padding:18px calc(14px + env(safe-area-inset-right)) calc(26px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left))}
+  .page-body.chatpage{padding:0}
+  .page-body .composer{padding:10px calc(12px + env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left))}
+}
+.u-cell{display:flex;align-items:center;gap:9px;text-align:left;min-width:190px}
+.u-pic{width:30px;height:30px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:var(--surface-2);flex:none}
+.u-mail{font-size:12.5px;color:var(--ink-dim);word-break:break-all}
+.dash select{font-family:var(--font-tel);font-size:13px;padding:5px 8px;border-radius:8px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer}
+.dash .sect{font-family:var(--font-tel-display);font-size:15px;color:var(--ink);margin:22px 0 6px}
+.invite-form{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:4px 0 8px}
+.invite-form input{font-family:var(--font-tel);font-size:13.5px;padding:8px 12px;border-radius:9px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);min-width:230px}
+.invite-form select{font-family:var(--font-tel);font-size:13.5px;padding:8px 10px;border-radius:9px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer}
+.page{position:fixed;top:var(--hdr,64px);left:0;right:0;bottom:0;z-index:30;background:var(--bg);display:flex;flex-direction:column}
+.page-hd{display:flex;align-items:center;gap:12px;padding:calc(11px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) 11px calc(14px + env(safe-area-inset-left));border-bottom:1px solid var(--line);background:var(--bg)}
+.page-hd h2{margin:0;font-family:var(--font-tel-display);font-size:17px}
+.pback{flex:none;font-family:var(--font-tel);font-size:12.5px;line-height:1;padding:9px 15px;border-radius:10px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:var(--shadow-1);transition:background .16s,border-color .16s,color .16s,box-shadow .16s,transform .16s var(--ease)}
+.pback:hover{background:var(--surface-2);border-color:var(--accent);color:var(--accent);box-shadow:var(--shadow-2)}
+.pback:active{transform:translateY(1px)}
+.pback[disabled]{opacity:.3;cursor:default;pointer-events:none;box-shadow:none}
+@media (min-width:760px){
+  .page-body>*{max-width:720px;margin-left:auto;margin-right:auto}
+  .page .sh-sub{font-size:15px}
+  .page-body{padding-top:38px;padding-bottom:64px}
+  .page-hd{padding-left:max(14px,calc((100vw - 720px)/2));padding-right:max(14px,calc((100vw - 720px)/2))}
+}
+.gt-pages button{min-width:44px}
+.gt-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;margin-top:0;margin-bottom:20px;padding:0 0 18px;border-bottom:1px solid var(--line)}
+.gt-bar>.pback{justify-self:start}
+.gt-tools{grid-column:2;justify-self:center;display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);box-shadow:var(--shadow-1)}
+.gt-tools .pback{width:34px;height:34px;padding:0;display:grid;place-items:center;border:1px solid transparent;border-radius:999px;background:none;box-shadow:none;font-size:15px;line-height:1;color:var(--ink-dim)}
+.gt-tools .pback:hover{background:var(--surface-2);color:var(--accent);border-color:transparent;box-shadow:none}
+.gt-tools .pback:active{transform:none}
+.gt-count{font-family:var(--font-mono);font-size:12px;color:var(--ink-dim);padding:0 12px;min-width:96px;text-align:center;letter-spacing:.02em}
+.gt-head{font-family:var(--font-tel-display);font-weight:600;font-size:17.5px;color:var(--accent);text-align:center;letter-spacing:.015em;margin-top:0;margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.gt-body{font-family:var(--font-tel);font-size:calc(19px * var(--fscale));line-height:1.95;color:var(--ink);text-align:justify;text-justify:inter-word;margin-top:0;margin-bottom:0}
+.gt-b{margin:0 0 3px;text-indent:1.6em;white-space:pre-wrap}
+.gt-h{font-family:var(--font-tel-display);font-weight:600;font-size:17px;color:var(--accent);text-align:center;text-indent:0;margin:22px 0 10px;white-space:pre-wrap}
+.gt-quote{text-indent:0;margin:7px 0;padding:13px 17px;background:var(--surface-2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.gt-quote + .gt-quote{margin-top:0}
+.gt-sutra{color:#1d4ed8;font-weight:400;text-align:center;border-left-color:#1d4ed8}
+.gt-num{font-family:var(--font-mono);font-size:12px;color:var(--ink-dim);vertical-align:super}
+.sb-sutra{position:relative;text-indent:0;margin:24px 0 13px;padding:20px 54px;background:var(--surface-2);border:1px solid var(--line-strong);border-radius:14px;text-align:center;box-shadow:0 1px 2px rgba(28,22,12,.04),0 10px 26px -18px color-mix(in srgb,var(--accent) 55%,transparent)}
+.sb-sutra::before{content:"";position:absolute;left:16px;right:16px;top:0;height:2px;border-radius:0 0 2px 2px;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent) 55%,transparent),transparent)}
+.sb-sutra .sb-txt{font-family:var(--font-tel);font-size:calc(19.5px * var(--fscale));color:#1d4ed8;line-height:1.9;letter-spacing:.004em}
+.sb-num{position:absolute;top:10px;right:12px;font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 26%,transparent);border-radius:999px;padding:3px 9px;line-height:1.4}
+:root[data-theme="dark"] .sb-sutra{background:color-mix(in srgb,var(--accent) 7%,var(--surface-2));box-shadow:0 1px 2px rgba(0,0,0,.25),0 12px 30px -20px color-mix(in srgb,var(--accent) 70%,transparent)}
+.sb-exs{margin:0 0 18px;padding:0 0 0 20px;font-size:calc(18.5px * var(--fscale))}
+.sb-tblwrap{overflow-x:auto;margin:8px 0 10px;border:1px solid var(--line);border-radius:10px}
+.sb-tbl{width:100%;border-collapse:collapse;font-family:var(--font-tel);font-size:15px;background:var(--surface)}
+.sb-tbl th{font-family:var(--font-tel-display);font-weight:600;font-size:13px;color:var(--accent);text-align:left;padding:7px 10px;border-bottom:1.5px solid var(--line-strong);background:var(--surface-2);white-space:nowrap}
+.sb-tbl td{padding:5px 10px;vertical-align:top;line-height:1.75;border-bottom:1px solid var(--line)}
+.sb-tbl tbody tr:last-child td{border-bottom:none}
+.sb-tbl tbody tr:nth-child(even){background:var(--surface-2)}
+.sb-tbl td:first-child{color:var(--ink);font-weight:500}
+.sb-tbl td:not(:first-child){color:var(--accent)}
+.sb-ex{font-family:var(--font-tel);font-size:16px;line-height:1.85;text-indent:0;margin:4px 0}
+.sb-exnote{font-family:var(--font-tel);font-size:15.5px;color:var(--ink-dim);line-height:1.8;margin:3px 0}
+:root[data-theme="dark"] .sb-sutra .sb-txt{color:#8ab4ff}
+.gt-pager{display:flex;justify-content:space-between;gap:12px;margin-top:32px;margin-bottom:4px;padding-top:22px;border-top:1px solid var(--line)}
+.gt-pager .pback{font-size:13.5px;padding:11px 20px;border-radius:11px}
+.gt-chaps{display:flex;justify-content:space-between;align-items:stretch;gap:12px;margin-top:18px;margin-bottom:6px;flex-wrap:wrap}
+.chapbadge{display:flex;flex-direction:column;gap:4px;text-align:left;max-width:48%;font-family:var(--font-tel);padding:12px 18px;border-radius:12px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:var(--shadow-1);transition:transform .16s var(--ease),border-color .18s,box-shadow .18s,background .18s}
+.chapbadge.next{margin-left:auto;text-align:right;align-items:flex-end}
+.chapbadge:hover{background:var(--surface-2);border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow-2)}
+.chapbadge:active{transform:translateY(0) scale(.99)}
+.chapbadge .cb-dir{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+.chapbadge .cb-name{font-size:14.5px;font-weight:600;color:var(--accent);line-height:1.35}
+/* ---------- sutra audio (clips the scholar records) ---------- */
+.sb-play{position:absolute;top:9px;left:11px;width:30px;height:30px;display:none;place-items:center;padding:0;
+  border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink-dim);cursor:pointer;
+  transition:background .16s,border-color .16s,color .16s,transform .14s var(--ease)}
+.sb-play:hover{background:var(--surface-2);border-color:var(--accent);color:var(--accent)}
+.sb-play:active{transform:scale(.94)}
+.sb-play.on{background:var(--accent);border-color:transparent;color:#fff}
+.sb-play svg{width:15px;height:15px;display:block;margin-left:1px}
+.sb-play.on svg{margin-left:0}
+.gt-bar>.gt-play{justify-self:end;font-size:12.5px}
+:root[data-theme="dark"] .sb-play{background:var(--surface-2)}
+:root[data-theme="dark"] .gt-sutra{color:#8ab4ff}
+.page-body{flex:1;overflow-y:auto;padding:24px calc(18px + env(safe-area-inset-right)) calc(38px + env(safe-area-inset-bottom)) calc(18px + env(safe-area-inset-left))}
+.page-body.chatpage{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.page-body .chat{display:flex;flex-direction:column;flex:1;min-height:0}
+.page-body .chat .thread{flex:1;overflow-y:auto;justify-content:flex-start;padding:24px 0 6px;width:100%}
+/* A slim, quiet scrollbar everywhere the app scrolls, so the default
+   arrowed one never shows. */
+.page-body .chat .thread,.page-body,.gt-body,.page-wrap,.dash-wrap{
+  scrollbar-width:thin;
+  scrollbar-color:color-mix(in srgb,var(--ink) 20%,transparent) transparent}
+.page-body .chat .thread::-webkit-scrollbar,.page-body::-webkit-scrollbar,
+.gt-body::-webkit-scrollbar,.page-wrap::-webkit-scrollbar,.dash-wrap::-webkit-scrollbar{width:8px;height:8px}
+.page-body .chat .thread::-webkit-scrollbar-track,.page-body::-webkit-scrollbar-track,
+.gt-body::-webkit-scrollbar-track,.page-wrap::-webkit-scrollbar-track,.dash-wrap::-webkit-scrollbar-track{background:transparent}
+.page-body .chat .thread::-webkit-scrollbar-thumb,.page-body::-webkit-scrollbar-thumb,
+.gt-body::-webkit-scrollbar-thumb,.page-wrap::-webkit-scrollbar-thumb,.dash-wrap::-webkit-scrollbar-thumb{
+  background:color-mix(in srgb,var(--ink) 18%,transparent);border-radius:99px;border:2px solid transparent;background-clip:content-box}
+.page-body .chat .thread::-webkit-scrollbar-thumb:hover,.page-body::-webkit-scrollbar-thumb:hover,
+.gt-body::-webkit-scrollbar-thumb:hover,.page-wrap::-webkit-scrollbar-thumb:hover,.dash-wrap::-webkit-scrollbar-thumb:hover{
+  background:color-mix(in srgb,var(--ink) 34%,transparent);background-clip:content-box}
+.page-body .chat .thread::-webkit-scrollbar-button,.page-body::-webkit-scrollbar-button,
+.gt-body::-webkit-scrollbar-button{display:none;height:0;width:0}
+.page-body .composer{flex:none;border-top:1px solid var(--line);background:var(--bg);padding:12px 18px calc(14px + env(safe-area-inset-bottom))}
+.chat-hello{font-family:var(--font-tel);font-size:15px;color:var(--ink-faint);text-align:center;padding:4px 0 2px}
+.limit-note{font-family:var(--font-tel);font-size:13.5px;color:#c0392b;text-align:center;margin:9px 0 0}
+.composer textarea:disabled,.composer .btn:disabled{opacity:.55;cursor:not-allowed}
+.ansdoc{font-family:var(--font-tel);font-size:16px;line-height:1.8}
+.ansdoc p{margin:0 0 12px}.ansdoc strong{color:var(--accent);font-weight:600}
+.ansdoc .hd{font-family:var(--font-tel-display);font-weight:600;color:var(--accent);margin:16px 0 8px}
+.ansdoc .sutra{margin:14px 0;padding:14px 18px;text-align:center;background:var(--surface-2);border-radius:10px;font-family:var(--font-tel-display);font-size:17px}
+.ansdoc ul,.ansdoc ol{margin:8px 0 12px;padding-left:24px}.ansdoc li{margin:5px 0}
+/* ---------- glossary terms ---------- */
+.bub strong{color:var(--accent);font-weight:600}
+/* ---------- answer actions ---------- */
+.bub .ans-actions{display:flex;gap:8px;margin-top:10px;padding-top:9px;border-top:1px dashed var(--line)}
+.bub .ans-actions button{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-faint);background:none;border:1px solid var(--line);border-radius:8px;padding:4px 9px;cursor:pointer}
+.bub .ans-actions button:hover{color:var(--accent);border-color:var(--accent)}
+.bub .ans-actions button.on{color:var(--gold);border-color:var(--gold)}
+/* ---------- sheet ---------- */
+.sheet-bg{position:fixed;inset:0;z-index:20;background:rgba(30,20,10,.42);opacity:0;pointer-events:none;transition:opacity .22s}
+.sheet-bg.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:21;max-height:84dvh;overflow-y:auto;
+  background:var(--surface);border:1px solid var(--line);border-bottom:none;border-top-left-radius:22px;border-top-right-radius:22px;
+  box-shadow:0 -10px 40px rgba(40,25,10,.22);transform:translateY(103%);transition:transform .28s var(--ease);
+  padding:18px calc(18px + env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) calc(18px + env(safe-area-inset-left))}
+.sheet.open{transform:none}
+.sheet h3{margin:0 0 4px;font-family:var(--font-tel-display);font-size:19px}
+.sheet .sh-sub{margin:0 0 12px;color:var(--ink-dim);font-size:13px;font-family:var(--font-tel);line-height:1.6}
+.sheet label{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);margin:12px 0 6px}
+.sheet input,.sheet textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line-strong);
+  background:var(--surface-2);color:var(--ink);font-family:var(--font-tel);font-size:15px;outline:none}
+.sheet input:focus,.sheet textarea:focus{border-color:var(--accent);box-shadow:var(--ring)}
+.sheet .acts{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.qz-wrap{max-width:760px;margin:0 auto}
+.qz-start{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:0 1px 3px rgba(0,0,0,.05);margin-top:10px}
+.qz-start h3{font-family:var(--font-tel);font-size:20px;margin:0 0 4px;color:var(--ink)}
+.qz-start .sub{font-family:var(--font-tel);font-size:14px;color:var(--ink-dim);margin:0 0 18px}
+.qz-field{margin-bottom:16px}
+.qz-field label{display:block;font-family:var(--font-tel);font-size:13px;color:var(--ink-dim);margin-bottom:7px}
+.qz-chips{display:flex;gap:9px;flex-wrap:wrap}
+.qz-chip{font-family:var(--font-tel);font-size:14px;padding:10px 18px;border-radius:999px;cursor:pointer;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);transition:.14s}
+.qz-chip:hover{border-color:var(--accent)}
+.qz-chip.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.qz-startbtn{width:100%;font-family:var(--font-tel);font-size:16px;font-weight:600;padding:14px;border-radius:12px;border:none;cursor:pointer;background:linear-gradient(180deg,var(--accent-2),var(--accent));color:#fff;box-shadow:0 4px 14px color-mix(in srgb,var(--accent) 30%,transparent);margin-top:4px}
+.qz-bar{height:6px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin:0 0 18px}
+.qz-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:999px;transition:width .25s}
+.qz-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;font-family:var(--font-tel);font-size:13px;color:var(--ink-dim)}
+.qz-head .n{font-weight:600;color:var(--ink)}
+.qz-card{padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.qz-meta{display:inline-block;font-family:var(--font-tel);font-size:12px;color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,transparent);padding:4px 11px;border-radius:999px;margin-bottom:14px}
+.qz-q{font-family:var(--font-tel);font-size:19px;line-height:1.9;color:var(--ink);margin-bottom:20px}
+.qz-opts{display:flex;flex-direction:column;gap:11px}
+.qz-opt{display:flex;align-items:flex-start;gap:13px;font-family:var(--font-tel);font-size:16px;text-align:left;padding:14px 17px;border-radius:13px;border:1.5px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer;line-height:1.65;transition:.14s}
+.qz-opt:hover:not(:disabled){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 5%,transparent)}
+.qz-opt .lt{flex:none;width:26px;height:26px;border-radius:50%;background:var(--surface-2);font-family:var(--font-mono);font-size:12.5px;font-weight:600;line-height:26px;text-align:center;color:var(--ink-dim)}
+.qz-opt.right{border-color:#1a7f4b;background:#effaf3}
+.qz-opt.right .lt{background:#1a7f4b;color:#fff}
+.qz-opt.wrong{border-color:#c0392b;background:#fdf1ef}
+.qz-opt.wrong .lt{background:#c0392b;color:#fff}
+.qz-opt:disabled{cursor:default;opacity:.92}
+.qz-hintwrap{margin-top:14px}
+.qz-hintbtn{font-family:var(--font-tel);font-size:12.5px;padding:7px 14px;border-radius:999px;border:1px dashed var(--line-strong);background:transparent;color:var(--ink-dim);cursor:pointer}
+.qz-hint{display:none;font-family:var(--font-tel);font-size:14.5px;line-height:1.8;color:var(--ink-dim);margin-top:10px;padding:11px 14px;border-left:3px solid var(--gold);background:var(--surface-2);border-radius:0 9px 9px 0}
+.qz-hint.on{display:block}
+.qz-fb{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.qz-verdict{font-family:var(--font-tel);font-size:16px;font-weight:600;margin-bottom:8px}
+.qz-verdict.ok{color:#1a7f4b}
+.qz-verdict.no{color:#c0392b}
+.qz-explain{font-family:var(--font-tel);font-size:16px;color:var(--ink);line-height:1.75;margin-bottom:5px}
+.qz-ref{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-dim);margin-bottom:16px}
+.qz-result{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:30px 24px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.qz-ring{width:132px;height:132px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center}
+.qz-result .lbl{font-family:var(--font-tel);font-size:16px;color:var(--ink-dim);margin-bottom:6px}
+.qz-result .nm{font-family:var(--font-tel);font-size:19px;color:var(--ink);margin-bottom:20px}
+.qz-again{font-family:var(--font-tel);font-size:15px;font-weight:600;padding:12px 28px;border-radius:11px;border:none;cursor:pointer;background:linear-gradient(180deg,var(--accent-2),var(--accent));color:#fff}
+.qz-score{font-family:var(--font-tel);font-size:19px;text-align:center;padding:26px 12px;color:var(--accent);line-height:1.9}
+@media (max-width:640px){
+  .qz-card,.qz-start{padding:17px 15px;border-radius:14px}
+  .qz-q{font-size:17.5px}
+  .qz-opt{font-size:15px;padding:12px 13px}
+  .qz-chips{gap:7px}.qz-chip{padding:9px 14px;font-size:13px}
+}
+
+.gt-v{text-indent:0;white-space:normal;text-align:left;margin:14px 0;padding:12px 15px;border-left:3px solid var(--gold);background:var(--surface-2);border-radius:0 10px 10px 0;font-family:var(--font-tel);font-size:16.5px;line-height:2.0}
+.padyam .formatted,.padyam .orginal{font-family:var(--font-tel);line-height:2.0}
+.padyam .orginal{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--ink-dim)}
+.padyam .chandassu{font-family:var(--font-tel-display);font-weight:600;color:var(--accent);margin-bottom:4px}
+.sb-search{margin:4px 0 16px}
+.sb-srow{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.sb-search input{flex:1;font-family:var(--font-tel);font-size:14.5px;padding:9px 13px;border-radius:11px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink)}
+.sb-search input:focus{outline:none;border-color:var(--accent)}
+.sb-search select{font-family:var(--font-tel);font-size:13px;padding:8px 11px;border-radius:11px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);flex:1;max-width:22rem}
+.sb-search button{font-family:var(--font-tel);font-size:13.5px;padding:9px 16px;border-radius:11px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+.sb-hint{font-family:var(--font-tel);font-size:12px;color:var(--ink-dim);white-space:nowrap}
+.sb-hits{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
+.sb-hit{padding:10px 13px;border:1px solid var(--line);border-radius:11px;background:var(--surface);cursor:pointer}
+.sb-hit:hover{border-color:var(--accent);background:var(--surface-2)}
+.sb-hitmeta{font-family:var(--font-tel);font-size:11.5px;color:var(--ink-dim);margin-bottom:3px}
+.sb-hittxt{font-family:var(--font-tel);font-size:15px;line-height:1.7;color:var(--ink)}
+.sb-hittxt mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 2px}
+.vwrap{display:flex;flex-direction:column;gap:16px;align-items:center;margin:4px 0 22px}
+.vbox{font-family:var(--font-tel);font-size:13.5px;line-height:1.95;text-align:center;color:var(--accent);max-width:760px;padding-left:2.2em;text-indent:-2.2em}
+.vbox .vh{font-family:var(--font-tel-display);font-weight:700;color:var(--gold);margin-right:4px}
+.vbox .vr{font-family:var(--font-mono);font-size:10.5px;color:var(--ink-faint);letter-spacing:.02em;white-space:nowrap}
+:root[data-theme="dark"] .vbox{color:var(--accent-2)}
+@media (max-width:700px){.vbox{font-size:12.5px;line-height:1.85}}
+.egline{display:block;width:100%;margin-top:9px;text-align:left;font-family:var(--font-tel);font-size:13.5px;line-height:1.5;color:var(--ink-dim);background:var(--surface-2);border:1px dashed var(--line-strong);border-radius:11px;padding:9px 13px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:border-color .18s,color .18s}
+.egline:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:700px){.egline{font-size:12.5px;padding:8px 11px}}
+.chipwrap{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chipwrap button{font-family:var(--font-tel);font-size:12.5px;padding:8px 13px;border-radius:14px;
+  border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer}
+.chipwrap button:hover{background:var(--surface-2);border-color:var(--accent)}
+
+
+.hist-search{display:flex;gap:8px;margin:4px 0 14px}
+.hist-search input{flex:1;font-family:var(--font-tel);font-size:14px;padding:10px 13px;border-radius:10px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink)}
+.hist-search button.danger{border-color:color-mix(in srgb,#c0392b 45%,transparent);color:#c0392b}
+.hist-search button{font-family:var(--font-tel);font-size:14px;padding:10px 16px;border-radius:10px;border:1px solid var(--line-strong);background:var(--surface-2);color:var(--ink);cursor:pointer}
+.hist-search button:hover{border-color:var(--accent)}
+.saved-item{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px;background:var(--surface-2)}
+.saved-item .sq{font-family:var(--font-tel);font-size:13px;color:var(--ink-dim);margin-bottom:6px}
+.saved-item .sa{font-family:var(--font-tel);font-size:14.5px;line-height:1.65;max-height:5.6em;overflow:hidden;white-space:pre-wrap}
+.saved-item .sa.open{max-height:none}
+.saved-item .meta{font-family:var(--font-mono);font-size:10px;color:var(--ink-faint);margin-top:6px}
+.saved-item textarea{font-size:13.5px;margin-top:8px;min-height:44px}
+.saved-item .row2{display:flex;gap:8px;margin-top:8px}
+.saved-item .row2 button{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.06em;
+  background:none;border:1px solid var(--line);border-radius:8px;padding:4px 9px;color:var(--ink-faint);cursor:pointer}
+.saved-item .row2 button:hover{color:var(--accent);border-color:var(--accent)}
+
+@media (max-width:640px){
+  .invite-form input{min-width:0;width:100%}
+  .u-cell{min-width:0}
+  .themepop{min-width:0}
+  .gate-card{max-width:100%;padding:26px 18px}
+  .page-body>*{max-width:100%}
+  .qz-wrap,.qz-card,.qz-start{max-width:100%}
+  .qz-chips{gap:7px}
+  .qz-chip{padding:9px 14px;font-size:13px}
+  .qz-startbtn{font-size:15px;padding:13px}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#a8401a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="సంప్రదాయ వ్యాకరణ">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>(function(){try{var t=localStorage.getItem('bala_theme');try{var _f=Number(localStorage.getItem('bala_fscale'))||1;if(_f<0.85)_f=0.85;if(_f>1.35)_f=1.35;document.documentElement.style.setProperty('--fscale',_f.toFixed(2));}catch(e){}var _ok=['light','dark','sepia','midnight','forest','plum','slate','contrast'];document.documentElement.setAttribute('data-theme',_ok.indexOf(t)>=0?t:'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<link rel="icon" href="icons/icon-192.png">
+<script src="pwa.js" defer></script>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="brand">
+    <img class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIcAAABYCAYAAADfj+TwAABEXElEQVR42u1dd1xTV/t/zl0ZJCFA2AKCgApuXLgQ96wzuFe1Wndb2zo6QqwiiKg4UFBbd22oda9ai6h14xYVB6jsPUL2vef3RxKMita22rd9f+/9fPIh3Nxxxvc84/s85xwE/48ODICS5XIiIjkZAwAHAAAUCZv6DOtmqqgcTnC4o4lj1SRJqvgBPrvHfpvwALD5XgUAFSyX44jkZPb/S3uh/w91lMvlBCQnQzKAuWNJEnYMGBOgLi2O0JaWt+YLBRjzmRSnwEZ7KvMfu+BK9ShjpTqQsBPqEUXvEXZqtm+MUllpfaAKgLytUGClUsn9Dxz/wkOhUBCgVBJKAJP13E/TpzsV33kqxzp9D4qh3EyIOEfRgq0Tf1Zdf0nKYExv6DaoD2A8itXr6gKH0yix3U+Tjv30C0LIIk+AUMnlSK5ScTbn/geOfyoggpVKFGGVEACQiTP5hzvM7M5jiFFGg6EuRaDrtJ1kd8sju042QshgURlEsKWTIyMj0XPPIBDsnLvIVXP58hCjRtuTJsGJA3Sa5Yt3TT3x43VgzcJDDkDK5XL4bwLKvx4cGGOUHBFB3E5OxkqLHUEwDOzoP7JjdWnJUJPe1JozGh4wjvY/N5s+/kjL994rrgETAAUKBfcq9aCSy8nkF9TRrg+mN6q4ea8/Isg+BoOhgubxf3Zo1fRAxIqoTODwc8+NVCoxAsD/A8ffXG6VxY6wlRL7PvoyuPD2bTnFcl2ryyrK7dydf7Pz8P4hYmNcpq29IFcoMFIqMbxhx1kN2ecAyGNg65Dx4eqnuQOAZdtgwE+FUvsDAbMmHGrXq1fpMwCGUQCdOSX8++yTfxU4arMjUpaucbtz4Gg/BvB7LMLOJJ9/DgG1ZeKJ3deBZd+6yDeX4SShhNSaMpw9e1ZwWxnXG2sNEaxJ705SdIbIyeH7ET9tO4NqUV3/FrXzjwcHxhhFdu5MKlOfdcbhjAxewScL+3HqisEmo6GeXqM779Kg/slhOxMPIoSs1yFFWBgZefIk+646ozagxMsnOPPy8gYhjPvTfIEDmNiTenv+zqkHd6cDx9VIL5DLQZ6s4hD8c4HyjwQHBoyS5c/bEYimYfvA4aEVT/OGEgTRjjOwmYyT/c8+4T33dJ83peI5Ma7ozP3NbubLao4kYMvICQ1xYeVYTXFxY+BRJMnQB4T+9faP2bg629buiVQoOPQPdIv/SeBACoXieU8BAWwYOtoflaqHg1bXnsUssAQ65tai1YHBqxc/tLUjQC6HiORkDv7DBmCt9glNw8Ye73Xkqo0jWKM+2GTicmiKTG716dyU5oPCy//DwP7ngqM20ayaP9+58krGEENxSTjBMO48hjktqOO+d/iuTZdech2Tk7l/qkdQW91SUlJE2Wu2DNHk5fdkDUZPSsi77VDP78Cw7YlHOKMRnrNP/sN1Q/+pRgtWpqMIeEZFq27dYoomf9oZEcRYrNP6UHz+Q0yR26akHEhBCHG24vt1Rh0GjKx6HGOMEELY9i8AgOVeZL4EI4QQYIwBIiNRJABERkZi6/Otv9tc++wvAAKMwfod1QiPN+BgEMCG8P6urFY/ACF4DwAJEEP/RjhIVZP27rgFGL8wCP5++wT93eL2Od6ApuC7XsPa6svLhrPV2vqM2E5PikT7vXr13td95rgSW7XxV+lqBQBhFfN/5lDJ5aRtXMUChj/TWUj1YjsAwPaRkxtXZjwaDJjtQNB0NUcRx0R16+4eu2N94bP4zj9L7bwNQ42UA5C2J7e9/2H9xI595m3o3Dd1dfPOezZ06T9nz5TZdYEkwBYQCoWC+INAR08wFmCMSZVKRWacz5AghOBqylUpAMC5devqqj5e4IkxZi5fviwEAJRxPkPyBD8RnFepfC9u3d3o0OpvG59SHXbGGJM4JYW6cviw89mzZwUAANeO/eaCMUZ3iorEAAB37twRY4ztFAAExpiXmZnJ/6MDRgVyUgFQU09EUbBrzIc917bptmZt226n1rfvvX37gDHD7py5I34O7GFh1B9sn3+G5HiJjyAQ7Jgy16H69s3+WK/rh0nak8PcGcbZMXnSQdVlq4v3TNf+cRGqACCUCLitfQcd1RFOP4c0Z/Zn5gm+atDNd+6tXx7FOTnyUwvuZw9Gnl4nUeHDe2VFGrFzsP3J0izjWH1+jrrukGEFkPVoJsi8H3EVjx6akPQug3KemEzO00ozH+a4N/C/XFxU2XLwR31jDy/cniaL+KZV6c6ZEyq0km4fnNjVbVN4772Mo/+9MbtXz1WEhVG2rveftU/ObNwovvvj0b5Yox2KOexB8ujrlEC4Y/yxH8/gv8E+QW9VbYCcsLUjMMa8ncOnvKcrKRysr6hyJ/m8R5K6XvuGb11/ECHEWisHYWHEX+EjrCL/4OQJbcrLuHitVpcpE9M7jaRolHzbpPdVYzceYQ16fkEWM+zjC4lZCX7eXTiXBh+4N6ib9fj6QwOnLoZP71+P3tXrvfn2jbtfLr24mWcSN+jH52G1jpRpRMTTI5VFeHsW7dWggTBnAgv84QbM3+sAhSVF5Ujp1Kz+ROPT/O8pnufGoTtiPksJC6PC/yA4nmtLhYKIfIHsO6JYUrfw7KXB2mp1N9ZkYgiGOeXePPjHgWuXp1tp+7fttaG/DIgX3DagKfi2a/9WJj03Guu0TYCkymiRYJ+oqf/eiJiYClv//nVxjT8Dju2DIjZVU7LruDK3vkgiNQBGEkdH4an8wsqmPJor4ViGFQQ3uqBOO+FZWqx19qrvejL7UflQtrIE5aH6K1v76b/k+7U5p89KlWJZsITUP75nRHUGjdwSO25hw9B1/VcM/vRCzMmfdPZOG4Sa6pFiR/tSIHFBxePC/p4tmlwxVhPlgzYu/uivguPF9n2OP6Eo2NRtUJChUj2CJFFXzHEFYhfXFMrdWRWRsCy/ljAB93eCo3bCZ/Aob2NJ5QjWZOiDdUY9z8HhNHJ12Dl+a1INH5EYEkLn9uuHlUqlCSsUhK1nYDXwsEJBJKenI7lKxVntf4tbATUeBwJAYPYwkiMiCKuhuGPc1JBRW9al3VqjEB394ZqDi1TMEwp4DTVeDX4ds+xT3faI0b1AVtfo7Ah37qWl44AAbVHWI6EnRxiJIn6LJ43tHvvoDW7FfGGxnUYrYt2C+YbqErGrvejnjFvXvf28HN3yKkrz3cft3ZaxZcwYb6xDbrJ6HvfvHjzn2mrquOqSx4WiQUvn3bV6GuZ6YQSAwOrVKBQKAk4CoUxVmhRmCYHB4ilZ4j1mz8l6v403ldRyCpWbloStEgVjTG3qPjAMMBrFajT+AOgx4+i0v9W4BfsaRTQyPAOKnLytCPrDBj36Kzpxj0IhLT19bYjRYOjL6g0iRsi/KfT03jlq57o0WwTbBsesYtMW0X/B8v/XGejviqS7du2aXXpk3LDyvLzeiOUcCYa+KvRyOzj2px0nsdH0p2w69HtxjWQUQUTAMx2GMaaTwvp3M2q1cpIk/Hl2gsdA8bd3OPrDyUCE9Cp5mMjAbzho1NZ135/ZeUbccVTHsoOKb3oZjWQDnqvrDvdOXYzNm/uWn45dE0H4uFc7+/teDGzRouisSiVoFxGhPbF0xVh1ld6Nc3RNGvjReE1ubi7l4eGhAwAGAAyWv+gpAGRv3Ni4oqjCrfeCT/cDAOyZ/VXPQn6d872jJxt8SFLLsSx1//RVhzK9kWvdrXXFyZMnKepmep+i3KepDCMd6Nl7wIlmbRvk3Ll4UWJyE3Alu0/NQa7eFzxaNfi58MDPXUHkdK/DhyMfXr50yR4AICQkRA0A6NCXi9rxHF3KuEZtHvXo0VR/LvmYpN2w3qWX9+2ThfTvXwUAxvslJaJAmazyxo0bDo0bN9bcPnmSbhQerj4yd27nCi0aOmJt7IyfIyM766voAueWdXgPUq7bN01Yei4YgH306JEoL8/AdejYsOry4VT3kF6dChCBuP2zZoeCwKkLZyc4TQqdH/b7ZFwBAKBfFi/7wMG/4Z2Ww/ulAE3B2cTtLe7u2NVZV1nVlRbQfISYFNrBXjVu//aMWuwT9o3BYc2PeF5tkLBv/Mz2T69f702SVCeCpotpqehYwwED94Z+MLLAciuhCAsjmgc1UlZWGIc4+Xr8Vl2pdXdxtpud/yhntq684pTA1f0rRmKXLQ2ov0mdcX+EQat1Y0miguRwMSESews9fCawT24tKS1Su/EdRKWU1JGnLSzKNBh0rJ2jcxOhm8cNbUF2ANIbNJjHL+Ix6LGxSjuHtpd9ETx+yNbrS9cka01sORDY6ODhTrO6SsfyUu1DsYN9CCkS3gFAflxRCe3crP5n2RevLeXJ3LLUeblCobMH917UvFE7R73/jWujRhINi5vwDFq+Tqsvp2j8tKpcA4jjxE51vWSlBXkLdY8LGjrWa5LND7D3L7+T25+msE5XVZnLl0qd1PklZSJHJo929w4yFBVhTbn6odFQLXPyrd+Q9PCZULxnczepg9dKNqhxP7L4XtMnF7PPuXdo2NxYUT2ccXTMZU0moEi6SurnbSy7dccPCwWZpEHnpDHx4+nKTB7Lk3wocnJyUleoHwhFdhogkZ86v8CB7+iEOIqpYg3qBxRP5Dg4btFQMBpg89CxIdrHeQNJmuxq0GuzBQ6Ox6TtGh8YolQW2rrF0Pll/oS0NeogPZ2IUCq55PR0nAyAd0yY6tdL5DxhgI9/VGV+XihQ9F2hT93oScd+WL/v3u20TQd2V6vMDB6RnH4bdx6fBfZqro4swOesurhYBJzuMuPons6BCUnqNWyEgD1nrCy5r0WQTplMJZXFxVWI4M4KJfbOdnU8jT5tQ1IKr9+owGC6QpA0LfTwyEN2vHtQUuKDpI53CNCryx8/4TE0/6yhvOi+iS/SiR1FjxBGGdrHj2VVWo1I7OCgMai1+QSfEhoqKsrUeUWHJO4uRZWFhRjrOSGL8VlhXc+TVVlZRSxFmTi9ARu1pkON3+txe2ir9kKhHb/YQDCEUMI/Z6iq1mk1GmTQahgwYjtKbGd8cuHqUUd3H7W0SWA3zeMsnr5MhwUiOoXFRqGxWuvL8ITVBlavL88pLLUTiWm9QetMAeXAd3O9xjjzjoEOiWl7Hiq4m3XR0c8537Vl6w6a6soiHo/JJngCxHeWFZDa6qvaygoHTVklRwnpBF12bpimDH8fIA8rNxlQYFVh6SWxt7vJoK52oRh+kVZbfZui6DxSYFfm0LjB/crMh0RE4/bp8rQz6lHp13MO5TxM2f/k/tabPx4s47Ta3tqMx1OGBDXvNbBRC/bLuzcejpowwZSamooBACkgjDoJj7ESANBz+h4B/LJopeuDI4f7mCq13XgSu7pAURdJe2ny+/t3nLWldIPMUodTvqxDa9VlGRkZvMDAQP3rVNh/OM/hlfbA4cRNHTRPSp8OXfzZ45r6nD8vqd+uXSW2cDQYY+r4mnVdTfXqnuzTp09NPY9v+K6XXg/X+s2YkF/bszOvXpX6Nm9eDgQBCCHA7MtS/uiaNf69Zsx4kBgSQk++fJlFCHEYYwIRBAfPTHmbmtT8j+QARBAAsnWLD89f7Fx48WpvvbZqoKaiUsSX2F0TiEU/jj9x4KI1B0YBQFiDBkTyhBld1U9zByMCNTIadTdFbu57Rny/8QSiCA5YDECS5sL/XgsjZNPK2FJGDMBhIEgSMGAwBzZs+wIB5lgARJgdFGyDMtvKW360xDoAYwDCUiazN1N7GyHLFwwYECKsng9gjgNAyPwdc+ZSWc4jwnIdAGCTyQwdkgSr5wEcC0CQz+5nWQCOAyAIa7OarzWZzAUhCJvoi7kuCAAwywJJUcBZQIYsz+MwBwQiAAMGzmgCgqLMbYcBSJIAln12PcYYCIIADluS2zDAs4ZEL9kQZgCa+/Ty2s3udw4cHmGq1nY2cQaMtKZ9kubBxyI2xuegbaMmRZTfuDNfW17akC+R8njusiscx2Vio4kAzIkBEAOI4AAwfgNsvMa4fT22fu/3t0LUveE7Xr6OIDHG2LYNMDYLXNv/EUIExpgze+avvtdyPYFZlkWANJhEJpIkrbYiIEAYAUYWuGICAYGxGb6AADijEQEgCRAIkX+izTBGCAEmMIcBCKQFgqgkGdqe0+ubGzNzXNQGwz2Jr1chpc0ueMIh7Og8oHezopt3yyuyHtnRiGFYHh8jwsSBAf531NbAFEeQmEIcybF/pI1IRGCWphGrMxgdO4byBVUlLcrycz0rcrMBUdSzYc6BOeJiNRHNggcjI4dkDevrAfOOlGdk4Bof7k8eJI0R5kiC02hZlk/qqX79KsU3rn4FBmNrBACwtlOfL1iNznPW5V+n/a/b/57jF9Vmz5tfL/lek50TwhoMQs5kfCPaicUY20skyH1A//dHbd3+3dsul2rcNLf8uxnH648b3BUpIIyKxCdRfOvwC7Sd6OPpJw+mKsIUVGSq8g9N+0uWy/9ShPB2UBCOtDCErzoira2nUACcPElAUdFL7+zs7Myd7NyZA6USIt8i4RQJgCIBcFJICDUlLc04LzCwlZuHR9BHqalbFBgTkVaj5/fKb4kjxTVvuhuu3RhkIEggaeqNy8EBgIDHA8d+vec9DGgQ63HwIDk5Lc30V+oFCgV4HDxITr1+3RjfuutJBGjDjLNHd1DBcheMEDIlDRo1TfMke+3Zs2c7HGs33wiA4U0joxgAvYU5pCjYPI/1dc/BKrmcjFAqWXhFboYSACA11Wptv00bBgMApUxLM84LCGjDy8o6BoWF9jumzcoftTb+WHBExEtMcK1HaqppGoBIl5PbkePztY5hYYt4UmklNhgQfoW3VpN4hBBmKAoBReWM2bbtMABgpFSapvy1emJVejoZkZZmTGjfdxxr0utnXPp1hwLCKCoiOZk1B652nF/brtu5tI++/FoJqfMhrDMFqfAmiEQIAO9PTJRlJiXZl1ZWYgozLw8hXi136vXAc3GBjl99xYYOHJgVkZzMvi4pRwFARCQnsxhjasPQoaHVjx61qq6sdGBZlqQYBvxatapmPD1PDFu79ryyupqrjbp/HcAt9h5+xbspJYDpq4CANtTTp4cpg8Fe7+ioJSRCzZuGIbBCgZBSiQ0PH7pLaEaWT5KnZhw7FvVnenTC9u1vCfEYRSQj2K2IdXm6b/9cxNj1UHAcAZDK2SSdABk/cyZvZUjYjQ0DR4bUxFN+L94CgH5cssQv2rNOzkKGMSgYxhDJMMZIhjZG0rReyeMZIxmGjaRpfSRN67+maX0kQxu/Zhj2a4bRK/kCfbSLi2aZr++JnZ9/3r0mjF/buxCC76ZN6xXr43NtKY+H4/l8HMfQOIphcKxUitfYS/BKqRTH+vleSRg2rKOVk3mTXJAXQfJiYg0AwLqIiD6L7OxKlwLgRc7OWQmjRrV9VXlfw6UgjDFvibt79mKxOO/48f3eGGOEMSYsf2s+tEhk5n/4/GcJPmFhlEouJ99WuoW1bqva9khe13XgfNtz6MWw9+qOPXuyVdqvPrp+uoMKDyVt8zNeMl5UKjIiIoI9npDQ7bZSebyioABIgqghG0iCACPLAgcAfJKs4SRMLAtGjIEPCFiKBEzTwNPpgHR2BmmfPn3f37z5sG1antw8LZE9FBfX+PaK5Ve57ByS8PO7Snp6rqWqqrppcnJ6eUyb1l1/5Ypf8Y0bXYzFxZOEJEE69+m7YMJPPy35wWB4nQRBAID351wWlt8qQWN79qy2JeQSQ0LoKWlpxo1Tp4YXbN+xj1ZXiQn/gHMBs2eNHTBjxoMX0wffNL1gbfdeE6vOnNqIpfb5PJksjzUaX1KDGABTJIkxy1aSAQHzZ+3ffyEyMhK9rTRBa1k2y8dGlD/MnPbx9bOdv2Y7ULbB1ZdQFN8ybEtiz0Ff2Z77nQAdFd22besFAkHbBWJx23kO4tCvHBxCV4SHT13u7/8oysW5PLZL57lRzZvPWNKy5fTl7UK3fMPQODowcEtsq1adEkcPa7e6e69xMRLJ0+g6dR5jjGkre1sz+ikKlrdurVoOgKP8fJMwxiQAwMlvvw1Y7uaK13buNM1CK8DKWbO8o+t4nFjv5ITXDxo0vSY88ArJl/zJJ81jPDwylQ4OaVuiopzMNDIQ1rpv/nxB6yVOTmVxAj5e2qTJ2gyMea965pt2ClAUJLz3XvQyisIxFIXjxGIcJxK99FkqssPrnJxwwoAByjftjzdVoyqQk8cTE+3jm7S7ntijX4PXSkFsaZTD27ZJVrXtmvHtiPEB5ob6E7mKFsv96Nat/ktlMv2ajh2nWH9aEhCgiqpb9+cXrfv4Hl3CY6RSvDysXUurxLBmjGOM7VYEBOZ9wzDchqlTGyoAiLg6dQRA0/CNu1vukrreexQKBfUxgMByvWC5n9/JaLFEv3XePH8wz4shXrQjAABiW7bYGQeAoxDCMf7+hzHGaKa/Pw8AYNOcOW1inJw0y2ROOHHw4NmIx6tJO/hTYtwCyAObN3su8/EpjHJzS0saMaLnoejo7nu/+abb/sWLu1o/h5Ys6XIoNrbL4WXLOmCMmdqCpdisptCfVifte2xYGRJuBh78DvDkltGwNqz/6LWd+pxBFPX7N1lGQ2JICD0ZgLYN6AFNwTcyWemiOnV+UISFUTkYC6M8PdRJ3XvGTgagFe7uwviZM3nx/v6877/4wivWw4OLbtZspLUCtuBY7u+fvwghdmW/Xh1sYzKLHB0LlQ4Ou60dbq34vl9+cY11lmki3dwOAEm+ZH/IAUgMgNYNGjQo2smp9BsAHE3ReFlo6KcAAFumTw9d5uSkjbKze5A4dmw4EASEAVD4L+h7q7TZOHx437VSKV7eOnTon7YXnh/lSAVAvglQsGWwr+s8uP3KkM5XMzIyeCp4QztGAUABgWBls4571rbvNfFNRGhNQSkKSIEAyjCWXi4ttd8wdNCk1VIpXtq48RcAACkY85UiUUm0v/8RoOnnuZJZs/qtdHTklrZtO8gW3SoAEggCYho1SlhJEHiJp+fVhJEj+22cPjk0vnnzPSsEApzQu/ckW2mQEhZGASBY1bG9Ms5eijdPnNqkthFvLfemOXOCVrdqeSJGJMIKhsHrBg6eEe3sXLC6UfB5jLHEVsr9AQP0le208cMPG8WJxTi2QYMd6Rg7PcHYMRNjaSnG9mUYSwkeD4DhWeI5NYZ1bSkWTDnGDsDw4HVGte1vcjOImNWtulxL7Dawwx+ShFbRt/G94R4rW4Td2zr6QxcFAPGalyIgSdgQMbj9yubNf4hxd78V7eXFfuPkVL2Q4eFlAQEXD2/a5GwpFIqpV+/0UprGS1u2XKaaNy/kwp49zZKGD4+I8fB4GG1vjzd/8Wk924a0lufGjRuuK0Oan1tK0zhOIMTLRCK8SijASwIDvwWCeN7rMI8gtH//flmMs7NpRZMmawChGvDUNppJoRDWDx7cf6mv7+2VEgleRlM4yreuLsrV5fayBg3Or2zWbPbBGzccfm+wqORyUiWXk69qLwUAkYIxtdCv7vZ4qT2OqVsXL/H2xku8vfASby8c7eODlTJZdqyvb3pcg4artkyb1sE6kDDGyDIVAq3r2XN+bJ06GdG+fnnLfH3PJ4SHLzp16pTz6zxNa7kTuw2IW9uh14bX2THodTpJmZpq2tB76Ofq/IKmH189PUoBYS9ZsgqFgvgmKorbMGhAbOGx45+SFRWgs7fXcwzzM4WggaBSHQCtW30659SpuHh/f97sBw/0W8e9P7Bwz497dJWVgBwcgBYIsKG0BDE6PRAtWuybk5Y2KBIh9ALfUTNDbUVoqFzA4aGAwEi4uh6YeuzYLlavf2nGmRyA/JGm2W/c3H4Fg6H+F/n5Xjaz58wz+BEilQAm/CyWymGMeXEhIUONGnUdTaWaZyeRyAiWbawtLg7l8/l6Xd2Abopzpy4pFAriBc8BvZi28ArexhwypWnYOWLEe4acnCb3r18HkmEQcBxgAEQLeDRN0vVwtaa3iGOlrKdn0kdpaTMQQiY5APGTQMCuDAp6pE9L89WDGfEYAEg/v6x6Yyb1HKxckPFi+az/bx4ysUn544e7HoY2bp6/erUp2Vw+/IeNFoKiYE1ojzNJXfoOenHEWL9vnTatV5yjI/4agI3x8rp/8ucDAUBRgDGmVzRpsi1GIjHu+GRGgxpxT1GwcdCQqGiZjIsCwIsA8DKBAC+p5384Li5OADZSSqFQEFbf/jnRR5LmkPnvG10oOjDwk1hnZ+54QoKfrSSquZCx2Ho8HrySAidJwBhTcb6+qiVSSdnWWbMaWb2a54BB03BsyZKQwwpFW4yx4HfE/Ot1vDltQJDQqdPcVfb2ONrPbwvGmEoMCaExxmjLxPF9tvbofiixQ4eji+rUOb1YKtXGAOBFPj63UzDmW96LXjTA44Lb/bK+y4D+5gH05zyuGtH0Xb8RDeJDOqffOHjQQQ7PPAjryxb7+CyMAtBHCwR4Y0TEKACAuDp1BAAAp2/ccIhxdTXFNm76WY3BCEAAScLO2XPaJISFL9rQs+eq7SNHjsEYUzYqoXaDGYCM9/fnTQag5QDk61w7qwG6vF27HiucnHBi377drNyFhYyyX9c1PDLKw+PBAqHg8RJ394xV4eGfIYqGxJAQOt7isexYssQvKSx8fbSf79nYFs2OxIpEeFnjxicxxoRVxCsAiFsFBaKYgIAjK7288Co/P7zUy6tgw/jx/X9PzCvCwihLu7z0sRBGsHn06AnrXFzw8g4dZj6nCmjaDG6GAdWCBa1jvL1uLCMIvLxdu+dsMOtAXt4qfOaqtt1+/Cuu+Esuz8rWnRWr2nbfZHvO+uJFdb2/Ws8wOMrH50EexnYz/f15iqAgxtrRUa6ulUsbN462vec1Rh2yHW1JY8cGJ4SHT/3xs8/63HryxBF4vD/sGez98svmK52d8Td+fiMAACYD0BhjckXLlr/G8Xk41t//+NpOnRZG1637IF4oxAk9esxBJAkquZw8smJF3SXu7g9i+Xy8xKfu8bimTY8q7US6xfb23L64KP8asBEExAQHx0fJZCWrwsO7fP/++10XOzikx3q4VR9OSqrzgpQx2x1vwHhagMcAScLyJs3WL5ZKq06fPl1j91gGAGEdCAd37PCLdXTUL3Zzv4ExJjEAwgoFoQAgVKNn+K5q3fXB4fnzna2g/utMmlla0CtadLq0scfgcGvBrB2454svvNZ36LAgcdCgFrY8BykSwcYBA+ausrfHq3v1GvSi8aOSy0kFAKUICmISQ0JoG/GLAABlYMyL9vV9uJSmcZRUiqM9PPNXtww5ltS9+8QbBw86/J5lbgXHmfXrW6718MDL2oR+Zf0tcfDgMcspCi/zr5cKQiEAAJRj7BgtsS+O9va+Q/DNIIxt3jxyDcPg6EaNPgGSBKAoSOjVS75cJOZWWYg3BQBhdtE9DbEtWtSkPeycOHHcaoGAXdm27cTnRvErKP1XDRiFpXOvXbvmstzHB0cHN5xYmyGpCApiLCBNWmIvxXs3bvSwkZSwuk2XI+u6DJj4plLjzdg2OQBCyLg94v05FdnZCRjjxskooiZINWjx4qcAEAUMA4eWLQvM3Lu3iaG0NFxfWdldeyo1QCuTner53Xc/K9zdCWVqag3VXEM7p6eDZURbpQYgAGwPQAPLijmTCaC8HHB5uWtZbk4PB4bpcejp048zMW4ZaV5z67XGFOY4DBgDYi0TOCgKKm/dmoBNJk7iVacIMrOgFwBPyjCli1xcqsFgoDiWA5LHA0Kv66alabb+6NHHYd48cjIAMe2XX5IXkuRm8m7GKERRCUqTias3f74HZlkKV1RctTa8yWBw4IlFhJplqwAAICwMIDUVRQCwcWPHetYBdpxOa0DG8vLTH5w6dUqp13O1zeFRKpWcHIBUtmxZGO3rm0IY2EkY428jbYxrAIDg4GAW0tORtF697zVFRR/kHzrUBAByp6SlGVe16TKa1RvYWZcPblKEhVERycm/G1R9I982IjmZVYSFUaOTvz1lNBqPrwvvFxcB5nNWXbrxww8brQz0P3MnOvpeVXp6sqa4eDxBUCUQ1PCj0Q8e9G7m7q4BheI5S9466hMHDqyXOHmyO3ohY9QVIbW4Vatu4Oo6vgpgFDRuPEUYGFiuFokuOTZsqNx88qTpTXI2OJbFlpU7CACAq0VFUkNVlT8nsiMqHjzs9eOKFQ2O8nj6baNHDBIUF3uLfXzOIoyBNRgA8YQ3aK2WvJWYOIQQCtkkPt+4ok2bKZTJJATMhVw9ccIXAGDMkiWPOdak5rl6BEckJ3PJAGCUSLZBx04j/SdNOggAkJ6aigmGwfHtO0bqDxx48uCXlM+fXk0br370KHWJvf3tpf16hiIAXJsECQJAYDIhvkh406TTBpECgXUKao3kvG1ethubdLoHLMeBVCj0AwC0b9Z8V5PR+KVzUMAszLIIOnd+u0s4YIyRHIBMUaWI1rbv+WjLkDHNrR18Ys0an2hXtyexAj5e0arV6g1jxjTEGAteJLleZc8sD2k1c1lgYP6FCxecXkUHY4zppHZtUxe6u6UkmmMvtYlkVJtBGt+jT7vlEgleFRY2DwDgCcaOiz09DQvd3M4ua9jgcrSTI450dr633MEBL/Xxfnxw6VI3a2xn8+TJ9RY7OWXHMQyOqlPn7jJf35uRMplhoUScs0QswhuGD28CAIAYBqL9/K7HNW6yBwjiJdWhAiABIdg4cOCXa8RiHN+85cYnGAuAYeDAokWtYxwdn8S4uORefvjQvjZOyaqSVjZtGhXj6qq9kJ7u9KKhawVV/KBBdZZIJPhrT88pQBCwqlWXH9eE95v3R2Mzb8z0IYSwXC6H8IhwNSXgzazKyduAMaYQANzZs2eGsKjQi2zQcOvH167N/GDbtjsIIS0YjYRV3yXNmeO7dc6c58i0SLOKQW0vX9xo0lSLz8+cORkB4EiESFs9qsCYWN02dD13916nRpM+WDAFIaNKLmeeE71mEYtfGm0AyJCfHUqzHFA83i0AAC8AIwGgxRqN0+T0O73sfOoqHH18MsHHb77/ipUt+n3+eT7GGCIB0PikpIfuo0aFUwEBO7HBYMfqdJzngAE9MM084dEMeLRvb07EMRjAoV69zbriou4pLMu/DYCtbrhCoSAiANi7HCcruXDhC7Wd3cM5j+5P8kZIO9lgoPt/+eVF2bAhY/hGo/uv/fuPVgJwkbXbJcik19vxKJJvzMqSvvhjsFyOAACJKaqhhKKwzNu7YGO/4Z0Qgb2n/3ogRgVy0latvzVw1KgXCKOm/LL/EEEzmes69ZkPCGFNTk4QRxCYpPm/TDYa6fhevXgWCYBz09Iwxpgq/XH30cqLF79RAnCRQUG0NbFGAYDaMYzWhHGWtrh4KDJzDjViT5mebggG4JXcSe+fbzTlNV+48KpCoSAikpMN2LI4zGWM6WUd2sXvGDnSAdtEcy2uHtYVFY3SIMCuHTo8BQAgGKaKEgjO2puMgbuGD28788qVhbOuXev1ybW06MGDB5eYxwLCSgBOoVAQ769adX/2nbujFhQU+M8tLGzq6OFRzddo2moZJrfxjBk5VgN68M8/b+SLxfhq8xYLlQTBeRw8SCpTU03B6ekIACBj0aIGfJ2OD3z+UVNFBZEYEkInARhVcjn5fkLSb2UabR7WauaQQgHU5tITPB7WVVY01ev0QAkE+ufzUDD6JTmZAJrGhdeuTdfrdMi3b19UnZuzVOztPRUhhG8rgt54Yd4/DA5zzmEqKwcg7Rs1mWzS6cb/dvSMC4tQJXAcQjwqOAnA+NPRo2wkAOpsYR9XhoXNQo+zAjX37w85efBgQ2V6ukEOQFqyqzhsMIhxldoTMHYgaBqsjKJVZPKTkpwpgrAnAUuyb94UKJVKTgFATQGgIpKT2Yv9+w8X3rg1q/Dx40EIAEcC0NbMrY0jhw3klZY21zLM/cFffXVTBUBioxFkbdv+wLIclJw8ueKnZcsCwWQCBQCTaL6XtCbWgFJJJALQYRxLIYT0u9etq3Pvu+++o3U6EHp57vRGqFQBQMoBCGeEqkhPz2FsSfFnG0eObDQlLc1o6xVodDrCxJowIslAoGkuLS0NFEFBTERyMnvozBkxwefxcXaO73fDRwxXApgiECIUAIS1Lls+/7wVqdV2ZMvL8fU18V2VABwolZQ5JRJBEoAxcciQ98jc3AHVdvyM/As3x5qM3MHxyVvSFGFh1N+yXFQNP9914PuJXQbsjm8fujQaAC+WyUq2Tp7YixQIAGgaEI8HOyZPlsdIpbooX987i4RCdqm3d8a2efNaAY8HwDCAMaZWt2+/No6mcYx/4HFE0zW60yoBDh486PCNzKl4MUHglS1a7LpVXu4IFAWIz4dtc+a0WiST5UQB4Ghvr4yfz5zxAIYG4PFg+0cftY92dy+MAeBWdeiw0hpbsfj4TExw0PlYALy0bt3shEHvvUfweLU7xmamEm0YNmzkUm/vzBgAHO3j8/BySopMAUBYQWy1C5Y0CoqN8a2bnYOxEMw7K5AAAMe3bPFe5OCgW2xnZ1o/csxgoCjzfAOMUXybNhsXkySOdnDEUTKZetukSSMQjwfAMxNc2+fObbzUzy8zEgBHMwxe5OT46NvPPgsAmgLg8QBjzKzt3mvaEgeHqkgA49LGzVPWtO12IuW7FL7KEn3+w1kXf4UcU6ammlY27bhTWt+Hl/Pzgf7G8gqakUoBi4TXKTtxIavT2RsLC1vxOQ55zpnT5+nOnVEoK6uZwdHBJHB2OcdIxLqyrMceRFlZMIMxSLp1mzHt2LG11pFiNSqTSZKNDQjYY7p7dyBLUYBksjxSIrmJACS4uDhEU1lJ2NUPvM3eTm/CymSF9r6+1016PU+dk9MeSkpI0sVF12TuXP/+c+bkYkvGtRKAU8XFeT6Kjz+CnjxprKdpIF1d03hubr9wLHvJvV1rjjWxUHHjtohm+O2rHme1NuTlNmf0eiB8fO75jR8/cohSecW6xkayXE7cLixEHmo1mpqeblzRuNGF6qLisq/y83p9qdVRwXI5Hr53L7u8RYu9xgsXBmjs7KolQUFHKInksT47u5P2/v1WIBSC5+jRE59s3brSjiDEWon4gpOPT2V1SSmjLSgIYSoqRAap9KmgQdAWdOHcl9VicbHYp+4VeycnVJT1yIfLLwhkdTrg+/uX8F3rlfHs+OOm/Lzv7B/NVvvr4LCMbufwPl6c3vgT4rPXqn47875JbwDCktCBAYCiSDAFBG5ecPfuhNX9evWrOn12L1teYZ1YCCwA8AgCUMOGF3vdutUxGSGTbaDKEizC3y/8ssHjxO9OsTk5MhbM6zCYAMCOZoDp3Gld2PYdCw+1bHmDe/rU2apYOQBAQgHHNGo8/PNLl5IVGNcEwawuc2Kiyr5q/eJVuowHY3jV1QgAgKMoQDyeOTqm0wJiOfOUSycnENart9lz8eJPB3fvXmIFxou8hAKAGoUxuce/Xg7f3e3H2ecufKjo0IFSpqZyuxUK2d2NG47w8/JbcBwHBAAYAYCU2oNdaLuvpx09+o0iKKgfdT9jN20wMtaGYAGAsrcHYUiIfPaZ0z9Ge3mfZx4+bKOzqSsFAEYnhxzX0C45pgrdb9PPHP5EgTvVnvb3LsFhKz3Whff7FLO4KeUpOFqRelaprahwRiTJCZycShhv7y2zz5795oMmTeiktDTjpglj+lVdvBJV9fSpG2cwCCker5Ln6bmv/aZNkaGhoQW1kUDWyOaGqVMbVv58fLUmP6+FyWjkBDKZwallyx8m7ds3FyFk2DV3btP8Q4cS1U+eNOAwBrGb2xPw8/vy42PH9ssByOQX8kgVCiCUSuCAomDr+++3Uaenz1RnP22qLSx0xSaWDxzHIj7fYOfi8phycTnt3bv7j4MXx5wDg6EmwgkEAUfPnHF8umxZW2NZJeXQo+uNEQvmZwEGSBg4MER9/vxlUatmodMOHD1vba+zZ886Xvvii7nl6eltCB4POdbzq+AHBCaM3bTpaGKzZvSUtDRjVHh4D0F+/oqqzEwZJkkk9vEppvz9P5t18OAhOceRH+zc63oz6ssoXW5uT1avE9ECO52dh/tpacvQ3WVX7k53b9229+2kmKpIgP/cth4KCKMIkoSVzTumbB0+sTvGmPxu3Li6uxcscMeWXEsrCGtsCYwJ1ccfO67qL/fdFq+wTaRBvxcEBIaBTRMmOC9u08bVuuSj7e+UUAgHFizwVC342BNjTLyOrrZNjbSJvJIJI0c6fDt1qtcaudwtYepUB4LPr4nWWl1xuVxOAgJYP3Dg4DgPj6JYqRQvkslwtKsrXtGuzQdAEAAkCVHe3j8vqlPnvDXf5DkPhCQBaAqsfJC1HFZ+BmPMJPTt4LBj5FQHa1DyOT6HIGDPihXSrZMm+aYsWyYDPg9iG7Y+sK6WCPp/CBzmCq1s0y1gRUjYvY3vfyaujYh61f/WznuTINBLoXabVL9XRT7fZGqC9d7XXSsHIK2NbQ2FqzZscFQ6OBQvFgjY+G7hEYljxnjHN2qydlEdr6qz5nA9iu/QYWi0TIZ3TJkSUAMuczCNsrSdOSj2QkfWVhbbc7WVN65Zh1nxoV13v81E5Lc29yG2eccvV7TovM42LP4qdWYdsX/GirZyGa+4FykU5gb/k2rzubLV9g7ruQUdO7rH8nh4kbv7Cetve1fE1F9evz4+ERvrAwDwS0xMi3h3d26hm6zP70mx19XzVe1kjczumDDVb2XLsHs75893fWsR17eZ5o4xpuNDwtI2dB3Q2TZZ+b/1yMzM5K/pGq7cOmtW983DhwcvDw2dHuUgfbrM3z/DmuiTtmNHyFpPT7wkOPizdzGiVSAnEU3B6tDux9e26TL6baqTt7I8MgLA1sitfb16H2sqKuMz4g/zgpKTEf4v3YFSAUD4+vrqhMGNDxYfOrQo/+LF39ji4k8lfvWuyAYO7I0Q0ikAiOKcHJY1GjHCWPsu+KYISGaTug6ZbNBq9dMv/LrdEnH95+19qwgLowABrO7YOyEhvF/MP0r3vWVJCQBIFbfBcbGLi2lZnTqnNkyb5k/weM+My7AwPgBAfJcuH62USPCqTp06/lG18ntlUAAQ0d3k9nFNOt7eOmmGry0h9088kAKAUKlU5MrmHa9tGzS+BVgykf6bwGEV2/H9+7ddLhbjtT16jLX6H2E2OTL7tm71j5ZK86NcZFVXMjKca4uX/BUvERCCte26/7C2fY9P/xHeyRs3XIcevZY1Dk0BAr3RpKh/oeSA3YmJ7ovt7XGMh8e1gytWNMMY00BRcCUjw/nbMWOGLXZzy1xB03h9v34KszQB6m22cUKnfr1Xt+l2AWNMqOBfYt9ZCxof2m1XQqe+c/8VqP7DdTS73/Ed2q2Mt7PDMRIJVjo5PvmSz7u02MVFt5zPx/EiEY5p3Hg9xpiQvy11YsmruZWSIlrVumvGhv5ja52s9Q8eWeZs7P2KZbLVLcMzvh82tp7Vl3/RPfu3fqx5nRhjcvOwYVNj69U7t9DOLucbicSo5PGyoup47t8ybswYks8HG1vgL70TzDtemie7N+24ck37HjG2g/Ffc1jd2MTu/cetaN7pgHmpxf9iv5bPA2BouIOxGGgagHoH/WVhab8dMKzdypDOVzDG5J+NuL6hF/pu1UsESmZXtel6SFtW8fPde5d3CkBIakHD/vegQgQC4MhK0HAsAKcBMAkBKCEASYKQ4AFhUoP6LbwFwAh2yFHAo13qN9rPd5Z+/OHx/aesa5f868BhRXSyQuFamnL5CGYNAo5D/5Xcx7MlYc350fjdvMTEB4SrWePW2Rd+jfmzofg3Pah33GDmNopekp8Q2vOpOiO7mKNJDXAcgc3RwufW2MW2iEUEwgQiEcey1oWQX1x/urb7bL4jy1q+zyERv3zdK5+JXnHP7133Ul1qec6rrsMvgc1SD4QIQGAiRNJAtb66EgOgyOTCdzrI/hYXE+v0REJoT1lp/p0J0QAl8L/jTx/J46bNqvrtQgNL/i3868EBABiRyGDH9xAqdLllwQDohTW6agamNXcD48O8dQO3DLmWbZ+clJZktLprSQfzyFxtGQoOBrhdWMjZbrT3nJhFCBQYE5aMbBLAfL2Huj4CSIMp5rU7a97pERJC5mr9ap4LRS6ERwcHnHvvHlampnJgk4BkDiqGAIQA5JaVIWVystH6LJVcwQCksy/us6YIMmfLK9OTDa+0z2pbf81ajyA5dTs92WTiMIUJMC+8HwYAqf9+cJiriQhOCcBhAHQqPt4550q6XU5OXpM+c2f+9uDQ0XYmxv5B895emc1+ujnj+6E7/SUOLmHDurf5bZbyPf2FXQd67AXnG1PSlNcAAMA8SQ6Oz4tyKtY+FhvUdJuITWt+uLxjh0xTWFivNL+i5cClyrWQnAzwHBDNrXlLoWD09ZvLsi4d73T50sMTU84cLQJIq3mu7TswxtRPn86fwScpO7VanzUsIfZ7gDQAy35U+xUKoZNIJHryODcCAtr8EDFbWXQ4fiZPYPQRV2Tnda5imfQxq5ekAwDc2btRnLb/rKO6UNskqG+3h4WX0qqL80tCWn0Wffjy1aYu+ffLPnhwO/f7/l+9X3j/zJngyjJt/YhVS79TBQeBMh24HxCy7Av27o//CHOJAPBPt9MkJOU419XPV51z5kylQWtaZOS0WVQpNb2itGwgI7IXsdXq8qqn98Me7LsyHYkdLwuduNM/jZo0oqCgxNNRbO9cTguOc6iqPptr+IJ2cvjw8LZtdTJ/+20Cq+Ymkx7enwPG8NP06YEie3e5huXUFWXVe4Qirn1pkdqULRafrzx25CDHSHKbB3pXra7s2BDTFCV0chaydsIDAgmvCcEXAUPzfwWAxxSD7mgrNLO1pdXND381v7A4t6qJ2NO1UltWIZSQ7NHMc1cPGO0kB0R550ao5iZu8WggMGV8fyaqygDebg18d/4wceYIjhGyDy5nXeERoj6Mv7NUk1+wmaD4A8WebqY7549kah4+GWTUwByP5r7S6z/u1eqq9MPA0X02AIDIrfRvN+L/U6waYsTOJqGHc6mrh+xOZV7ZGoKRxlNc1cHTRy5tIkmBibITFTg2bTRb8/hxoFdI+wSvht45ZelZ0VqeqHWdZgFixkE80FHEDCjJzJ0gdpKqS27dH+QjkYQwfGlXZz/fO4RB2xMAQFtePbGsoPirkry8YTRXvUtXUFXH2dHOK++3tF+qKtQFFU8fOBY/Lhrr3DT4pm+7Zl14Tva9nTylC8GIP3dwd/UmaXoGQZGcOivvG4ZmAo0VZZ7lD/LXG6p0TtUPMvxwVblPVYlpp9QvcIUdhQn9k4KgokupLRwr+By/jpdeLBHu0OYVtNOWFDlW5WUP1hZVdigtqyji1PrfSh5ldwKZ6KHESXK37Mnj2LInRYNBwL+szcsOx7TAzdXf/ymrr2qLMUb379+H/35wWPaFpynKp+r2vfaPL6S3JYWCdRVP7wQWPSwMlLo7RRkKc9LKn+Ree+/ruRd59rxr1fdvzcq9kdme4dO5nLbUUP6wwF/rFBg+dNPKT0xG00l1fuERiYf40rVdB9qZEL5XcP1WpjqvNAsAgdTbfX9lSe5GXX7JJaB5i3WFOfzyR/nOApnDcqzX3iHtxKeldZy3aspK+hbmV/46RvVtq4adG32ITfo9eZfT+BijnzCHgQB2ty4r+wApEu1m7AUL6aoqvUmNpZpStYk1mq7L6jU7bSp4mlVdWCxyaBScfu+XZKboYpqPOjs/TPs4h8EsnZ9Tlt2CR+mPO4jE4rJHj5wFjmJac/dB/8JbD5obq6uuS9zdMw2FhVfVFZrvKQJSyu49eKQvqi4GAHAXi/87N0jEGKOE9j1TFwnqeNryH7931Mz9DOtVZ65fN/vXXXcu+vOGySMnGlSzI+f/mcEhBzn50/TZC1VTP/3l+5lL6wEATIYQ+sV4ivX7TAAeIt+MBUUEUZsB9tz/F6KmO+2aMH31rmmKTrU9IyVMQQEA/DB22scxgSGxAO8+HeKdSw7bpYc02hJbn77mvE1QCtmsmmddEwzNTj2aHfPolwrb36wfq3cTOm/pXTVt8r59PGX1C8+0pgvaPhssoXUOANBkAFqlCMLYZJKZ1FofbWmuPQCgMkjjbKYckhEArNw8u41cDaDHLPvic1/8mOMpHAcv/mYJ3deUrc2CtSXDv1s7844znAGbxVisfXQyVQkAACzHAibMRKKHWv1O7RD0LkFRs4Abj4GEluG/uro4Dx96WFWIrAwYvAGThF6x+Rp+2RHGHAvWvdJ+l7Gq5XkYMJAkCazJZB7t+A+01O8xYK87/0IZaspv8zwSEcACB3snz5l55/BRj3kPr863lZyv2kzgH0ufA0HAzi79PAyNGyHN5WupDDbRHM3TWxjSd0BfP9vN7S/AmjOvRIf/dh2PasH989qJMFFG1jW/IO87RuiwzF7IpyZdPPoYzJOu3vrGzehdSAwAgKQRI5yq0x9/J7QTOphIykiQSMpq9SIAQP/svaff2abRb6NtMYmQCRiqguOwDgEGo1oDGtY064tbF24oQEEo4e1Nln7r4JADkMkEwa5s3lGFOdONj66cWQIACNGUeYtF666ItrvsWXY3xBjXct6y+yNnPW+OmCDCvCuitR9f/g2e7eRnWS+IAMv0L9vzNftUPtt18kVsYJvdHMFyLVjufLG8z3auxDblgmeCCKGaXYJsr0HYqhew+bk1uzzC8/9bjBDWaCQBgFvXqU+4tqw81qtN2+7yTSvK0GuFzz/DOyFWh3Y/d2fjXvEbAvOvfH8TkKN3LGpe9R39iXIQf/TdCR16H1vRoU8bgN/fI+cfwZAihHU3Tx2RAEAVBowiFeZ9Qo7Nn9+o8Em165idq07sGj56VJXJ+cLkn+If/Dhp2jStnp8zesuyfbuGjx6ox7LscT+svKx6f+oEFvj6Ed+u3Ll72LAuD64Vls+9++sV1bSZQ40SjxOjoueXAUHgHUOHDnl6pzRj7s1fbu3/5JO+lWXo0Zity9N3jpocMXJbkirlk5mNcu8X9GYdXCsajx+kurNxa3jgx98e1B6I9Mq6W+KpKXyQ6x3a2b+sIMut9Npde0pkj52aNbpprMqzG7Fp0+ETny5oWJCrdga2WrZ36Ka9i08HUL/ltO03Yc+O3TuHDh1UVoCyp59SXd43aXyXh7dLYM75g79ijGFDtz6DEc87Y9Kh9bcAAJ9Piq5z78DlYZTIyeTQqPXO3gver0ieMHGSodgg1GHR0UnHkm5t6/neOC3rdSLn6Orc/orJ/CunCyLchn2lem9KS80LcSgEAIgDI0sAYXrbfUi8O/2ICZKPa/SfdXUbrC5w1ufnLMIc5uuKSreZSgrH3Vz+VZAmvyjSkPd0HuawUFdYkqAvKfz8RtJiV6yujtbn5yniZxziqYvKFotl4niMr0o1WXnf2HubN09IP/edE6c2bra3F8cigsD6/Jy5NCKHYROHtNl58zd1Htj0weX7G3kOro/4POYJU33bHhmNm0NCgK8ve9K0IitznK6koF3+rbujPZs2vSMQkBPE3vWlPk2l1Uht2knYSbChLLtz6YNHA9iqkjZd14/48nJ206+MGmiKOY4xlmsTSdIUCySBQaOdbafVnuA4jsravchdXFm9m+B0/QEACm6pRHdUv32PgV9l7yR9oJNQ3Pa+723QV6BWTvVcMtiSzO9vHTrVDFdWbq7OzohRAnCPruRMFlbpvxMzpItFMjwnfZQAHMKAWI5D/xpwvHhYopSo56qhZxHW5Sa/P22OwMVtk8iecLryy50xpMAhhqYNN3aO/vBz2kH2k52ErLxx/O4snR6tEvDxMeeyfZG0s8dliYvk/u5JGz8z6NiUftM6lgEAXP5i2wjMkyRJpJTx22GRASSBnpA8vgYxCAPH3RcIieE03zFz6JZVuyOSlh0N6tu5RFNYVPjd5NnLKirJDzQlFYUMRek5Ay4PmzX1okmnv25kBamtJgTfUBfkV307YVKCWovk1blF1eNOHPqc0hcNryhk204+uuPrHX36fMAx9luEfChJnhHTRuDidIUUEHe2jJjd/+bRx2NMMpenPAmvCgDgwbazrU1GWjj+wPakfmtiDg2eOa6k5GlB/Vw2dFbv+OX7Hbyk9+59nzxa6OWZLJDxgg5+uaKhxkR2Mbo73ShJO8H/b6bPsSIsjESoj54mTU8MOYWLHDsPieWB2sBW6ea5h3b/gSb1tyCvQKEhfdbyCc1tfpV+AXIM3Id1JUf5pWXz1JzkoB1U7ofsggU8N68ziSEhdMoahYjleO8zDlJ7WsCQxrybM0m+QFP28KHrlQubnFkO16MdHc4btOWBP02Pcto2+SP3B3tTHfiODjKXsHFRfKTbxROJHA06LY0BJAqFguAAywiCdYSLh0QCJydH+HT5Aj5hPCCQ2nlhgwmc63reF7l5XcP4B9JkQB/yXZwc7URifun1c+MNes7TwOK1jL4wOv9heTtMmLabtJo6CnkQY6L09xGn5e0c+2Xw4Znznbdt2yYROUh1jvpzw85uUDiW5ZT40QxzSVulIXgiXmL5+ZRfAQlOsfrqxwaDwf6/ChykiX5O1EVa1r8kjNU/VlZVq7pPG5jB0Ow+4PF/Dv9keLbYjj6prlL/+EHykjtiCXVUrdMf8tq04G7Djg1vlKurDlUwIWdcGzOnqvXGo/V7f33QPaxD37IHuol8z7qHRmxbN0keN2a0sI4TX+zdYBlfYBTdWXo6DjPClfJdm/fRdvQGbfG9OEN5+cdPcjQEI3M60HdUi3xGxNwUe7rcEvn6FZBiwUWlUsnZ1XG/hITkEyCNWp6z4/4JAbxywk5wle/pfhMAgLR3uMg4SNIe7c+V8dy9U0ZuXz9xsKLvMJG7o5pj7IooD5/jJMGqCKFkn4OX8298J+mV5r59xj0u8+JJZPyPueonXxYW5y8sO3bNqU4jr0kUre5QcK5oBeno+X3/xKW7CYn4ScNh7+3EBFwySpps4ztLr5kYuhAAIDIy8kVPBGHAiCSIf0fsBWNMrGnXLWX/5MkyBYRRCgijVBba2TY+UbPwO2GzDwqyiWEQ6NkmNM/2U0GWzS9QikJBqeQq0oYOR2CNYxAIXlyrS6V6PoW/hhpHz2Id1vVCbX9/Vjb0XHzFSnGHAVByy4ZBNR4DQs82IwUArEihUmxiIfh5jhiwCj9HlysACDC78cg2tmP9mBfcM68vv6ZDt/0r2nR/697KO6HNMcZoTZvuaQdnzQuB/x3v9CD5fEho1/N2XI/+/m8bHG/dwrWm6iV2HzLOVF4+nzWZ1pTdf1DAwqs39P3f8UdtARJxGCOpj4fQzsFxNOYxj6acPDBZ8dVXxNtcThK9K+mBAPDGPhHhJddutlRXqI1AEMT/uvVtHhwncZOJnIMa5I8/nLwRG03obbOj/weePB1+IDWX/gAAAABJRU5ErkJggg==" alt="Auchithyam">
+    <div class="brand-txt">
+      <h1>తెలుగు సంప్రదాయ వ్యాకరణ అధ్యయనం</h1>
+    </div>
+  </div>
+  <div class="right">
+    <button class="btn" id="settings" style="display:none">Connection</button>
+    <button class="navtoggle" id="navtoggle" type="button" aria-label="మెనూ" title="మెనూ">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<div class="sidebackdrop" id="sidebackdrop"></div>
+<aside class="sidepanel" id="sidepanel" aria-hidden="true">
+  <div class="sp-head">
+    <div class="who" id="who" style="display:none">
+      <img id="who-pic" class="who-pic" alt="">
+      <span id="who-name" class="who-name"></span>
+    </div>
+    <span id="quota" class="quota" title="వాడిన ప్రశ్నలు / మొత్తం పరిమితి"></span>
+    <button class="sp-close" id="navclose" type="button" aria-label="మూయు">✕</button>
+  </div>
+  <div class="sp-body">
+<nav class="tools sp-nav" id="tools" style="display:none">
+  <button class="tool" data-page="chat">స్వాగతం</button>
+  <button class="tool" data-page="chatbot">సంభాషణ</button>
+  <button class="tool" data-page="text">గ్రంథము</button>
+  <button class="tool" data-page="quiz">పరీక్షణ</button>  <button class="tool" data-page="saved">చరిత్ర</button>
+  <button class="tool" data-page="dashboard">డాష్‌బోర్డ్</button>
+  <span class="navtools">
+    <a class="navhelp" id="navhelp" href="rts_guide.html" target="_blank" rel="noopener"
+       title="తెలుగు టైపింగ్ సహాయం" aria-label="Typing help"><span class="nh-ic" aria-hidden="true">⌨</span><span class="nh-tx">సహాయం</span></a>
+    <button class="fsbtn" id="themebtn" type="button" title="రంగు ఎంచుకోండి" aria-label="Theme">🎨</button>
+    <button class="fsbtn" id="refreshbtn" type="button" title="నవీన సంస్కరణను తెచ్చుకొను" aria-label="Refresh app">↻</button>
+  </span>
+</nav>
+  </div>
+  <div class="sp-foot">
+    <button class="sp-logout" id="logout" style="display:none" title="నిష్క్రమించు">నిష్క్రమించు</button>
+  </div>
+</aside>
+<div id="themepop" class="themepop" style="display:none"></div>
+<div id="app" style="flex:1;display:flex;flex-direction:column;min-height:0"></div>
+<div id="page" class="page" style="display:none"><div class="page-hd"><button class="pback" id="page-close">← స్వాగతం</button><h2 id="page-title"></h2></div><div class="page-body" id="page-body"></div></div>
+<footer class="foot">
+  <span class="tel">Developed by శతావధాని డా. రాంభట్ల పార్వతీశ్వర శర్మ</span>
+  <span class="sep">·</span>
+  <span>© 2026</span>
+  <span class="sep">·</span>
+  <span id="buildtag">build v101</span>
+</footer>
+
+<script>
+const PROJECT_URL = "https://qndkvizszwdvhrccjxtr.supabase.co";
+// ---- EDITABLE WORDING ----
+// Shown when the question is not covered by the grammar texts.
+// <పదము> is replaced by the user's own word. Edit the sentence freely.
+const NOT_FOUND_TEMPLATE = '"<పదము>" కు సంబంధించిన వ్యాకరణవిశేషాలు అందుబాటులో లేవు.';
+const FN = "/functions/v1/bala-rag";
+const $ = id => document.getElementById(id);
+const app = $('app');
+// ---- Lekhini converter, self-contained -------------------------------------
+// Keys from lekhini.org's published table. Longest match wins. Rules that the
+// first attempt got wrong, all now explicit:
+//   * a consonant with no vowel after it is the plain letter (inherent a), not
+//     consonant+virama — unless another consonant follows, which forms a conjunct;
+//   * n/m before a DIFFERENT consonant, or at the end of a word, is the anusvara,
+//     but n/m before ITSELF is a geminate conjunct (అమ్మ, ఉన్నారు);
+//   * @m and @M both give ఁ;  @h gives ః;
+//   * ^ is a virama, and is ignored where one is already present.
+var VI = '\u0C4D';
+var LK_CONS = {
+  'ksh':'క్ష','~zh':'ఴ','~tr':'ౚ','~si':'౷','~sr':'౜',
+  '~l':'ఌ','~L':'ౡ','~m':'ఙ','~n':'ఞ','~c':'ౘ','~j':'ౙ','~r':'ఱ','~z':'ఴ',
+  'kh':'ఖ','gh':'ఘ','ch':'చ','Ch':'ఛ','Sh':'ష','jh':'ఝ','th':'థ','dh':'ధ','ph':'ఫ','bh':'భ',
+  'sh':'ష','lh':'ళ','Th':'ఠ','Dh':'ఢ',
+  'K':'ఖ','G':'ఘ','C':'ఛ','J':'ఝ','T':'ట','D':'డ','N':'ణ',
+  't':'త','d':'ద','n':'న','p':'ప','P':'ఫ','f':'ఫ','b':'బ','B':'భ','m':'మ',
+  'y':'య','r':'ర','l':'ల','v':'వ','w':'వ','S':'శ','s':'స','h':'హ','L':'ళ','x':'క్ష',
+  'k':'క','g':'గ','c':'చ','j':'జ'
+};
+var LK_VOW = {
+  'ou':'ఔ','au':'ఔ','ai':'ఐ','ee':'ఈ','ii':'ఈ','ia':'ఈ','uu':'ఊ','oo':'ఊ',
+  'ea':'ఏ','ae':'ఏ','oa':'ఓ','oe':'ఓ','aa':'ఆ','Ru':'ౠ',
+  'A':'ఆ','I':'ఈ','U':'ఊ','E':'ఏ','O':'ఓ','R':'ఋ',
+  'a':'అ','i':'ఇ','u':'ఉ','e':'ఎ','o':'ఒ'
+};
+var LK_SIGN = {
+  'ou':'ౌ','au':'ౌ','ai':'ై','ee':'ీ','ii':'ీ','ia':'ీ','uu':'ూ','oo':'ూ',
+  'ea':'ే','ae':'ే','oa':'ో','oe':'ో','aa':'ా','Ru':'ౄ',
+  'A':'ా','I':'ీ','U':'ూ','E':'ే','O':'ో','R':'ృ',
+  'a':'','i':'ి','u':'ు','e':'ె','o':'ొ'
+};
+function keysOf(m){ return Object.keys(m).sort(function(a,b){ return b.length-a.length; }); }
+var CONS_K = keysOf(LK_CONS), VOW_K = keysOf(LK_VOW);
+
+function lekhini(text){
+  var out = '', i = 0;
+  function matchCons(p){ for (var k=0;k<CONS_K.length;k++) if (text.substr(p,CONS_K[k].length)===CONS_K[k]) return CONS_K[k]; return null; }
+  function matchVow(p){ for (var k=0;k<VOW_K.length;k++) if (text.substr(p,VOW_K[k].length)===VOW_K[k]) return VOW_K[k]; return null; }
+  var lastWasVirama = false, lastWasVowel = false;
+
+  while (i < text.length) {
+    var ch = text[i];
+    if (text.substr(i,2)==='@m' || text.substr(i,2)==='@M') { out += '\u0C01'; i+=2; lastWasVirama=false; lastWasVowel=true; continue; }
+    if (text.substr(i,2)==='@h') { out += '\u0C03'; i+=2; lastWasVirama=false; lastWasVowel=true; continue; }
+    if (text.substr(i,3)==='~||') { out += '\u0965'; i+=3; lastWasVirama=false; continue; }
+    if (text.substr(i,2)==='~|') { out += '\u0964'; i+=2; lastWasVirama=false; continue; }
+    if (text.substr(i,2)==='$$') { out += '\u20B9'; i+=2; lastWasVirama=false; continue; }
+    if (ch==='^') { if (!lastWasVirama) { out += VI; lastWasVirama = true; } i+=1; continue; }
+    if (ch==='&') { i+=1; continue; }                    // combiner: suppress anusvara only
+    if (ch==='M') { out += '\u0C02'; i+=1; lastWasVirama=false; lastWasVowel=true; continue; }
+    if (ch===' '||ch==='\n'||ch==='\t') { out += ch; i+=1; lastWasVirama=false; continue; }
+    if (!/[A-Za-z~$]/.test(ch)) { out += ch; i+=1; lastWasVirama=false; continue; }
+
+    var c = matchCons(i);
+    if (c) {
+      var cons = LK_CONS[c], j = i + c.length;
+      // n/m: geminate -> conjunct; before another consonant -> anusvara; at end -> anusvara
+      // look past an & when deciding what follows
+      var jj = (text[j] === '&') ? j + 1 : j;
+      if (c === 'n' || c === 'm') {
+        var nx = matchCons(jj);
+        if (nx === c && text[j] !== '&') { out += cons + VI; i = j; lastWasVirama = true; continue; }
+        if (text[j] === '^') { out += cons + VI; i = j; lastWasVirama = true; continue; }
+        var vAfter = matchVow(jj);
+        // an & suppresses the anusvara and forces the conjunct
+        if (nx && !vAfter && text[j] !== '&') { out += '\u0C02'; i = j; lastWasVirama = false; continue; }
+        if (jj >= text.length && lastWasVowel) {        // word-final n or m, after a vowel
+          out += (c === 'm') ? '\u0C02' : cons + VI;   // m -> anusvara, n -> న్
+          i = j; lastWasVirama = (c !== 'm'); continue;
+        }
+      }
+      var v = matchVow(j);
+      if (v !== null) { out += cons + LK_SIGN[v]; i = j + v.length; lastWasVirama = false; lastWasVowel = true; }
+      else {
+        var j2 = (text[j] === '&') ? j + 1 : j;
+        var nx2 = matchCons(j2);
+        if (nx2 || text[j] === '^') { out += cons + VI; lastWasVirama = true; lastWasVowel = false; }
+        else { out += cons; lastWasVirama = false; lastWasVowel = true; }   // inherent a
+        i = j;
+      }
+      continue;
+    }
+    var vv = matchVow(i);
+    if (vv !== null) { out += LK_VOW[vv]; i += vv.length; lastWasVirama = false; lastWasVowel = true; continue; }
+    out += ch; i += 1; lastWasVirama = false;
+  }
+  return out;
+}
+
+const esc = s => (s==null?'':String(s)).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const md = s => {
+  const inline = t => esc(t)
+    .replace(/\*\*([^*\n]+)\*\*/g,'<strong>$1</strong>')
+    .replace(/(^|[^*])\*([^*\n]+)\*/g,'$1<em>$2</em>')
+    .replace(/`([^`\n]+)`/g,'<code>$1</code>');
+
+  const out = [], stack = [];
+  const closeOne = () => {
+    const top = stack.pop();
+    if (!top.items.length) return;
+    const depth = stack.length;
+    const html = '<'+top.type+' class="lv'+depth+'">'+top.items.join('')+'</'+top.type+'>';
+    if (stack.length && stack[stack.length-1].items.length) {
+      const p = stack[stack.length-1].items;
+      p[p.length-1] = p[p.length-1].replace(/<\/li>$/, html+'</li>');
+    } else out.push(html);
+  };
+  const closeAll = () => { while (stack.length) closeOne(); };
+  let inRupa = false;   // inside a రూపసాధన section
+  let rstep = 0;         // step counter for the రూపసాధన flowchart
+  const item = (type, level, text) => {
+    level = Math.min(level, 2);
+    while (stack.length > level+1) closeOne();
+    if (stack.length === level+1 && stack[stack.length-1].type !== type) closeOne();
+    while (stack.length < level+1) stack.push({type: type, items: []});
+    stack[stack.length-1].items.push('<li>'+inline(text)+'</li>');
+  };
+
+  (s==null?'':String(s)).split('\n').forEach(raw => {
+    const line = raw.replace(/\s+$/,'');
+    let m;
+    if ((m = line.match(/^(\s*)[-*•]\s+(.*)$/))) {
+      if (inRupa) {
+        const body = m[2].replace(/^▸\s*/, '');
+        const parts = body.split(/\s*→\s*/);
+        const head = parts[0];
+        const tail = parts.slice(1).join(' → ');
+        const rm = head.match(/^(.*?)\s*(\([^)]*\))\s*$/);
+        const rule = rm ? rm[1] : head;
+        const ref = rm ? rm[2] : '';
+        const isBase = !tail && !ref;
+        closeAll();
+        rstep++;
+        out.push('<div class="rupastep' + (isBase ? ' base' : '') + '">' +
+          '<span class="rp-num' + (isBase ? ' sym' : '') + '">' + (isBase ? '▸' : rstep) + '</span>' +
+          '<div class="rp-rule">' + inline(rule) +
+          (ref ? '<span class="rp-ref">' + esc(ref) + '</span>' : '') + '</div>' +
+          (tail ? '<div class="rp-out">' + inline(tail) + '</div>' : '') + '</div>');
+        return;
+      }
+      item('ul', Math.floor(m[1].replace(/\t/g,'  ').length/2), m[2]); return; }
+    if ((m = line.match(/^(\s*)\d+[.)]\s+(.*)$/))) { item('ol', Math.floor(m[1].replace(/\t/g,'  ').length/2), m[2]); return; }
+    if ((m = line.match(/^(#{1,6})\s+(.*)$/))) { closeAll(); inRupa = /రూపసాధన/.test(m[2]); rstep = 0; out.push('<div class="hd h'+Math.min(m[1].length,3)+'">'+inline(m[2])+'</div>'); return; }
+    // రూపసాధన step: '▸ rule (ref) → result'. Consecutive steps form a chain.
+    if ((m = line.match(/^\s*▸\s*(.*)$/))) {
+      const body = m[1];
+      const parts = body.split(/\s*→\s*/);
+      const head = parts[0];
+      const tail = parts.slice(1).join(' → ');
+      // pull a trailing (…) reference out of the rule line
+      const rm = head.match(/^(.*?)\s*(\([^)]*\))\s*$/);
+      const rule = rm ? rm[1] : head;
+      const ref = rm ? rm[2] : '';
+      const isBase = !tail && !ref;
+      closeAll();
+      rstep++;
+      out.push('<div class="rupastep' + (isBase ? ' base' : '') + '">' +
+        '<span class="rp-num' + (isBase ? ' sym' : '') + '">' + (isBase ? '▸' : rstep) + '</span>' +
+        '<div class="rp-rule">' + inline(rule) +
+        (ref ? '<span class="rp-ref">' + esc(ref) + '</span>' : '') + '</div>' +
+        (tail ? '<div class="rp-out">' + inline(tail) + '</div>' : '') +
+        '</div>');
+      return;
+    }
+    // A sutra on its own line with its reference -> blue text, reference right-aligned below.
+    // Runs BEFORE the plain-quote rule, and accepts a leading '>' so a quoted sutra gets the same look.
+    if (!/^\s*([-*•]|\d+[.)]|#)/.test(line) && (m = line.match(/^\s*>?\s*(.*?)\s*\(((?:బా|ప్రౌ|సాహి|సాహిత్య)[^)]*)\)\s*$/))) {
+      closeAll();
+      out.push('<div class="sutraline"><div class="sutra-txt">'+inline(m[1])+'</div><div class="sutra-ref">('+esc(m[2])+')</div></div>');
+      return;
+    }
+    if ((m = line.match(/^\s*>\s?(.*)$/))) { closeAll(); out.push('<div class="sutra">'+inline(m[1])+'</div>'); return; }
+    if (!line.trim()) return;
+    closeAll(); out.push('<p>'+inline(line)+'</p>');
+  });
+  closeAll();
+  return out.join('');
+};
+let CFG = null, HISTORY = [];
+
+function connectScreen(u,k,msg,type){
+  $('settings').style.display='none'; $('tools').style.display='none';
+  app.innerHTML =
+    '<div class="wrap"><div class="card">'+
+    '<h2>Connect the chatbot</h2>'+
+    '<p class="sub">Conversation is sent to the <code>bala-rag</code> Edge Function, which retrieves the relevant sutras each turn and lets the tutor answer with full context.</p>'+
+    '<label>Project URL</label><input id="u" value="'+esc(u||PROJECT_URL)+'" spellcheck="false">'+
+    '<label>Anon / publishable key</label><input id="k" type="password" value="'+esc(k||'')+'" placeholder="paste your legacy anon key (starts with eyJ…)" spellcheck="false">'+
+    '<div class="row"><button class="btn primary" id="go">Start chatting</button>'+
+    '<label class="remember"><input type="checkbox" id="remember" checked> Remember in this browser</label></div>'+
+    '<div class="msg '+(type||'')+'" id="cmsg">'+esc(msg||'')+'</div>'+
+    '<div class="note-sm">Use the <b>legacy anon key</b> (starts with <code>eyJ…</code>) — the newer <code>sb_publishable_…</code> key is rejected with <b>401</b> by JWT-verified functions. Also set the Gemini key on the function (<code>supabase secrets set GEMINI_API_KEY=…</code> — free from aistudio.google.com) and load the embeddings.</div>'+
+    '</div></div>';
+  $('go').onclick=()=>{
+    const uu=$('u').value.trim(), kk=$('k').value.trim();
+    if(!uu||!kk){ $('cmsg').className='msg err'; $('cmsg').textContent='Enter both the project URL and the key.'; return; }
+    CFG={url:uu.replace(/\/$/,''),key:kk};
+    if($('remember').checked){ localStorage.setItem('bala_url',CFG.url); localStorage.setItem('bala_key',CFG.key); }
+    else { localStorage.removeItem('bala_url'); localStorage.removeItem('bala_key'); }
+    startChat();
+  };
+}
+
+/* The landing page (స్వాగతం) shows the invocation verses only. The chatbot
+   interface itself lives on its own page, కొత్త సంభాషణ. */
+var WELCOME_HTML = '<div class="empty" id="welcome">'+
+        '<div class="vwrap">'+
+          '<div class="vbox">'+
+            '<span class="vh">కం.</span>   శ్రీలతకుం బ్రాఁకయి వృషశైలంబున వెలసి తనదు చాయ కెలయు ధ<br>'+
+            'న్యాళి దగ మాన్చి కోర్కులు  చాలంగా నొసఁగు కల్పసాలముఁ గొలుతున్. <span class="vr">(బా. వ్యా. అవ.)</span>'+
+          '</div>'+
+          '<div class="vbox">'+
+            '<span class="vh">కం.</span>   సత్యము శ్రేయము జనులకు సత్యము దక్కొండు లేదు సద్ధర్మమదే<br>'+
+            'యత్యలఘు తపః ఫలమిడు నిత్యతఁ బాటిల్లు దాన నిఖిలార్థంబుల్. <span class="vr">(ప్రౌ. వ్యా. అవ.)</span>'+
+          '</div>'+
+        '</div>'+
+        '<h2>నమస్కారం! తెలుగు సంప్రదాయ వ్యాకరణాధ్యయనాన్ని ప్రారంభించండి.</h2>'+
+        '<p>సంధి, సమాసము, కారకములు, సూత్రములు, ఉదాహరణలు, సంజ్ఞలు, పరిభాష... ఏదైనా అడగండి.</p>'+
+      '</div>';
+var WELCOME_HOME = WELCOME_HTML.replace(' id="welcome"','');
+var COMPOSER_HTML = '<div class="composer"><div class="in">'+
+      '<label id="rtswrap" title="ఆంగ్ల అక్షరములలో టైపు చేయండి — తెలుగులో మారును" style="display:flex;align-items:center;gap:5px;flex:none;cursor:pointer;font-size:12.5px;color:var(--ink-dim);user-select:none"><input type="checkbox" id="rtsbox" checked style="cursor:pointer;accent-color:var(--accent)"><span>A-అ</span></label><textarea id="q" rows="1" placeholder="అడగండి…"></textarea>'+
+      '<button class="btn primary" id="send" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></button>'+
+    '</div>'+
+    '<button class="egline" id="egline" type="button" onclick="useEg()"></button>'+
+    '</div>';
+function startChat(){
+  HISTORY=[];
+  $('settings').style.display='none';
+  $('tools').style.display='flex';
+  /* An installed PWA or WebView can start with a desktop-width layout viewport
+     (innerWidth near 980 on a phone). Re-asserting the viewport meta forces a
+     re-layout at device width. */
+  (function(){
+    function fixViewport(){
+      var m=document.querySelector('meta[name="viewport"]');
+      if(!m){ m=document.createElement('meta'); m.name='viewport'; document.head.appendChild(m); }
+      m.setAttribute('content','width=device-width, initial-scale=1.0, viewport-fit=cover');
+      var wide = window.innerWidth > 700 && (navigator.maxTouchPoints||0) > 0
+                 && window.innerWidth / window.innerHeight > 0.9;
+      if(wide){ document.documentElement.style.width='100%'; document.body.style.width='100%'; }
+    }
+    fixViewport();
+    window.addEventListener('orientationchange', function(){ setTimeout(fixViewport, 120); });
+  })();
+
+  /* ---- side panel open/close ---- */
+  (function(){
+    var panel=$('sidepanel'), back=$('sidebackdrop'), tog=$('navtoggle'), close=$('navclose');
+    function open(){ if(!panel) return; panel.classList.add('on'); panel.setAttribute('aria-hidden','false');
+      if(back) back.classList.add('on'); if(tog) tog.classList.add('on'); }
+    function shut(){ if(!panel) return; panel.classList.remove('on'); panel.setAttribute('aria-hidden','true');
+      if(back) back.classList.remove('on'); if(tog) tog.classList.remove('on'); }
+    window.__sideOpen=open; window.__sideShut=shut;
+    if(tog) tog.onclick=function(){ panel.classList.contains('on') ? shut() : open(); };
+    if(close) close.onclick=shut;
+    if(back) back.onclick=shut;
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape') shut(); });
+  })();
+  document.querySelectorAll('#tools .tool').forEach(function(b){ b.onclick=function(){document.querySelectorAll('#tools .tool').forEach(function(x){ x.classList.remove('on'); });b.classList.add('on'); pageFor(b.getAttribute('data-page')); if(window.__sideShut) window.__sideShut(); }; });
+  $('page-close').onclick=goHome;
+  app.innerHTML = '<div class="chat"><div class="thread">'+WELCOME_HOME+'</div></div>'+
+    '<div class="landing-cta"><button class="btn primary" id="open-chatbot" type="button">కొత్త సంభాషణ ప్రారంభించండి →</button></div>';
+  var ob=$('open-chatbot'); if(ob) ob.onclick=function(){ pageFor('chatbot'); };
+}
+/* Delegated on the document so the handlers cannot be lost when the chat page
+   is re-rendered. */
+document.addEventListener('click', function(e){
+  var t=e.target;
+  if(t && t.closest && t.closest('#send')){ e.preventDefault(); trySend(); }
+});
+document.addEventListener('keydown', function(e){
+  var t=e.target;
+  if(e.key==='Enter' && !e.shiftKey && t && t.id==='q'){ e.preventDefault(); trySend(); }
+});
+function pageChatbot(){
+  if(!AUTH.allowed['chatbot']){ openPage('కొత్త సంభాషణ','<p class="sh-sub">ఈ పేజీకి అనుమతి లేదు.</p>'); return; }
+  openPage('కొత్త సంభాషణ',
+    '<div class="chat"><div class="thread" id="thread"><div class="chat-hello" id="welcome">మీ ప్రశ్న అడగండి.</div></div></div>'
+    + '<div class="composer"><div class="in">'
+    +   '<label id="rtswrap" title="ఆంగ్ల అక్షరములలో టైపు చేయండి — తెలుగులో మారును" style="display:flex;align-items:center;gap:5px;flex:none;cursor:pointer;font-size:12.5px;color:var(--ink-dim);user-select:none"><input type="checkbox" id="rtsbox" checked style="cursor:pointer;accent-color:var(--accent)"><span>A-అ</span></label><textarea id="q" rows="1" placeholder="అడగండి…"></textarea>'
+    +   '<button class="btn primary" id="send" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></button>'
+    +   '<p class="limit-note" id="limit-note" style="display:none"></p>'
+    + '</div></div>',
+    function(){
+      var q=$('q');
+      if(q) q.addEventListener('input',function(){ q.style.height='auto'; q.style.height=Math.min(q.scrollHeight,140)+'px'; });
+      var hd=document.querySelector('.page-hd');
+      if(hd && !hd.querySelector('#clear')){
+        var cb=document.createElement('button');
+        cb.className='clearbadge'; cb.id='clear'; cb.type='button';
+        cb.title='ఈ సంభాషణను తొలగించు';
+        cb.textContent='🗑 సంభాషణ చెరిపివేయి';
+        hd.appendChild(cb);
+      }
+      var cl=$('clear');
+      if(cl){
+        cl.style.display='inline-block';
+        cl.onclick=function(){
+          if(!window.confirm('ఈ సంభాషణను తొలగించాలా? చరిత్ర (చరిత్ర పేజీ) భద్రముగా ఉండును.')) return;
+          cl.disabled=true;
+          clearChatStore().then(function(){ HISTORY=[]; pageChatbot(); });
+        };
+      }
+      $('page-body').classList.add('chatpage');
+      restoreChat();
+      dbLoadChat().then(function(got){ if(got) restoreChat(); });
+      loadLimitState();
+      if(window.matchMedia('(pointer:fine)').matches && q) q.focus();
+    });
+}
+
+var EG_QS=[
+  'సంధి అంటే ఏమిటి? దానికి ఉదాహరణ చెప్పు',
+  'కారకములు ఎన్ని రకములు?',
+  'ఉకార సంధి గురించి పూర్తిగా తెలియజేయి',
+  'ఇకార సంధి గురించి పూర్తిగా తెలియజేయి',
+  'అపదాదిస్వర సంధి అంటే పూర్తిగా చెప్పు',
+  'యడాగమం వచ్చే సమాచారం అంతా కావాలి',
+  'సరళములు ఆదేశంగా వచ్చే సంధుల గురించి పూర్తిగా వివరించు',
+  'కృతోత్కము, వ్యవస్థిత విభాష, అనుదంతము వంటి వాటిని పూర్తిగా వివరించు',
+  'రామ ప్రాతిపదికగా వచ్చే అన్ని రూపాలను సూత్రం, ఉదాహరణలు, వ్యాఖ్యానంతో సహా తెలియజేయి',
+  'కర్మధారయ సమాసము గురించి పూర్తిగా వివరించు',
+  'రామాశాస్త్రి పూర్తిగా వివరించు',
+  'కృష్ణాశాస్త్రి సాధురూపమేనా తెలియజేయి'
+];
+var EG_T=null, EG_I=0;
+function useEg(){
+  var q=document.getElementById('q');
+  if(!q) return;
+  q.value=EG_QS[EG_I % EG_QS.length];
+  q.focus();
+  try{ q.dispatchEvent(new Event('input')); }catch(e){}
+}
+function startEgRotate(q){
+  if(EG_T){ clearInterval(EG_T); EG_T=null; }
+  if(!q) return;
+  var line=document.getElementById('egline');
+  var paint=function(){
+    var t=EG_QS[EG_I % EG_QS.length];
+    q.setAttribute('placeholder', t+'  →');
+    if(line){ line.textContent='ఉదాహరణ: '+t; line.title='నొక్కి వాడండి'; }
+  };
+  paint();
+  EG_T=setInterval(function(){ EG_I=(EG_I+1)%EG_QS.length; paint(); }, 4500);
+}
+function bubble(role, html, meta){
+  const t=document.createElement('div'); t.className='turn '+role;
+  let inner='<div class="av '+(role==='user'?'u':'a')+'">'+(role==='user'?'ప్రశ్న:':'సమా.')+'</div><div class="bub">'+html;
+  if(role==='assistant' && meta && meta.a){
+    inner+='<div class="ans-actions"><button class="savebtn" type="button">☆ సేవ్</button><button class="copybtn" type="button">⧉ కాపీ</button></div>';
+  }
+  inner+='</div>';
+  t.innerHTML=inner;
+  if(role==='assistant' && meta && meta.a){
+    const sb=t.querySelector('.savebtn');
+    if(sb) sb.addEventListener('click', function(){ saveAnswer(meta.q, meta.a, sb); });
+    const cb=t.querySelector('.copybtn');
+    if(cb) cb.addEventListener('click', function(){ try{ navigator.clipboard.writeText(meta.a); cb.textContent='✓ కాపీ అయింది'; }catch(e){} });
+  }
+  return t;
+}
+async function send(override){
+  const q=$('q');
+  const text = override ? override.prompt : (q ? q.value.trim() : '');
+  if(!text) return;
+  const shown = override ? (override.display || override.prompt) : text;
+  const thread=$('thread'); const w=$('welcome'); if(w) w.remove();
+  if(!override && q){ q.value=''; q.style.height='auto'; }
+  thread.appendChild(bubble('user','<p>'+esc(shown)+'</p>'));
+  HISTORY.push({role:'user', content:text});
+  const load=document.createElement('div'); load.className='turn';
+  load.innerHTML='<div class="av a thinking">సమా.</div><div class="bub"><div class="loading"><span class="dot"></span><span class="dot"></span><span class="dot"></span> ధారణ చేస్తోంది…</div></div>';
+  thread.appendChild(load); load.scrollIntoView({behavior:'smooth',block:'end'});
+  $('send').disabled=true;
+  try{
+    const res=await fetch(CFG.url+FN,{method:'POST',
+      headers:{'Content-Type':'application/json','Authorization':'Bearer '+CFG.key,'apikey':CFG.key},
+      body:JSON.stringify({messages:HISTORY, match_count:120, not_found:NOT_FOUND_TEMPLATE, stream:true})});
+    if(res.status===401) throw new Error('401 Unauthorized — the key was rejected. Edge Functions only accept the legacy anon JWT key (starts with "eyJ…"), not the newer "sb_publishable_…" key. Get it from Supabase → Project Settings → API Keys → Legacy API keys, and paste that.');
+    let answer='';
+    const ctype=res.headers.get('content-type')||'';
+    if(res.ok && ctype.indexOf('text/event-stream')>=0 && res.body){
+      const live=document.createElement('div'); live.className='bub';
+      live.innerHTML='<div class="md"></div>';
+      const liveMd=live.firstChild;
+      load.querySelector('.bub').replaceWith(live);
+      const rd=res.body.getReader(); const dec=new TextDecoder(); let buf='';
+      while(true){
+        const rr=await rd.read(); if(rr.done) break;
+        buf+=dec.decode(rr.value,{stream:true});
+        let k;
+        while((k=buf.indexOf('\n'))>=0){
+          const line=buf.slice(0,k).trim(); buf=buf.slice(k+1);
+          if(line.indexOf('data:')!==0) continue;
+          let o; try{ o=JSON.parse(line.slice(5).trim()); }catch(_){ continue; }
+          if(o.t){ answer+=o.t; liveMd.innerHTML=md(answer); }
+          if(o.final) answer=o.final;
+          if(o.error) throw new Error(o.error);
+        }
+      }
+    } else {
+      const data=await res.json().catch(()=>({}));
+      if(!res.ok||data.error) throw new Error(data.error? (data.error+(data.detail?(' — '+data.detail):'')) : ('HTTP '+res.status));
+      answer=data.answer||'(no answer)';
+    }
+    if(!answer) answer='(no answer)';
+    HISTORY.push({role:'assistant', content:answer});
+    load.remove();
+    thread.appendChild(bubble('assistant',md(answer),{q:shown,a:answer}));
+    saveChat();
+    recordQA(shown, answer);
+  }catch(e){
+    load.remove();
+    thread.appendChild(bubble('assistant','<p style="color:#c0392b">లోపం: '+esc(String(e && e.message || e).slice(0,300))+'</p>'));
+  }finally{
+    $('send').disabled=false; if(window.matchMedia('(pointer:fine)').matches && q) q.focus();
+    thread.lastChild.scrollIntoView({behavior:'smooth',block:'end'});
+  }
+}
+
+function openPage(title, inner, ready){
+  // the header is shared, so drop the chat-only clear badge before drawing a page
+  var hd0=document.querySelector('.page-hd');
+  if(hd0){ var oldc=hd0.querySelector('#clear'); if(oldc && oldc.parentNode) oldc.parentNode.removeChild(oldc); }
+  $('page-body').classList.remove('chatpage');
+  $('page-title').textContent=title;
+  $('page-body').innerHTML=inner;
+  $('page').style.display='flex';
+  $('page-body').scrollTop=0;
+  if(ready) ready();
+}
+function closePage(){
+  var hd1=document.querySelector('.page-hd');
+  if(hd1){ var oldc1=hd1.querySelector('#clear'); if(oldc1 && oldc1.parentNode) oldc1.parentNode.removeChild(oldc1); }
+  $('page').style.display='none';
+  var t=document.querySelector('#tools .tool[data-page="chat"]');
+  if(t){ document.querySelectorAll('#tools .tool').forEach(function(x){ x.classList.remove('on'); }); t.classList.add('on'); }
+}
+
+
+function pageFor(name){
+  if(name==='chatbot') return pageChatbot();
+  if(name==='dashboard') return pageDashboard();
+  if(name==='saved') return pageSaved();
+  if(name==='text') return pageText();
+  if(name==='quiz') return pageQuiz();
+  closePage();
+}
+
+
+/* Every key is namespaced by the signed-in account, so two people using the same
+   browser never see each other's conversation or history. */
+function savedKey(){ return 'bala_saved_v1' + (AUTH && AUTH.user ? ':' + AUTH.user.id : ''); }
+function chatKey(){ return 'bala_chat_v1' + (AUTH && AUTH.user ? ':' + AUTH.user.id : ''); }
+function loadChat(){ try{ var o=JSON.parse(localStorage.getItem(chatKey())||'null'); return (o&&Array.isArray(o.h)&&o.h.length)?o:null; }catch(e){ return null; } }
+function saveChat(){ try{ localStorage.setItem(chatKey(), JSON.stringify({h:HISTORY, t:Date.now()})); }catch(e){} dbSaveChat(); }
+/* The database is the source of truth so the conversation follows the account to any
+   device; localStorage stays as a cache so the restore is instant. */
+var _dbT=null;
+function dbSaveChat(){
+  if(!AUTH.sb || !AUTH.user) return;
+  clearTimeout(_dbT);
+  _dbT=setTimeout(function(){
+    AUTH.sb.from('app_chats').upsert({
+      user_id: AUTH.user.id,
+      messages: HISTORY,
+      history: loadSaved(),
+      updated_at: new Date().toISOString()
+    },{onConflict:'user_id'}).then(function(res){
+      if(res && res.error) console.warn('chat save failed:', res.error.message);
+    });
+  }, 500);
+}
+function dbLoadChat(){
+  if(!AUTH.sb || !AUTH.user) return Promise.resolve(false);
+  return AUTH.sb.from('app_chats').select('messages,history').eq('user_id',AUTH.user.id).maybeSingle()
+    .then(function(r){
+      var row=r && r.data;
+      if(!row) return false;
+      if(Array.isArray(row.messages) && row.messages.length){
+        HISTORY=row.messages.slice();
+        try{ localStorage.setItem(chatKey(), JSON.stringify({h:HISTORY,t:Date.now()})); }catch(e){}
+      }
+      if(Array.isArray(row.history) && row.history.length) storeSaved(row.history.slice(0,300));
+      return true;
+    })
+    .catch(function(){ return false; });
+}
+function dbClearChat(){
+  if(!AUTH.sb || !AUTH.user) return Promise.resolve();
+  return AUTH.sb.from('app_chats')
+    .upsert({user_id:AUTH.user.id, messages:[], history:loadSaved(), updated_at:new Date().toISOString()},{onConflict:'user_id'})
+    .then(function(){}).catch(function(){});
+}
+function clearChatStore(){
+  try{ localStorage.removeItem(chatKey()); }catch(e){}
+  // The DB write must be awaited by the caller: pageChatbot() re-reads app_chats,
+  // and when this was fire-and-forget that read raced the delete and put the old
+  // conversation back, so the chat only ever cleared after a fresh login.
+  return dbClearChat();
+}
+function clearHistoryStore(){
+  try{ localStorage.removeItem(savedKey()); }catch(e){}
+  if(AUTH.sb && AUTH.user){
+    AUTH.sb.from('app_chats').upsert({user_id:AUTH.user.id, messages:HISTORY, history:[],
+      updated_at:new Date().toISOString()},{onConflict:'user_id'}).then(function(){}).catch(function(){});
+  }
+}
+function recordQA(q,a){
+  if(!q||!a) return;
+  var arr=loadSaved(), i=-1;
+  for(var k=0;k<arr.length;k++){ if(arr[k].a===a){ i=k; break; } }
+  if(i>=0) arr.splice(i,1);
+  arr.unshift({q:q, a:a, ts:Date.now(), note:(i>=0?arr[i]&&arr[i].note:'')||''});
+  storeSaved(arr.slice(0,300));
+}
+function restoreChat(){
+  var saved=loadChat();
+  if(!saved) return false;
+  var thread=$('thread'); if(!thread) return false;
+  HISTORY = saved.h.slice();
+  thread.innerHTML='';
+  saved.h.forEach(function(m){
+    if(m.role==='user') thread.appendChild(bubble('user','<p>'+esc(m.content)+'</p>'));
+    else thread.appendChild(bubble('assistant', md(m.content), {q:'', a:m.content}));
+  });
+  var last=thread.lastChild; if(last && last.scrollIntoView) last.scrollIntoView({block:'end'});
+  return true;
+}
+function loadSaved(){ try{ var a=JSON.parse(localStorage.getItem(savedKey())||'[]'); return Array.isArray(a)?a:[]; }catch(e){ return []; } }
+function storeSaved(a){ try{ localStorage.setItem(savedKey(), JSON.stringify(a)); }catch(e){} }
+function saveAnswer(q, a, sb){
+  var arr=loadSaved();
+  var i=-1; for(var k=0;k<arr.length;k++){ if(arr[k].a===a){ i=k; break; } }
+  if(i>=0){ arr.splice(i,1); storeSaved(arr); if(sb){ sb.classList.remove('on'); sb.textContent='\u2606 \u0c38\u0c47\u0c35\u0c4d'; } return; }
+  arr.unshift({q:q, a:a, ts:Date.now(), note:''});
+  storeSaved(arr);
+  if(sb){ sb.classList.add('on'); sb.textContent='\u2605 \u0c38\u0c47\u0c35\u0c4d \u0c05\u0c2f\u0c3f\u0c02\u0c26\u0c3f'; }
+}
+var GT_BOOK={t:'బాలవ్యాకరణము'};
+var SB={p:[],i:[]};
+var SB_PER=12;                       // items per page
+function tc(x){                      // tidy a run of text
+  return String(x==null?'':x).replace(/\s*\n\s*/g,' ').replace(/[ \t]{2,}/g,' ').trim();
+}
+function sbGet(path,params){
+  var url=CFG.url+'/rest/v1/'+path+'?'+params;
+  return fetch(url,{headers:{'apikey':CFG.key,'Authorization':'Bearer '+CFG.key}})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); });
+}
+function sbLoad(){
+  if(SB.p.length) return Promise.resolve(SB);
+  return Promise.all([
+    sbGet('bala_vyakarana_paricchedas','select=id,ord,title_te&order=ord.asc'),
+    sbGet('bala_vyakarana_items','select=id,pariccheda_id,item_order,type,sutra_number,text,examples&order=pariccheda_id.asc,item_order.asc')
+  ]).then(function(r){
+    SB.p=(r[0]||[]).filter(function(c){ return c.ord!==1 && c.title_te!=='పీఠిక'; });
+    SB.i=r[1]||[]; return SB; });
+}
+function pageText(){ sbBook(); }
+function normTe(s){ return String(s==null?'':s).replace(/[ఁం\u200c\u200d]/g,'').replace(/\s+/g,' ').trim(); }
+function sbBook(){
+  openPage(GT_BOOK.t,'<div class="loading"><span class="dot"></span><span class="dot"></span><span class="dot"></span> తెస్తోంది…</div>');
+  sbLoad().then(function(){
+    var opts='<option value="">అన్ని పరిచ్ఛేదములు</option>'+SB.p.map(function(c){ return '<option value="'+esc(c.id)+'">'+esc(c.title_te||c.id)+'</option>'; }).join('');
+    var html='<div class="sb-search">'
+      + '<div class="sb-srow"><input id="sb-q" type="search" placeholder="పుస్తకంలో పదము, సూత్రము లేదా వాక్యము వెతకండి…" autocomplete="off"><button id="sb-go">వెతకండి</button></div>'
+      + '<div class="sb-srow"><select id="sb-f">'+opts+'</select><span class="sb-hint" id="sb-hint"></span></div>'
+      + '</div>'
+      + '<div id="sb-res"></div>'
+      + '<p class="sh-sub">లేదా పరిచ్ఛేదము ఎంచుకోండి:</p><div class="chipwrap" id="sb-ch">'
+      + SB.p.map(function(c){ var n=SB.i.filter(function(x){return x.pariccheda_id===c.id && x.type==='sutra' && x.sutra_number!=null;}).length;
+          return '<button data-id="'+esc(c.id)+'">'+esc(c.title_te||c.id)+' ('+n+')</button>'; }).join('') + '</div>'
+    openPage(GT_BOOK.t, html, function(){
+      document.querySelectorAll('#sb-ch button').forEach(function(b){ b.onclick=function(){ sbChapter(b.getAttribute('data-id'), 1); }; });
+      var q=$('sb-q'), f=$('sb-f'), go=$('sb-go'), tm=null;
+      var run=function(){ sbSearch(q?q.value:'', f?f.value:''); };
+      if(q){ q.addEventListener('input', function(){ clearTimeout(tm); tm=setTimeout(run,200); });
+             q.addEventListener('keydown', function(e){ if(e.key==='Enter'){ clearTimeout(tm); run(); } }); }
+      if(go) go.onclick=run;
+      if(f) f.onchange=run;
+    });
+  }).catch(function(e){ openPage(GT_BOOK.t,'<p style="color:#c0392b">లోపం: '+esc(String(e&&e.message||e).slice(0,200))+'</p>'); });
+}
+function sbSearch(qv, fid){
+  var res=$('sb-res'), hint=$('sb-hint');
+  if(!res) return;
+  var q=tc(qv), nq=normTe(q);
+  if(!nq){ res.innerHTML=''; if(hint) hint.textContent=''; return; }
+  var byId={}; SB.p.forEach(function(c){ byId[c.id]=c.title_te||c.id; });
+  var idxOf={}; SB.i.forEach(function(it,i){ idxOf[it]=i; });
+  var perCh={};
+  SB.i.forEach(function(it){ perCh[it.pariccheda_id]=(perCh[it.pariccheda_id]||0)+1; });
+  var posIn={};
+  var hits=[];
+  SB.i.forEach(function(it){
+    posIn[it.pariccheda_id]=(posIn[it.pariccheda_id]||0)+1;
+    if(fid && it.pariccheda_id!==fid) return;
+    var hay=normTe(it.text)+' '+normTe(JSON.stringify(it.examples||''));
+    if(hay.indexOf(nq)>-1) hits.push({it:it, pos:posIn[it.pariccheda_id]});
+  });
+  if(hint) hint.textContent=hits.length? (hits.length+' ఫలితాలు') : 'ఏమీ లేదు';
+  if(!hits.length){ res.innerHTML='<p class="sh-sub">“'+esc(q)+'” కు పుస్తకంలో ఏమీ దొరకలేదు.</p>'; return; }
+  var mark=function(t){ var e=esc(t); var qq=esc(q); if(!qq) return e; var i=e.indexOf(qq); if(i<0) return e; return e.slice(0,i)+'<mark>'+e.slice(i,i+qq.length)+'</mark>'+e.slice(i+qq.length); };
+  res.innerHTML='<div class="sb-hits">'+hits.slice(0,150).map(function(h){
+    var it=h.it, n=(it.sutra_number!=null)?it.sutra_number:'';
+    var pg=Math.max(1, Math.ceil(h.pos/SB_PER));
+    return '<div class="sb-hit" data-ch="'+esc(it.pariccheda_id)+'" data-pg="'+pg+'">'
+      + '<div class="sb-hitmeta">'+esc(byId[it.pariccheda_id]||'')+(n!==''?' · సూత్రము '+n:'')+' · పుట '+pg+'</div>'
+      + '<div class="sb-hittxt">'+mark(tc(it.text))+'</div></div>';
+  }).join('')+(hits.length>150?'<p class="sh-sub">…మొదటి 150 ఫలితాలు చూపబడ్డాయి.</p>':'')+'</div>';
+  res.querySelectorAll('.sb-hit').forEach(function(el){
+    el.onclick=function(){ sbChapter(el.getAttribute('data-ch'), +el.getAttribute('data-pg')); };
+  });
+}
+function exHtml(ex){
+  if(!ex || !ex.length) return '';
+  var out='';
+  var isFormula=function(c){ for(var i=0;i<c.length;i++){ if(c[i]==='+'||c[i]==='=') return true; } return false; };
+  var isHeader=function(c){ for(var i=0;i<c.length;i++){ if(/సంస్కృతము|ప్రాకృతము/.test(c[i])) return true; } return false; };
+  ex.forEach(function(grp){
+    if(!Array.isArray(grp) || !grp.length) return;
+    var rws = Array.isArray(grp[0]) ? grp : [grp];
+    var trows=[], notes=[];
+    rws.forEach(function(r){
+      if(!Array.isArray(r)) return;
+      var cells=r.map(tc);
+      var filled=cells.filter(function(x){ return x!==''; });
+      if(cells.length<2 || filled.length<2 || isFormula(cells)){
+        var t=tc(cells.join(' ')); if(t) notes.push(t); return;
+      }
+      trows.push(cells);
+    });
+    if(trows.length){
+      var ncol=1;
+      trows.forEach(function(r){ if(r.length>ncol) ncol=r.length; });
+      var head=null, body=trows;
+      if(isHeader(trows[0]) && trows.length>1){ head=trows[0]; body=trows.slice(1); }
+      var h='<table class="sb-tbl">';
+      if(head){ h+='<thead><tr>'+head.map(function(c){ return '<th>'+esc(c)+'</th>'; }).join('')+'</tr></thead>'; }
+      h+='<tbody>'+body.map(function(r){
+        var row='';
+        for(var i=0;i<ncol;i++){ row+='<td>'+(i<r.length?esc(r[i]):'')+'</td>'; }
+        return '<tr>'+row+'</tr>';
+      }).join('')+'</tbody></table>';
+      out+='<div class="sb-tblwrap">'+h+'</div>';
+    }
+    notes.forEach(function(t){ out+='<div class="sb-exnote">'+esc(t)+'</div>'; });
+  });
+  return out?'<div class="sb-exs">'+out+'</div>':'';
+}
+/* ---------- sutra audio ----------
+   The clips are recorded by the scholar and dropped in beside the app as
+       audio/<pariccheda>-<NNN>.mp3      (or .m4a)
+   e.g. audio/sandhi-005.mp3  =  సంధి పరిచ్ఛేదము, సూత్రము 5
+   A sutra whose clip is not there yet simply keeps its button hidden, so the
+   page can be published first and the recordings added gradually. */
+var SB_AUDIO_SLUG={'సంజ్ఞా పరిచ్ఛేదము':'sanjna','సంధి పరిచ్ఛేదము':'sandhi','తత్సమ పరిచ్ఛేదము':'tatsama',
+  'ఆచ్ఛిక పరిచ్ఛేదము':'acchika','కారక పరిచ్ఛేదము':'karaka','సమాస పరిచ్ఛేదము':'samasa',
+  'తద్ధిత పరిచ్ఛేదము':'taddhita','క్రియా పరిచ్ఛేదము':'kriya','కృదంత పరిచ్ఛేదము':'krudanta',
+  'ప్రకీర్ణ పరిచ్ఛేదము':'prakeerna'};
+var SB_AUDIO_EXT=['mp3','m4a'];
+var SB_AUDIO_CACHE={};
+var SB_ICON_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
+var SB_ICON_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/></svg>';
+function sbAudioKey(it){
+  var t=qzTitle(it.pariccheda_id), s=SB_AUDIO_SLUG[t]||'misc';
+  var n=(it.sutra_number==null)?0:+it.sutra_number;
+  return s+'-'+('00'+n).slice(-3);
+}
+function sbAudioCheck(key){
+  if(key in SB_AUDIO_CACHE) return Promise.resolve(SB_AUDIO_CACHE[key]);
+  var i=0;
+  var step=function(){
+    if(i>=SB_AUDIO_EXT.length) return null;
+    var u='audio/'+key+'.'+SB_AUDIO_EXT[i++];
+    return fetch(u,{method:'HEAD'}).then(function(r){ return (r&&r.ok)?u:step(); })
+                                   .catch(function(){ return step(); });
+  };
+  return Promise.resolve(step()).then(function(u){ SB_AUDIO_CACHE[key]=u; return u; });
+}
+var SB_AUD=null, SB_QUEUE=[], SB_QI=0;
+function sbAudioEl(){
+  if(!SB_AUD){
+    SB_AUD=document.createElement('audio'); SB_AUD.preload='none'; document.body.appendChild(SB_AUD);
+    SB_AUD.addEventListener('ended', function(){ if(SB_AUD.dataset.page==='1') sbAudioNext(); else sbAudioReset(); });
+  }
+  return SB_AUD;
+}
+function sbAudioReset(){
+  document.querySelectorAll('#page-body .sb-play.on').forEach(function(x){ x.classList.remove('on'); x.innerHTML=SB_ICON_PLAY; });
+}
+function sbAudioToggle(btn, url){
+  var a=sbAudioEl();
+  if(a.dataset.cur===url && !a.paused){ a.pause(); sbAudioReset(); return; }
+  SB_QUEUE=[]; a.dataset.page=''; sbAudioReset();
+  a.src=url; a.dataset.cur=url;
+  a.play().then(function(){ btn.classList.add('on'); btn.innerHTML=SB_ICON_STOP; }).catch(function(){});
+}
+function sbAudioNext(){
+  var a=sbAudioEl();
+  if(SB_QI>=SB_QUEUE.length){ SB_QUEUE=[]; a.dataset.page=''; sbAudioReset(); return; }
+  var x=SB_QUEUE[SB_QI++];
+  sbAudioReset(); x.b.classList.add('on'); x.b.innerHTML=SB_ICON_STOP;
+  a.src=x.u; a.dataset.cur=x.u;
+  a.play().catch(function(){ sbAudioNext(); });
+}
+function sbAudioPage(list){
+  SB_QUEUE=list.slice(); SB_QI=0; sbAudioEl().dataset.page='1'; sbAudioNext();
+}
+/* reveal a button only for the sutras on this page that actually have a clip */
+function sbAudioWire(){
+  var btns=Array.prototype.slice.call(document.querySelectorAll('#page-body .sb-play'));
+  var pa=$('sb-playall');
+  if(pa){ pa._list=[]; pa.style.display='none';
+          if(!pa.onclick) pa.onclick=function(){ if(pa._list&&pa._list.length) sbAudioPage(pa._list); }; }
+  btns.forEach(function(b){
+    sbAudioCheck(b.getAttribute('data-a')).then(function(u){
+      if(!u) return;
+      b.style.display='grid';
+      b.onclick=function(){ sbAudioToggle(b,u); };
+      if(pa){ pa._list.push({b:b,u:u}); pa.style.display='inline-block'; }
+    });
+  });
+}
+function sbChapter(id, page){
+  sbLoad().then(function(){
+    var ch=SB.p.filter(function(c){return c.id===id;})[0];
+    var items=SB.i.filter(function(x){return x.pariccheda_id===id;});
+    var total=Math.max(1, Math.ceil(items.length/SB_PER));
+    page=Math.min(Math.max(page||1,1), total);
+    var slice=items.slice((page-1)*SB_PER, page*SB_PER);
+    var body=slice.map(function(it){
+      var n=(it.sutra_number!=null)?it.sutra_number:'';
+      var txt=tc(it.text);
+      if(it.type==='sutra') return '<div class="sb-sutra">'
+        + '<button class="sb-play" data-a="'+esc(sbAudioKey(it))+'">'+SB_ICON_PLAY+'</button>'
+        + '<span class="sb-txt">'+esc(txt)+'</span>'+(n!==''?'<span class="sb-num">'+n+'</span>':'')+'</div>'+exHtml(it.examples);
+      if(it.type==='heading') return '<div class="gt-h">'+esc(txt)+'</div>'+exHtml(it.examples);
+      if(it.type==='verse') return '<div class="padyam gt-v" chandam="1" id="vs-'+esc(it.id)+'">'+esc(String(it.text==null?'':it.text).replace(/^[\s\n]+|[\s\n]+$/g,'')).replace(/\n/g,'<br>')+'</div>';
+      return '<div class="gt-b">'+esc(txt)+'</div>'+exHtml(it.examples);
+    }).join('');
+    var title=esc(ch?(ch.title_te||ch.id):id);
+    var ids=SB.p.map(function(c){ return c.id; });
+    var ix=ids.indexOf(id);
+    var prevC=(ix>0)?SB.p[ix-1]:null;
+    var nextC=(ix>=0 && ix<SB.p.length-1)?SB.p[ix+1]:null;
+    var html='<div class="gt-bar"><button class="pback" id="sb-back">← పరిచ్ఛేదములు</button>'
+      + '<span class="gt-tools">'
+      + '<button class="pback" data-go="'+(page-1)+'"'+(page>1?'':' disabled')+' aria-label="మునుపటి పుట">‹</button>'
+      + '<span class="gt-count">పుట '+page+' / '+total+'</span>'
+      + '<button class="pback" data-go="'+(page+1)+'"'+(page<total?'':' disabled')+' aria-label="తర్వాతి పుట">›</button>'
+      + '</span>'
+      + '<span class="gt-tools" style="margin-left:10px">'
+      + '<button class="fsbtn" id="gt-dec" type="button" title="అక్షరము చిన్నదిగా">అ−</button>'
+      + '<button class="fsbtn" id="gt-inc" type="button" title="అక్షరము పెద్దదిగా">అ+</button></span>'
+      + '<button class="pback gt-play" id="sb-playall" title="ఈ పుటలోని సూత్రములు వరుసగా వినండి">▶ ఈ పుట వినండి</button>'
+      + '</div>'
+      + '<div class="gt-head">'+title+'</div>'
+      + '<div class="gt-body">'+body+'</div>'
+      + '<div class="gt-pager">'
+      + (page>1 ? '<button class="pback" data-go="'+(page-1)+'">← మునుపటి పుట</button>' : '<span></span>')
+      + (page<total ? '<button class="pback" data-go="'+(page+1)+'">తర్వాతి పుట →</button>' : '<span></span>')
+      + '</div>'
+      + '<div class="gt-chaps">'
+      + (prevC ? '<button class="chapbadge" data-chap="'+esc(prevC.id)+'"><span class="cb-dir">← మునుపటి పరిచ్ఛేదము</span><span class="cb-name">'+esc(prevC.title_te||prevC.id)+'</span></button>' : '<span></span>')
+      + (nextC ? '<button class="chapbadge next" data-chap="'+esc(nextC.id)+'"><span class="cb-dir">తర్వాతి పరిచ్ఛేదము →</span><span class="cb-name">'+esc(nextC.title_te||nextC.id)+'</span></button>' : '<span></span>')
+      + '</div>';
+    openPage(title+' — పుట '+page, html, function(){
+      var bb=$('sb-back'); if(bb) bb.onclick=function(){ sbBook(); };
+      document.querySelectorAll('#page-body [data-go]').forEach(function(x){
+        x.onclick=function(){ sbChapter(id, +x.getAttribute('data-go')); };
+      });
+      document.querySelectorAll('#page-body [data-chap]').forEach(function(x){
+        x.onclick=function(){ sbChapter(x.getAttribute('data-chap'), 1); };
+      });
+      document.querySelectorAll('#page-body .padyam').forEach(function(v){ beautifyVerse(v); });
+      sbAudioWire();
+    });
+  });
+}
+/* ===== quiz (MCQ over the book) ===== */
+var QZ={qs:[],i:0,score:0,done:false};
+var QZ_ABBR={
+ '\u0c2a\u0c40\u0c20\u0c3f\u0c15':'పీఠిక',
+ 'సంజ్ఞా పరిచ్ఛేదము':'సంజ్ఞా.పరి. సూ.',
+ 'సంధి పరిచ్ఛేదము':'సంధి.పరి. సూ.',
+ 'తత్సమ పరిచ్ఛేదము':'తత్స.పరి. సూ.',
+ 'ఆచ్ఛిక పరిచ్ఛేదము':'ఆచ్ఛి.పరి. సూ.',
+ 'కారక పరిచ్ఛేదము':'కార.పరి. సూ.',
+ 'సమాస పరిచ్ఛేదము':'సమా.పరి. సూ.',
+ 'తద్ధిత పరిచ్ఛేదము':'తద్ధి.పరి. సూ.',
+ 'క్రియా పరిచ్ఛేదము':'క్రియా.పరి. సూ.',
+ 'కృదంత పరిచ్ఛేదము':'కృదం.పరి. సూ.',
+ 'ప్రకీర్ణ పరిచ్ఛేదము':'ప్రకీ.పరి. సూ.'
+};
+function qzShuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function qzPick(pool, k, not){ var p=pool.filter(function(x){ return x!==not; }); qzShuffle(p); var out=[]; for(var i=0;i<p.length && out.length<k;i++){ if(out.indexOf(p[i])===-1) out.push(p[i]); } return out; }
+/* like qzPick but keeps the given order — for candidates that are ranked */
+function qzTake(pool, k, not){ var out=[]; for(var i=0;i<pool.length && out.length<k;i++){ var x=pool[i]; if(x!==not && out.indexOf(x)<0) out.push(x); } return out; }
+function qzTitle(id){ var c=SB.p.filter(function(x){ return x.id===id; })[0]; return c?(c.title_te||c.id):''; }
+function qzRef(it){
+  if(!it) return '';
+  var t=qzTitle(it.pariccheda_id), a=QZ_ABBR[t]||t, n=(it.sutra_number!=null)?it.sutra_number:'';
+  if(n==='') a=a.replace(/\s*సూ\.\s*$/,'');     // no sutra number -> drop the dangling "సూ."
+  return ('బా.వ్యా. '+a+(n!==''?' '+n:'')).replace(/\s+/g,' ').trim();
+}
+/* example-table rows, each with its group's header row (so the question can be
+   worded from the header instead of assuming a Sanskrit->Telugu mapping) */
+function qzTableRows(ex){
+  var out=[];
+  if(!Array.isArray(ex)) return out;
+  ex.forEach(function(grp){
+    if(!Array.isArray(grp)) return;
+    var rws=Array.isArray(grp[0])?grp:[grp];
+    var head=null;
+    rws.forEach(function(r,i){
+      if(!Array.isArray(r)) return;
+      var c=r.map(tc), f=c.filter(function(x){ return x!==''; });
+      if(i===0 && f.length>=2 && /సంస్కృతము|ప్రాకృతము/.test(c[0])){ head=c; return; }
+      if(f.length<2) return;
+      if(c.some(function(x){ return x==='+'||x==='='; })) return;
+      out.push({cells:c, head:head});
+    });
+  });
+  return out;
+}
+function qzFormulas(ex){
+  var out=[];
+  if(!Array.isArray(ex)) return out;
+  ex.forEach(function(grp){
+    if(!Array.isArray(grp)) return;
+    var rws=Array.isArray(grp[0])?grp:[grp];
+    rws.forEach(function(r){
+      if(!Array.isArray(r)) return;
+      var c=r.map(tc);
+      var eq=c.indexOf('=');
+      if(eq<1) return;
+      var lhs=c.slice(0,eq).filter(function(x){ return x && x!=='+' && x!=='='; });
+      var rhs=c.slice(eq+1).join(' ').replace(/[.।]+$/,'').trim();
+      if(lhs.length<2 || !rhs) return;
+      out.push({a:lhs[0], b:lhs[1], r:rhs});
+    });
+  });
+  return out;
+}
+function qzNum(t){ return t.replace(/[।.]+$/,'').replace(/\s+/g,' ').trim(); }
+function qzStem(w){ return String(w||'').replace(/(ము|ంబు|ము\.)$/,''); }
+/* Plausible mis-adaptations of the SAME Sanskrit word. The book's own tables show
+   which endings it plays with — the visarga kept or dropped (రామః/రాముఁడు, హరిః/హరి,
+   ధేనుః/ధేనువు) and the final vowel shifted (విద్యా/విద్య, పితా/పిత) — so a wrong
+   option can be a form of the same word instead of some unrelated word from the
+   next row. */
+function qzNearForms(q, ans){
+  var out=[], s=String(q==null?'':q).replace(/^[.\s]+|[.\s]+$/g,'');
+  if(!s || s.length<2) return out;
+  var add=function(x){ if(x && x!==ans && out.indexOf(x)<0) out.push(x); };
+  var VIS='\u0c03', MAT='\u0c3e\u0c3f\u0c40\u0c41\u0c42\u0c46\u0c47\u0c4a\u0c4b';
+  if(new RegExp('['+VIS+']$').test(s)){
+    var stem=s.replace(new RegExp('['+VIS+']$'),'');
+    add(stem);                                             // visarga simply dropped
+    /* which ending a word takes depends on how its stem ends: రామః->రాముఁడు
+       (consonant stem), ధేనుః->ధేనువు and భూః->భువి (vowel-sign stem) */
+    var ends=[], EM=new RegExp('['+MAT+']$').test(stem), EC=new RegExp('[\\u0c15-\\u0c39]$').test(stem);
+    if(EC) ends=['ుఁడు','ఁడు','ు','ము','వు','వి'];
+    else if(EM) ends=['వు','వి','ఁడు','ము'];
+    else ends=['ఁడు','ము'];
+    ends.forEach(function(e){ add(stem+e); });
+    add(s);                                                // Sanskrit ending left as it is
+  } else {
+    add(s+VIS);                                            // the Sanskrit ending carried over
+    add(s);                                                // left unadapted
+  }
+  var m=s.match(new RegExp('^(.*[\u0c15-\u0c39])(['+MAT+'])?$'));
+  /* a word ending in a virama takes a vowel in adaptation (హృద్ -> హృది), so its
+     variants are built on the bare stem */
+  if(/\u0c4d$/.test(s)) m=[null, s.replace(/\u0c4d$/,''), ''];
+  if(m){ var body=m[1], cur=m[2]||''; for(var i=0;i<MAT.length;i++){ if(MAT[i]!==cur) add(body+MAT[i]); } }
+  return out;
+}
+/* క్రియా: "వర్తమానంబున ల ట్టగు" -> "... లట్టు" so the లకారము is one token */
+function qzNormLak(t){
+  return t.replace(/ల\s+ట్టు?గు/g,'లట్టు').replace(/లి\s+ట్టు?గు/g,'లిట్టు')
+          .replace(/లృ\s+ట్టు?గు/g,'లృట్టు').replace(/లా\s+ట్టు?గు/g,'లాట్టు')
+          .replace(/లూ\s+ట్టు?గు/g,'లూట్టు').replace(/ల\s+ట్టు?/g,'లట్టు');
+}
+var QZ_VIB=['ప్రథమ','ద్వితీయ','తృతీయ','చతుర్థి','పంచమి','షష్ఠి','సప్తమి'];
+var QZ_VIB_FIX={'బ్రథమ':'ప్రథమ','బ్రద్వితీయ':'ద్వితీయ','బ్రతృతీయ':'తృతీయ'};
+var QZ_LAK=['లట్టు','లిట్టు','లృట్టు','లాట్టు','లూట్టు','లఙి'];
+var QZ_LANG=['తత్సమంబు','తద్భవంబు','దేశ్యంబు','గ్రామ్యంబు'];
+/* words that name a category, exactly as the sutra writes them */
+var QZ_TERMS=['తత్సమంబు','తద్భవంబు','దేశ్యంబు','గ్రామ్యంబు','గ్రాహ్యంబు','స్థిరములు',
+ 'ద్రుతంబు','ద్రుతప్రకృతికములు','సమాసంబు','త్రికంబు','యచ్చ','ముత్తు','మహత్తు','కళ',
+ 'సవర్ణంబులు','తాలవ్యంబులు','దంత్యంబులు','సర్వనామంబులు','ముఙ్ఙులు','డుమంతం',
+ 'వళిప్రాసంబులు','శబ్దపల్లవంబులు','త్రివిధంబు','పరుషంబులు','సరళంబులు',
+ 'లఘువులు','అలఘువులు','ద్వివిధంబులు','వక్రములు','వక్రతమములు'];
+var QZ_COPULA=/(అనంబడు|అనఁబడు|నాఁబడు|చెప్పంబడు|అనంబడును)$/;
+
+function qzDefTerm(t){
+  var w=t.split(/\s+/); if(w.length<3) return null;
+  if(QZ_COPULA.test(t)){
+    var last=w[w.length-1];
+    var cop=last.match(/(.*?)(లనంబడు|అనంబడు|అనఁబడు|నాఁబడు|చెప్పంబడు|లనఁబడు)$/);
+    if(cop && cop[1] && cop[1].length>=3) return {term:cop[1], stem:w.slice(0,w.length-1).join(' ')};
+    if(w.length>=3){ var tt=w[w.length-2]; if(!/(ని|ను)$/.test(tt)) return {term:tt, stem:w.slice(0,w.length-2).join(' ')}; }
+    return null;
+  }
+  var tl=w[w.length-1];
+  if(QZ_TERMS.indexOf(tl)>-1 && !/(ని|ను)$/.test(tl)) return {term:tl, stem:w.slice(0,w.length-1).join(' ')};
+  return null;
+}
+/* exactly one విభక్తి name, with a subject before it */
+function qzVib(t){
+  var w=t.split(/\s+/), idx=-1, hit=null;
+  for(var i=0;i<w.length;i++){
+    var tok=w[i].replace(/[।.,]+$/,''); tok=QZ_VIB_FIX[tok]||tok;
+    if(QZ_VIB.indexOf(tok)>-1){ if(idx>-1) return null; idx=i; hit=tok; }
+  }
+  if(idx<1) return null;
+  var subj=w.slice(0,idx).join(' ').trim();
+  if(!subj || subj.split(/\s+/).length>8) return null;
+  return {marker:subj, vib:hit};
+}
+var QZ_KALA=/(వర్తమాన|భూత|భావి|తద్ధర్మ|ఆశీ|వ్యతిరేక|విధి)/;
+function qzLak(t){
+  var w=t.split(/\s+/), idx=-1, hit=null;
+  for(var i=0;i<w.length;i++){
+    var tok=w[i].replace(/[।.,]+$/,'');
+    if(QZ_LAK.indexOf(tok)>-1){ if(idx>-1) return null; idx=i; hit=tok; }
+  }
+  if(idx<1) return null;
+  var subj=w.slice(0,idx).join(' ').trim();
+  if(!subj || subj.split(/\s+/).length>6) return null;
+  if(!QZ_KALA.test(subj)) return null;
+  return {marker:subj, lak:hit};
+}
+/* words that are grammar/function words, never an example form */
+var QZ_STOP={'ఇవి':1,'అవి':1,'ఇది':1,'అది':1,'ఏది':1,'ఏవి':1,'అను':1,'అని':1,'యను':1,'అగు':1,'అగును':1,'అగున':1};
+/* the book's closing formulae ("… ఇత్యాదులు", "… అరయునది") are prose, not examples */
+var QZ_NOTE=/ఇత్యాద|అరయునది|ఎఱుంగునది|ఊహ్యంబు|యూహ్యంబు|తెలియునది|చూడునది|గ్రహింపునది|ఇత్యాదుల/;
+/* every word a sutra offers as an example, flattened out of its tables/lists */
+function qzExWords(it){
+  var out=[];
+  var push=function(s){
+    String(s||'').split(/[,;]/).forEach(function(p){
+      var t=tc(p).replace(/[.।]+$/,'').trim();
+      if(t && t.split(/\s+/).length<=2 && t.length>=2 && !QZ_STOP[t] && !QZ_NOTE.test(t)) out.push(t);
+    });
+  };
+  qzTableRows(it.examples).forEach(function(r){ if(r.cells.length>=2) push(r.cells[1]); });
+  qzFormulas(it.examples).forEach(function(f){ push(f.r); });
+  var ex=it.examples;
+  if(Array.isArray(ex)) ex.forEach(function(grp){
+    if(!Array.isArray(grp)) return;
+    var rws=Array.isArray(grp[0])?grp:[grp];
+    rws.forEach(function(r){ if(Array.isArray(r) && r.length===1) push(r[0]); });
+  });
+  return out;
+}
+/* Versioned: bumping this key clears the stored history on the next load, so a new
+   build never inherits a history that has already swallowed its (modest) pool. */
+var QZ_SEEN_KEY='bala_quiz_seen_v2';
+function qzSeen(){ try{ var a=JSON.parse(localStorage.getItem(QZ_SEEN_KEY)||'[]'); return Array.isArray(a)?a:[]; }catch(e){ return []; } }
+function qzSeenAdd(list){ try{ localStorage.setItem(QZ_SEEN_KEY, JSON.stringify(qzSeen().concat(list).slice(-3000))); }catch(e){} }
+function qzSig(q){ return q.kind+'|'+q.q+'|'+q.ans; }
+
+/* MCQs on సంజ్ఞలు written by the scholar. Kept verbatim — the options are given in
+   the order supplied and the quiz shuffles them at display time. `p`/`n` pin a
+   specific sutra where the question names one; otherwise the chapter is cited. */
+var QZ_CURATED=[
+ {q:'ద్రుతప్రకృతులు గాని శబ్దంబుల పేరేమి?', opts:['కళలు','ద్రుతములు','విభక్తులు','ధాతువులు'], ans:'కళలు'},
+ {q:'ద్రుతాంతములయిన పదములను ఏమందురు?', opts:['కళలు','ద్రుతప్రకృతికములు','సంబోధనలు','పుంపులు'], ans:'ద్రుతప్రకృతికములు'},
+ {q:'స్థానాది భేదములచే వ్యక్తముగా ధ్వనించునది ఏది?', opts:['వర్ణము','పదం','విభక్తి','ద్రుతము'], ans:'వర్ణము'},
+ {q:'వర్ణ్యంతేవ్య క్తంధ్వన్యంత ఇతి వర్ణాః అని పేర్కొన్నది ఏది?', opts:['భాషాప్ర','పాణినీయము','తైత్తి','అమర'], ans:'తైత్తి'},
+ {q:'మహేశ్వరుఁడు పాణినిమహర్షికిఁ బ్రసాదించిన సూత్రముల సంఖ్య ఎంత?', opts:['12','14','16','10'], ans:'14'},
+ {q:'మాహేశ్వర సూత్రముల యందలి తుదిహల్లుల నేమందురు?', opts:['ప్రత్యాహారములు','ఇద్వర్ణములు','అచ్చులు','హల్లులు'], ans:'ఇద్వర్ణములు'},
+ {q:'సూత్రములోని యే వర్ణమునైన ఇద్వర్ణముతో జోడించి వర్ణములను సంగ్రహించుటను ఏమందురు?', opts:['ప్రత్యాహారము','కళ','ద్రుతము','ఆదేశము'], ans:'ప్రత్యాహారము'},
+ {q:'‘చ’ అనునది ఏ స్థానమునకు చెందినది?', opts:['మూర్ధన్యము','తాలవ్యము','కంఠ్యము','దంత్యము'], ans:'తాలవ్యము'},
+ {q:'‘ట’ అనునది ఏ స్థానమునకు చెందినది?', opts:['మూర్ధన్యము','తాలవ్యము','కంఠ్యము','దంత్యము'], ans:'మూర్ధన్యము'},
+ {q:'వ్యాకరణ శాస్త్రమునకు విరుద్ధమయిన భాష ఏది?', opts:['సాంస్కృతికము','ఆచ్ఛికము','గ్రామ్యము','మిశ్రము'], ans:'గ్రామ్యము'},
+ {q:'వస్తాఁడు, తెస్తాఁడు అనునవి ఏ భాషకు ఉదాహరణలు?', opts:['గ్రామ్యము','తత్సమము','తద్భవము','ఆచ్ఛికము'], ans:'గ్రామ్యము'},
+ {q:'పారిభాషిక పదములు ప్రధానముగా ఎన్ని విధములు?', opts:['రెండు','మూడు','నాలుగు','ఐదు'], ans:'రెండు'},
+ {q:'లౌకికార్థమునకు భిన్నముగా నియమితార్థములలో వాడఁబడు శాస్త్రీయ సంజ్ఞలు ఏవి?', opts:['అకృత్రిమములు','కృత్రిమములు','విభక్తులు','ధాతువులు'], ans:'కృత్రిమములు'},
+ {q:'లౌకికార్థములందే వాడఁబడు శాస్త్రీయ సంజ్ఞలు ఏవి?', opts:['కృత్రిమములు','అకృత్రిమములు','ప్రత్యయములు','సంజ్ఞలు'], ans:'అకృత్రిమములు'},
+ {q:'‘ఆమ్రేడితం ద్విస్థిరుక్తమ్’ అనునది దేనికి ఉదాహరణ?', opts:['కృత్రిమ సంజ్ఞ','అకృత్రిమ సంజ్ఞ','గ్రామ్యము','విభక్తి'], ans:'కృత్రిమ సంజ్ఞ'},
+ {q:'ఆమంత్రణ శబ్దము తెనుఁగున ఏ సంజ్ఞ?', opts:['కృత్రిమ సంజ్ఞ','అకృత్రిమ సంజ్ఞ','ఉభయ సంజ్ఞ','నిత్య సంజ్ఞ'], ans:'అకృత్రిమ సంజ్ఞ'},
+ {q:'సంబుద్ధి శబ్దము తెనుఁగున ఏ సంజ్ఞ?', opts:['కృత్రిమ సంజ్ఞ','అకృత్రిమ సంజ్ఞ','లౌకిక సంజ్ఞ','ప్రత్యాహారము'], ans:'కృత్రిమ సంజ్ఞ'},
+ {q:'తత్సమ 21వ సూత్రమున ‘నామ’ మనఁగా నేమి?', opts:['సుబంతము','ప్రాతిపదికము','తిజంతము','కళ'], ans:'ప్రాతిపదికము', p:'tatsama', n:21},
+ {q:'సంధి 54వ సూత్రమున ‘నామ’ మనఁగా నేమి?', opts:['ప్రాతిపదికము','సుబంతము','కృత్రిమము','ధాతువు'], ans:'సుబంతము', p:'saMdhi', n:54},
+ {q:'శ ష స హ లకు వ్యాకరణములో గల సంజ్ఞ ఏది?', opts:['పరుషములు','సరళములు','ఊష్మములు','స్థిరములు'], ans:'ఊష్మములు'},
+ {q:'ఆ ఈ ఏ అను సర్వనామములకు గల సంజ్ఞ ఏది?', opts:['త్రికము','ముజ్జు','కళ','ద్రుతము'], ans:'త్రికము'},
+ {q:'మధ్యమపురుష ముడుజ్ వర్ణకములకు గల సంజ్ఞ ఏది?', opts:['త్రికము','ముజ్జు','ద్రుతము','కళ'], ans:'ముజ్జు'},
+ {q:'ద్రుతము మీఁది హల్లుతోఁ గూడుకొనుటను ఏమందురు?', opts:['సంశ్లేషము','ఆగమము','ఆదేశము','లోపము'], ans:'సంశ్లేషము'},
+ {q:'వర్ణాధిక్యమును ఏమందురు?', opts:['ఆదేశము','లోపము','ఆగమము','సంశ్లేషము'], ans:'ఆగమము'},
+ {q:'క్రియా వాచకమునకు గల సంజ్ఞ ఏది?', opts:['నామము','ధాతువు','విభక్తి','కళ'], ans:'ధాతువు'}
+];
+function qzBuild(fid, n, level){
+  var items=SB.i.filter(function(x){ return x.type==='sutra' && (!fid || x.pariccheda_id===fid) && tc(x.text); });
+  var allCh=SB.p.map(function(c){ return c.title_te||c.id; });
+  var pool={form:[], vib:[], lak:[], def:[], lang:[], sadhu:[], sutra:[], cur:[]};
+
+  /* 1. రూప నిర్ణయము — only from tables that actually carry a header, and
+        worded from that header (no more assumed Sanskrit->Telugu mapping) */
+  var pairs=[];
+  items.forEach(function(it){
+    qzTableRows(it.examples).forEach(function(r){
+      if(!r.head || r.cells.length<2) return;
+      var col=r.cells.length-1, ans=r.cells[col];
+      if(!r.cells[0] || !ans) return;
+      if(ans.indexOf(',')>=0 || ans.split(/\s+/).length>1) return;
+      pairs.push({q:r.cells[0], a:ans, src:r.head[0]||'', label:r.head[col]||r.head[r.head.length-1],
+                  sibs:r.cells.filter(function(x,i){ return x && x!==ans && i!==0; }), row:r.cells, headArr:r.head, ref:it});
+    });
+  });
+  qzShuffle(pairs.slice()).forEach(function(p){
+    /* A wrong option must be a form of the SAME word, or the answer gives itself away.
+       Take the row's own other columns first (సంస్కృతము · ప్రాకృతము · ప్రాకృతసమము),
+       then near-miss endings of the source word itself. An unrelated word from the
+       next row is only ever a last resort. */
+    var sibs=qzTake(p.sibs,3,p.a);
+    var near=qzNearForms(p.q, p.a);
+    /* three forms of the same word are required — a question is dropped rather than
+       padded with an unrelated word from the next row */
+    if(sibs.length+near.length<3) return;
+    var wrong=sibs.concat(qzTake(near,3-sibs.length,p.a));
+    if(wrong.length<3) return;
+    var hint=null;
+    if(p.row && p.row.length>=2){
+      var bits=[];
+      p.row.forEach(function(c,i){
+        if(i===p.row.length-1 || !c) return;          // never reveal the answer column
+        var lb=(p.headArr && p.headArr[i]) ? (qzStem(p.headArr[i])+': ') : '';
+        bits.push(lb+c);
+      });
+      if(bits.length) hint=bits.join(' · ');
+    }
+    pool.form.push({kind:'రూప నిర్ణయము',
+      q:'‘'+p.q+'’ అను '+qzStem(p.src)+' పదమునకు '+qzStem(p.label)+' రూపము ఏది?',
+      opts:qzShuffle([p.a].concat(wrong)), ans:p.a, ref:p.ref, hint:hint});
+  });
+
+  /* 2. విభక్తి — marker -> case */
+  items.forEach(function(it){
+    var v=qzVib(qzNum(tc(it.text))); if(!v) return;
+    var wrong=qzPick(QZ_VIB,3,v.vib); if(wrong.length<3) return;
+    pool.vib.push({kind:'విభక్తి నిర్ణయము', q:'‘'+v.marker+'’ — ఇది ఏ విభక్తికి చెందును?',
+      opts:qzShuffle([v.vib].concat(wrong)), ans:v.vib, ref:it});
+  });
+
+  /* 3. లకారము — కాలము -> లకారము */
+  items.forEach(function(it){
+    var v=qzLak(qzNormLak(qzNum(tc(it.text)))); if(!v) return;
+    var wrong=qzPick(QZ_LAK,3,v.lak); if(wrong.length<3) return;
+    pool.lak.push({kind:'లకార నిర్ణయము', q:'‘'+v.marker+'’ — ఇచట ఏ లకారము అగును?',
+      opts:qzShuffle([v.lak].concat(wrong)), ans:v.lak, ref:it});
+  });
+
+  /* 4. నిర్వచనము -> పదము */
+  var defs=[];
+  items.forEach(function(it){ var d=qzDefTerm(qzNum(tc(it.text))); if(d && d.stem.split(/\s+/).length>=2) defs.push({d:d, ref:it}); });
+  var allTerms=defs.map(function(o){ return o.d.term; });
+  qzShuffle(defs.slice()).forEach(function(o){
+    var wrong=qzPick(allTerms,3,o.d.term); if(wrong.length<3) return;
+    pool.def.push({kind:'నిర్వచనము — పదము', q:'‘'+o.d.stem+'’ — ఇది ఏమని నిర్వచింపఁబడినది?',
+      opts:qzShuffle([o.d.term].concat(wrong)), ans:o.d.term, ref:o.ref});
+  });
+
+  /* 5. భాషా నిర్ణయము — an example word -> తత్సమ / తద్భవ / దేశ్య / గ్రామ్య */
+  var langs=[];
+  items.forEach(function(it){
+    var d=qzDefTerm(qzNum(tc(it.text)));
+    if(!d || QZ_LANG.indexOf(d.term)<0) return;
+    qzExWords(it).forEach(function(w){ langs.push({w:w, term:d.term, ref:it}); });
+  });
+  qzShuffle(langs.slice()).forEach(function(o){
+    var wrong=qzPick(QZ_LANG,3,o.term); if(wrong.length<3) return;
+    pool.lang.push({kind:'భాషా నిర్ణయము', q:'‘'+o.w+'’ అను పదము ఏ భాష?',
+      opts:qzShuffle([o.term].concat(wrong)), ans:o.term, ref:o.ref});
+  });
+
+  /* 6. రూప సాధన — from the corpus's own "X + Y = Z" rows: pick the right result.
+        A wrong option must look as though it could have come from the SAME two
+        words — otherwise the answer is obvious at a glance, because the right
+        option is the only one containing the question's words. So the near-misses
+        are taken first from real rows that reuse one of the two words, and then
+        from the junction variants the book itself uses elsewhere: the optional
+        య āgama (ఏమంటివి / ఏమియంటివి, దూతయితఁడు), and the two words written
+        together with no sandhi applied at all. */
+  var forms=[];
+  items.forEach(function(it){
+    qzFormulas(it.examples).forEach(function(f){ forms.push({f:f, ref:it}); });
+  });
+  var QZ_MATRA=/^[\u0c3e-\u0c4c\u0c55\u0c56]/;
+  var qzFld=function(x){ return String(x==null?'':x).replace(/[.।]+$/,'').replace(/^\s+|\s+$/g,''); };
+  var qzBase=function(x){ return qzFld(x).replace(/[\u200c\u200d]+$/,'').replace(/\u0c4d$/,''); };
+  qzShuffle(forms.slice()).forEach(function(o){
+    var a=qzFld(o.f.a), b=qzFld(o.f.b);
+    var parts=qzFld(o.f.r).split(/\s*,\s*/).filter(function(x){ return x; });
+    if(!a || !b || !parts.length) return;
+    /* the book often gives alternatives (ఏమంటివి, ఏమియంటివి). Any of them is a
+       correct answer, so take the first and make sure the rest can never be
+       offered as a distractor. */
+    var ans=parts[0], alsoOk=parts.slice(1);
+    if(a.split(/\s+/).length>2 || b.split(/\s+/).length>2 || ans.split(/\s+/).length>2) return;
+    var nearA=[], nearB=[], sutraMates=[], chapter=[];
+    forms.forEach(function(x){
+      var xp=qzFld(x.f.r).split(/\s*,\s*/).filter(function(y){ return y; });
+      if(!xp.length || x.ref===o.ref) return;
+      for(var q=0;q<xp.length;q++){ if(xp[q]===ans || alsoOk.indexOf(xp[q])>=0) return; }
+      var r=xp[0];
+      if(r===ans || r.split(/\s+/).length>2) return;
+      if(ans.indexOf(r)>=0 || r.indexOf(ans)>=0) return;
+      if(x.f.a===o.f.a)      nearA.push(r);               // same first word, different partner
+      else if(x.f.b===o.f.b) nearB.push(r);               // same second word, different partner
+      else if(x.ref.id===o.ref.id) sutraMates.push(r);
+      else if(x.ref.pariccheda_id===o.ref.pariccheda_id) chapter.push(r);
+    });
+    var mech=[], ab=qzBase(a), jn=ab+qzBase(b);
+    if(jn && jn!==ans) mech.push(jn);                     // sandhi not applied at all
+    /* the optional య āgama the book uses both ways (ఏమంటివి / ఏమియంటివి): toggle it
+       at the junction of the answer, located by the part of the first word that
+       survives unchanged */
+    var pre=0, an=String(ans);
+    while(pre<ab.length && pre<an.length && ab.charAt(pre)===an.charAt(pre)) pre++;
+    var head=an.slice(0,pre), tail=an.slice(pre);
+    var ag;
+    if(tail.charAt(0)==='య'){
+      var rest=tail.slice(1);
+      /* dropping the āgama must not leave a vowel sign with no consonant to sit on */
+      ag = QZ_MATRA.test(rest) ? '' : head+rest;
+    } else {
+      ag = head+'య'+tail;
+    }
+    if(ag && ag!==ans && mech.indexOf(ag)<0) mech.push(ag);
+    /* at least two of the three wrong options must be built from the question's
+       own words, or the answer gives itself away */
+    if(nearA.length+nearB.length+mech.length<2) return;
+    var wrong=qzPick(nearA,3,ans);
+    if(wrong.length<3) wrong=wrong.concat(qzPick(nearB,3-wrong.length,ans));
+    if(wrong.length<3) wrong=wrong.concat(qzPick(mech,3-wrong.length,ans));
+    if(wrong.length<3) wrong=wrong.concat(qzPick(sutraMates,3-wrong.length,ans));
+    if(wrong.length<3) wrong=wrong.concat(qzPick(chapter,3-wrong.length,ans));
+    if(wrong.length<3) return;
+    pool.sadhu.push({kind:'రూప సాధన', q:'‘'+a+'’ + ‘'+b+'’ = ?',
+      opts:qzShuffle([ans].concat(wrong)), ans:ans, ref:o.ref});
+  });
+
+  /* 7. సూత్రము — ఉదాహరణ : which of these is a real example of this sutra?
+        Only the book's own structured "X + Y = Z" rows are used. A note, or a
+        governing word-list such as "ఏమి, మఱి, కిషష్టి, …", is NOT an example, so
+        none of them can become an option. Every option is thus a genuine example
+        form, and each distractor is a real example of a DIFFERENT sutra — the
+        nearest pariccheda first — so the wrong options stay conceptually adjacent
+        to the right one instead of being random words from the whole book. */
+  var exForm=[];
+  items.forEach(function(it){
+    qzFormulas(it.examples).forEach(function(f){
+      var a=tc(f.a), b=tc(f.b), r=tc(f.r).replace(/[.।]+$/,'').trim();
+      if(!a||!b||!r) return;
+      if(a.split(/\s+/).length>2 || b.split(/\s+/).length>2 || r.split(/\s+/).length>4) return;
+      exForm.push({txt:a+' + '+b+' = '+r, ref:it});
+    });
+  });
+  var bySutra={}, sutraIds=[];
+  exForm.forEach(function(x){
+    var k=x.ref.id;
+    if(!bySutra[k]){ bySutra[k]={ref:x.ref, list:[]}; sutraIds.push(k); }
+    bySutra[k].list.push(x.txt);
+  });
+  qzShuffle(sutraIds.slice()).forEach(function(k){
+    var g=bySutra[k];
+    var ans=g.list[Math.floor(Math.random()*g.list.length)];
+    var sameEx=[], otherEx=[];
+    exForm.forEach(function(x){
+      if(x.ref.id===k || x.txt===ans) return;
+      (x.ref.pariccheda_id===g.ref.pariccheda_id ? sameEx : otherEx).push(x.txt);
+    });
+    var wrong=qzPick(sameEx,3,ans);
+    if(wrong.length<3) wrong=wrong.concat(qzPick(otherEx,3-wrong.length,ans));
+    if(wrong.length<3) return;
+    pool.sutra.push({kind:'సూత్రము — ఉదాహరణ',
+      q:'‘'+tc(g.ref.text)+'’ అను సూత్రమునకు సరియైన ఉదాహరణ ఏది?',
+      opts:qzShuffle([ans].concat(wrong)), ans:ans, ref:g.ref});
+  });
+
+  /* 8. సంజ్ఞా నిర్ణయము — the scholar's own MCQs. These belong to the సంజ్ఞా
+        chapter, so they appear for the whole book or for సంజ్ఞా alone, never
+        inside a single other pariccheda. */
+  if(!fid || fid==='saMJNa'){
+    QZ_CURATED.forEach(function(c){
+      var ref=c.p ? {pariccheda_id:c.p, sutra_number:(c.n==null?null:c.n)}
+                  : {pariccheda_id:'saMJNa', sutra_number:null};
+      pool.cur.push({kind:'సంజ్ఞా నిర్ణయము', q:c.q, opts:qzShuffle(c.opts.slice()),
+        ans:c.ans, ref:ref});
+    });
+  }
+
+  /* Difficulty. The pool keys are ordered by how much the reader has to do:
+     సులభ is recall (a marker, a case, a name), మధ్యమ is understanding (a definition,
+     a language judgement), కఠిన is working it out (choosing the right form, matching a
+     sutra to its example). A level takes its own kinds first, then borrows the rest
+     only if its own pool cannot fill the quiz. */
+  var LEVELS={
+    'easy':  ['cur','vib','lak'],
+    'medium':['def','lang','sadhu'],
+    'hard':  ['form','sutra']
+  };
+  var own=LEVELS[level]||[], rest=['cur','sadhu','def','sutra','lang','vib','lak','form']
+             .filter(function(k){ return own.indexOf(k)<0; });
+  var order=own.concat(rest), out=[], guard=0;
+  while(out.length<n && guard++<20000){
+    var added=false;
+    for(var k=0;k<order.length && out.length<n;k++){ var p=pool[order[k]]; if(p.length){ out.push(p.shift()); added=true; } }
+    if(!added) break;
+  }
+
+  /* never show the same question twice — not within a quiz, not across them */
+  var seen={}, seenArr=qzSeen();
+  seenArr.forEach(function(k){ seen[k]=1; });
+  /* one of each question, in this quiz's order */
+  var uniq=[], local={};
+  qzShuffle(out).forEach(function(q){
+    var sig=qzSig(q);
+    if(local[sig]) return;
+    local[sig]=1; uniq.push(q);
+  });
+  var fresh=uniq.filter(function(q){ return !seen[qzSig(q)]; });
+  /* Always hand back as many questions as were asked for. If the history blocked part
+     of the pool, start it over and top the quiz up rather than serving a short quiz —
+     that was the bug: only the completely-empty case was handled, so once a chapter's
+     pool had been worked through the quiz collapsed to the one question left over. */
+  if(fresh.length < Math.min(n, uniq.length)){
+    try{ localStorage.removeItem(QZ_SEEN_KEY); }catch(e){}
+    var repeat=uniq.filter(function(q){ return seen[qzSig(q)]; });
+    fresh=fresh.concat(repeat).slice(0, Math.min(n, uniq.length));
+  }
+  if(!fresh.length) fresh=uniq.slice(0, n);
+  qzSeenAdd(fresh.map(qzSig));
+  return fresh;
+}
+function pageQuiz(){
+  openPage('పరీక్షణ','<div class="loading"><span class="dot"></span><span class="dot"></span><span class="dot"></span> తెస్తోంది…</div>');
+  sbLoad().then(function(){
+    var html='<div class="sb-search">'
+      +'<div class="sb-srow"><select id="qz-n">'
+      +'<option value="20">20 ప్రశ్నలు</option><option value="30">30 ప్రశ్నలు</option><option value="50">50 ప్రశ్నలు</option><option value="100">100 ప్రశ్నలు</option></select>'
+      +'<select id="qz-d">'
+      +'<option value="easy">సులభము</option>'
+      +'<option value="medium">మధ్యమము</option>'
+      +'<option value="hard">కఠినము</option>'
+      +'<option value="">అన్నియు</option></select>'
+      +'<button id="qz-go">ప్రారంభించు</button></div></div>'
+      +'<p class="sh-sub">గ్రంథము నుండి స్వయంగా తయారగు ప్రశ్నలు — సూత్రములు, ఉదాహరణలు, పరిచ్ఛేదములు. సమాధానము నొక్కగానే సరి/తప్పు తెలియును.</p>'
+      +'<p class="sh-sub"><button class="pback" id="qz-clear">చరిత్ర చెరిపివేయి</button> <span id="qz-clearmsg"></span></p>'
+      +'<div id="qz-body"></div>';
+    openPage('పరీక్షణ', html, function(){
+      var dsel=$('qz-d');
+      try{ var lv=localStorage.getItem('bala_qz_level'); if(lv) dsel.value=lv; }catch(e){}
+      $('qz-go').onclick=function(){
+        try{ localStorage.setItem('bala_qz_level', dsel.value); }catch(e){}
+        qzStart('', Number($('qz-n').value)||20, dsel.value);
+      };
+      $('qz-clear').onclick=function(){
+        try{ localStorage.removeItem(QZ_SEEN_KEY); }catch(e){}
+        $('qz-clearmsg').textContent='చెరిపివేయఁబడినది — ఇపుడు అన్ని ప్రశ్నలు తిరిగి వచ్చును.';
+      };
+    });
+  }).catch(function(e){ openPage('పరీక్షణ','<p style="color:#c0392b">లోపం: '+esc(String(e&&e.message||e).slice(0,200))+'</p>'); });
+}
+function qzStart(fid, n, level){
+  var qs=qzBuild(fid, n, level), b=$('qz-body');
+  if(!qs.length){ b.innerHTML='<p class="sh-sub">ఈ ఎంపికకు ప్రశ్నలు సిద్ధం కాలేదు — వేరొక పరిచ్ఛేదము ప్రయత్నించండి.</p>'; return; }
+  QZ={qs:qs, i:0, score:0, done:false, level:level||''};
+  qzRender();
+}
+function qzRender(){
+  var b=$('qz-body'); if(!b) return;
+  if(QZ.i>=QZ.qs.length){
+    var pc=Math.round(QZ.score*100/QZ.qs.length);
+    var lvname={easy:'సులభము',medium:'మధ్యమము',hard:'కఠినము'};
+    b.innerHTML='<div class="qz-score">మీ స్కోరు: <b>'+QZ.score+' / '+QZ.qs.length+'</b> ('+pc+'%)<br><span class="sh-sub">'+esc(lvname[QZ.level]||'అన్ని స్థాయిలు')+'</span><br>'
+      +'<button class="btn primary" id="qz-again">మళ్లీ ప్రయత్నించు</button></div>';
+    $('qz-again').onclick=function(){ pageQuiz(); };
+    return;
+  }
+  var q=QZ.qs[QZ.i];
+  b.innerHTML='<div class="qz-card"><div class="qz-meta">ప్రశ్న '+(QZ.i+1)+' / '+QZ.qs.length+' · '+esc(q.kind)+' · స్కోరు '+QZ.score+'</div>'
+    +'<div class="qz-q">'+esc(q.q).replace(/\n/g,'<br>')+'</div>'
+    +'<div class="qz-opts">'+q.opts.map(function(o,i){ return '<button class="qz-opt" data-i="'+i+'"><span class="lt">'+['అ','ఆ','ఇ','ఈ','ఉ','ఊ'][i]+'</span><span>'+esc(o)+'</span></button>'; }).join('')+'</div>'
+    +'<div class="qz-hintwrap"><button class="qz-hintbtn" id="qz-hint">సూచన</button><div class="qz-hint" id="qz-hintbox"></div></div>'
+    +'<div class="qz-fb" id="qz-fb"></div></div></div>';
+  b.querySelectorAll('.qz-opt').forEach(function(btn){ btn.onclick=function(){ qzAnswer(btn, Number(btn.getAttribute('data-i'))); }; });
+  var hb=$('qz-hint');
+  if(hb) hb.onclick=function(){
+    var box=$('qz-hintbox');
+    var t=(q.hint?('సంబంధిత రూపములు — '+q.hint):'');
+    if(q.ref) t=(t?t+' · ':'')+qzRef(q.ref);
+    box.innerHTML=esc(t);
+    box.classList.add('on'); hb.style.display='none';
+  };
+}
+function qzAnswer(btn, idx){
+  if(QZ.done) return;
+  var q=QZ.qs[QZ.i], chosen=q.opts[idx], ok=(chosen===q.ans);
+  QZ.done=true; if(ok) QZ.score++;
+  document.querySelectorAll('#qz-body .qz-opt').forEach(function(b2){
+    b2.disabled=true;
+    if(b2.querySelector('span:last-child').textContent===q.ans) b2.classList.add('right');
+    else if(b2===btn) b2.classList.add('wrong');
+  });
+  var fb=$('qz-fb');
+  fb.innerHTML='<div class="qz-verdict '+(ok?'ok':'no')+'">'+(ok?'సరియైనది ✓':'సరికాదు ✗')+'</div>'
+    +'<div class="qz-explain">సరియైన సమాధానము: <b>'+esc(q.ans)+'</b></div>'
+    +'<div class="qz-ref">'+esc(qzRef(q.ref))+'</div>'
+    +'<button class="btn primary" id="qz-next">'+(QZ.i+1>=QZ.qs.length?'ఫలితము చూడు':'తర్వాత ప్రశ్న →')+'</button>';
+  $('qz-next').onclick=function(){ QZ.i++; QZ.done=false; qzRender(); };
+}
+/* ===== per-user activity (admin only) =====
+   Reads the conversation already stored in app_chats; no new data is collected. */
+function pageUserActivity(uid, who){
+  if(AUTH.role !== 'admin'){ openPage('వినియోగదారు క్రియాశీలత','<p class="sh-sub">నిర్వాహక అనుమతి అవసరం.</p>'); return; }
+  openPage('క్రియాశీలత — '+who, '<p class="sh-sub">లోడ్ అవుతోంది…</p>', function(){
+    AUTH.sb.from('app_chats').select('history,updated_at').eq('user_id',uid).maybeSingle()
+      .then(function(r){
+        var row=r && r.data;
+        var list=(row && Array.isArray(row.history)) ? row.history.slice() : [];
+        var q=($('act-q') && $('act-q').value || '').trim();
+        var shown=list;
+        if(q){
+          var nq=q.toLowerCase();
+          shown=list.filter(function(x){ return ((x.q||'')+' '+(x.a||'')).toLowerCase().indexOf(nq)>=0; });
+        }
+        var html='<p class="sh-sub">'+esc(who)+' — మొత్తం '+list.length+' ప్రశ్నలు'
+               + (row && row.updated_at ? (' · చివరి క్రియ: '+esc(new Date(row.updated_at).toLocaleString())) : '')
+               + '</p>'
+          + '<div class="hist-search"><input id="act-q" type="search" placeholder="ఈ వినియోగదారు ప్రశ్నలలో వెతకండి…" value="'+esc(q)+'" autocomplete="off">'
+          + '<button id="act-go" type="button">వెతకండి</button></div>';
+        if(!list.length) html+='<p class="sh-sub">ఈ వినియోగదారు ఇంకా ఏమీ అడగలేదు.</p>';
+        else if(!shown.length) html+='<p class="sh-sub">"'+esc(q)+'" కు సరిపోలేదు.</p>';
+        shown.forEach(function(x){
+          html+='<div class="saved-item"><div class="sq">'+esc(x.q||'(ప్రశ్న నమోదు కాలేదు)')+'</div>'
+            + '<div class="sa">'+esc(String(x.a||''))+'</div>'
+            + '<div class="meta">'+esc(x.ts ? new Date(x.ts).toLocaleString() : '')+'</div>'
+            + '<div class="row2"><button data-exp="1" type="button">పూర్తిగా చూపు</button></div></div>';
+        });
+        openPage('క్రియాశీలత — '+who, html, function(){
+          document.querySelectorAll('#page-body [data-exp]').forEach(function(b){
+            b.onclick=function(){
+              var sa=b.closest('.saved-item').querySelector('.sa');
+              sa.classList.toggle('open');
+              b.textContent = sa.classList.contains('open') ? 'ముడుచు' : 'పూర్తిగా చూపు';
+            };
+          });
+          var g=$('act-go'), i=$('act-q');
+          if(g) g.onclick=function(){ pageUserActivity(uid, who); };
+          if(i){
+            i.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); pageUserActivity(uid, who); } });
+            if(q && window.matchMedia('(pointer:fine)').matches) i.focus();
+          }
+        });
+      })
+      .catch(function(e){ openPage('క్రియాశీలత — '+who, '<p style="color:#c0392b">లోపం: '+esc(String(e&&e.message||e))+'</p>'); });
+  });
+}
+function pageSaved(){
+  var all=loadSaved();
+  var q=($('hist-q')&&$('hist-q').value||'').trim();
+  var arr=all;
+  if(q){
+    var nq=q.toLowerCase();
+    arr=all.filter(function(x){ return ((x.q||'')+' '+(x.a||'')).toLowerCase().indexOf(nq)>=0; });
+  }
+  var html='<p class="sh-sub">సంభాషణ చరిత్ర'+(all.length?(' ('+(q?(arr.length+' / '+all.length):all.length)+')'):'')+' — ఈ పరికరంలో నిల్వ ఉండును.</p>'
+    + '<div class="hist-search"><input id="hist-q" type="search" placeholder="ప్రశ్న లేదా సమాధానములో వెతకండి…" value="'+esc(q)+'" autocomplete="off"><button id="hist-go" type="button">వెతకండి</button>'
+    + (all.length ? '<button id="hist-clear" type="button" class="danger">చరిత్ర చెరిపివేయి</button>' : '') + '</div>';
+  if(!all.length) html+='<p class="sh-sub">ఇంకా ఏమీ లేదు — చాట్‌లో ప్రశ్న అడిగిన ప్రతిదీ ఇక్కడ నమోదగును.</p>';
+  else if(!arr.length) html+='<p class="sh-sub">"'+esc(q)+'" కు సరిపోలేదు.</p>';
+  arr.forEach(function(x,i){
+    html+='<div class="saved-item" data-i="'+i+'"><div class="sq">'+esc(x.q||'(ప్రశ్న నమోదు కాలేదు)')+'</div>'
+      +'<div class="sa">'+esc(x.a)+'</div>'
+      +'<div class="meta">'+esc(new Date(x.ts).toLocaleString())+'</div>'
+      +'<textarea placeholder="మీ నోట్…">'+esc(x.note||'')+'</textarea>'
+      +'<div class="row2"><button data-act="expand">పూర్తిగా</button><button data-act="del">తొలగించు</button></div></div>';
+  });
+  openPage('సంభాషణ చరిత్ర', html, function(){
+    var hq=$('hist-q'), hg=$('hist-go'), hc=$('hist-clear');
+    if(hg) hg.onclick=function(){ pageSaved(); };
+    if(hc) hc.onclick=function(){
+      if(!window.confirm('మొత్తం చరిత్రను (సేవ్ చేసిన ప్రశ్న-సమాధానాలు) శాశ్వతముగా తొలగించాలా? ఇది వెనక్కి తీసుకోలేము.')) return;
+      clearHistoryStore(); pageSaved();
+    };
+    if(hq){
+      hq.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); pageSaved(); } });
+      if(q && window.matchMedia('(pointer:fine)').matches) hq.focus();
+    }
+    document.querySelectorAll('#page-body .saved-item').forEach(function(el){
+      var i=+el.getAttribute('data-i');
+      el.querySelector('textarea').addEventListener('change',function(ev){ var a2=loadSaved(); if(a2[i]){ a2[i].note=ev.target.value; storeSaved(a2); } });
+      el.querySelector('[data-act="expand"]').onclick=function(){
+        var sa=el.querySelector('.sa'); sa.classList.toggle('open');
+        this.textContent = sa.classList.contains('open') ? 'ముడుచు' : 'పూర్తిగా';
+      };
+      el.querySelector('[data-act="del"]').onclick=function(){ var a2=loadSaved(); a2.splice(i,1); storeSaved(a2); pageSaved(); };
+    });
+  });
+}
+
+/* ===== chandam (ఛందం ©) : mark యతి / ప్రాస on padyams ===== */
+var CHANDAM_URL='https://chandamu.github.io/v1/js/chandam.te.min.js';
+var CHANDAM_CSS='https://chandamu.github.io/v1/css/chandam.api.css';
+var _chState=0, _chWait=[];   // 0=untried 1=loading 2=ready 3=failed
+function chandamReady(fn){
+  if(_chState===2){ fn(); return; }
+  if(_chState===3) return;
+  _chWait.push(fn);
+  if(_chState===1) return;
+  _chState=1;
+  try{
+    var l=document.createElement('link'); l.rel='stylesheet'; l.href=CHANDAM_CSS; document.head.appendChild(l);
+  }catch(e){}
+  var sc=document.createElement('script');
+  sc.src=CHANDAM_URL; sc.async=true;
+  sc.onload=function(){
+    window.onerror=null;                 // the library installs an alert() handler
+    _chState=(window.require?2:3);
+    var q=_chWait; _chWait=[];
+    if(_chState===2) q.forEach(function(f){ try{ f(); }catch(e){} });
+  };
+  sc.onerror=function(){ _chState=3; _chWait=[]; };
+  document.head.appendChild(sc);
+}
+function beautifyVerse(el){
+  if(!el || !el.id) return;
+  chandamReady(function(){
+    try{
+      window.require(['MiriyamAPI'], function(M){
+        try{ if(M && M.Worker && M.Worker.beautifyId) M.Worker.beautifyId(el.id); }catch(e){}
+      });
+    }catch(e){}
+  });
+}
+
+/* ===== refresh =====
+   Keeps the offline shell intact: instead of unregistering the service worker
+   and wiping its caches, this asks it to check for a newer version, waits for it
+   to take over, then reloads. Online you therefore always land on the current
+   build; offline the cached shell still serves. localStorage is untouched. */
+function hardRefresh(){
+  var b=$('refreshbtn');
+  if(b){ b.disabled=true; b.title='నవీకరిస్తోంది…'; b.textContent='…'; }
+  var done=false;
+  function go(){ if(done) return; done=true; location.reload(); }
+
+  try{
+    if('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations){
+      // a new worker taking over is the signal that the fresh build is ready
+      navigator.serviceWorker.addEventListener('controllerchange', go);
+      navigator.serviceWorker.getRegistrations()
+        .then(function(rs){ return Promise.all(rs.map(function(r){ return r.update().catch(function(){}); })); })
+        .then(function(){ setTimeout(go, 1200); })
+        .catch(function(){ setTimeout(go, 400); });
+      setTimeout(go, 3000);            // never hang if nothing answers
+      return;
+    }
+  }catch(e){}
+  location.reload();
+}
+(function(){
+  var b=$('refreshbtn');
+  if(b) b.onclick=function(e){ e.preventDefault(); hardRefresh(); };
+})();
+
+/* ===== theme picker ===== */
+var THEMES=[['light','వెలుతురు','#f3ebdb','#a8401a'],['dark','చీకటి','#1b150d','#e8a87c'],
+ ['sepia','పాత కాగితం','#f6ecd8','#8a5a12'],['midnight','అర్ధరాత్రి','#0e1420','#5b8cff'],
+ ['forest','అడవి','#0f1712','#4fae72'],['plum','ప్లమ్','#160f1c','#b06cf0'],
+ ['slate','స్లేట్','#eef0f2','#2f5d8a'],['contrast','అధిక వ్యత్యాసం','#ffffff','#000000']];
+var THEME_NAMES=THEMES.map(function(t){ return t[0]; });
+function currentTheme(){
+  var t=document.documentElement.getAttribute('data-theme')||'light';
+  return THEME_NAMES.indexOf(t)>=0 ? t : 'light';
+}
+function setTheme(t){
+  if(THEME_NAMES.indexOf(t)<0) t='light';
+  document.documentElement.setAttribute('data-theme',t);
+  try{ localStorage.setItem('bala_theme',t); }catch(e){}
+  var m=document.querySelector('meta[name="theme-color"]');
+  if(m){
+    var dark=['dark','midnight','forest','plum'].indexOf(t)>=0;
+    m.setAttribute('content', dark ? '#141019' : '#a8401a');
+  }
+  var b=$('themebtn'); if(b) b.title='రంగు: '+t;
+  buildThemePop();
+}
+function buildThemePop(){
+  var pop=$('themepop'); if(!pop) return;
+  var cur=currentTheme();
+  pop.innerHTML=THEMES.map(function(th){
+    return '<button class="thm'+(th[0]===cur?' on':'')+'" type="button" data-th="'+th[0]+'">'
+         + '<span class="sw" style="background:'+th[2]+';border-color:'+th[3]+'"></span>'
+         + '<span>'+esc(th[1])+'</span>'
+         + '<span class="tick">'+(th[0]===cur?'\u2713':'')+'</span></button>';
+  }).join('');
+  pop.querySelectorAll('.thm').forEach(function(b){
+    b.onclick=function(){ setTheme(b.getAttribute('data-th')); pop.style.display='none'; };
+  });
+}
+function openThemePop(){
+  var pop=$('themepop'), btn=$('themebtn');
+  if(!pop||!btn) return;
+  buildThemePop();
+  var r=btn.getBoundingClientRect();
+  pop.style.display='flex';
+  // measure after showing, then clamp inside the viewport on every side
+  var pw=pop.offsetWidth||200, ph=pop.offsetHeight||200;
+  var vw=window.innerWidth, vh=window.innerHeight;
+  var left=r.right-pw; if(left+pw>vw-10) left=vw-10-pw; if(left<10) left=10;
+  var top=r.bottom+6; if(top+ph>vh-10) top=Math.max(10, r.top-ph-6);
+  pop.style.left=left+'px'; pop.style.right='auto'; pop.style.top=top+'px';
+}
+(function(){
+  var b=$('themebtn');
+  if(b) b.onclick=function(e){ e.stopPropagation(); openThemePop(); };
+  document.addEventListener('click',function(e){
+    var pop=$('themepop'), btn=$('themebtn');
+    if(!pop || pop.style.display==='none') return;
+    if((btn && btn.contains(e.target)) || pop.contains(e.target)) return;
+    pop.style.display='none';
+  });
+  setTheme(currentTheme());
+})();
+
+/* ===== study layer ===== */
+function askText(text){ var q=$('q'); if(!q) return; q.value=text; send(); }
+
+
+/* ===== access control ===== */
+var AUTH={user:null, role:null, allowed:{}, sb:null};
+function gateShow(msg){ var g=$('gate'); if(g) g.style.display='flex'; var e=$('gate-err'); if(e) e.textContent=msg||''; }
+function gateHide(){ var g=$('gate'); if(g) g.style.display='none'; }
+function authInit(){
+  if(!window.supabase){ gateShow('దయచేసి ఇంటర్నెట్ కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి.'); return null; }
+  AUTH.sb=window.supabase.createClient(CFG.url,CFG.key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+  return AUTH.sb;
+}
+function loadPerms(){
+  return AUTH.sb.from('app_users').select('role_key,is_active').eq('user_id',AUTH.user.id).maybeSingle()
+    .then(function(res){
+      if(res.data) return res.data;
+      /* the sign-up trigger may still be writing the row */
+      return new Promise(function(r){ setTimeout(r,1500); })
+        .then(function(){ return AUTH.sb.from('app_users').select('role_key,is_active').eq('user_id',AUTH.user.id).maybeSingle(); })
+        .then(function(r2){ return r2.data; });
+    })
+    .then(function(row){
+      AUTH.role=(row&&row.role_key)||'guest';
+      return AUTH.sb.from('app_role_pages').select('page_key,allowed').eq('role_key',AUTH.role);
+    })
+    .then(function(r){
+      AUTH.allowed={};
+      (r.data||[]).forEach(function(x){ if(x.allowed) AUTH.allowed[x.page_key]=1; });
+    })
+    .catch(function(){ AUTH.role='guest'; AUTH.allowed={}; });
+}
+function niceErr(m){
+  m=String(m||'');
+  if(/row-level security/i.test(m)) return 'ఈ పనికి నిర్వాక అనుమతి కావాలి — మీ పాత్ర నిర్వాహకుడిగా ఉండాలి.';
+  if(/duplicate key/i.test(m)) return 'ఇది ఇప్పటికే ఉంది.';
+  return m;
+}
+/* ---- reader type scale (అ− / అ+) ---- */
+var FS_KEY='bala_fscale', FS_MIN=0.85, FS_MAX=1.35, FS_STEP=0.1;
+function applyFs(v, save){
+  var f=Number(v);
+  if(!isFinite(f)) f=1;
+  f=Math.min(FS_MAX, Math.max(FS_MIN, f));
+  document.documentElement.style.setProperty('--fscale', f.toFixed(2));
+  if(save){ try{ localStorage.setItem(FS_KEY, f.toFixed(2)); }catch(e){} }
+  var d=$('fs-dec'), i=$('fs-inc');
+  if(d) d.disabled = f <= FS_MIN + 0.001;
+  if(i) i.disabled = f >= FS_MAX - 0.001;
+  return f;
+}
+function currentFs(){
+  var v=1;
+  try{ v=Number(localStorage.getItem(FS_KEY)) || 1; }catch(e){}
+  return Math.min(FS_MAX, Math.max(FS_MIN, v));
+}
+function initFs(){
+  applyFs(currentFs(), false);
+  bindFs();
+}
+/* The header carries అ− / అ+ permanently; the reader carries its own pair. Both
+   drive the same --fscale, so the setting is one and the same wherever it is set.
+   Bound by delegation because the reader's buttons only exist once its page renders. */
+function bindFs(){
+  if(bindFs._done) return; bindFs._done = true;
+  document.addEventListener('click', function(e){
+    var t = e.target && e.target.closest && e.target.closest('#fs-dec,#fs-inc,#gt-dec,#gt-inc');
+    if(!t) return;
+    var up = /-inc$/.test(t.id);
+    applyFs(currentFs() + (up ? FS_STEP : -FS_STEP), true);
+  });
+  new MutationObserver(function(){
+    var f = currentFs();
+    ['fs-dec','gt-dec'].forEach(function(id){ var b=$(id); if(b) b.disabled = f <= FS_MIN + 0.001; });
+    ['fs-inc','gt-inc'].forEach(function(id){ var b=$(id); if(b) b.disabled = f >= FS_MAX - 0.001; });
+  }).observe(document.body, { childList: true, subtree: true });
+}
+function setHdrVar(){
+  var h=document.querySelector('header.top');
+  if(h) document.documentElement.style.setProperty('--hdr', h.offsetHeight+'px');
+}
+/* ---- per-user chat allowance ---- */
+var CHAT_LIMIT={limit:null, used:0, loaded:false};
+function limitMsg(){
+  return 'మీ ప్రశ్నల పరిమితి (' + CHAT_LIMIT.limit + ') చేరింది. నిర్వాహకుడు పరిమితి పెంచిన తరువాత మళ్లీ ప్రయత్నించండి.';
+}
+function limitReached(){
+  return CHAT_LIMIT.limit != null && CHAT_LIMIT.used >= CHAT_LIMIT.limit;
+}
+function applyLimitState(){
+  var q=$('q'), sb=$('send'), note=$('limit-note');
+  var blocked=limitReached();
+  var qb=$('quota');
+  if(qb){
+    if(CHAT_LIMIT.limit == null){ qb.textContent='అపరిమితం'; qb.classList.remove('full'); }
+    else {
+      var left=Math.max(0, CHAT_LIMIT.limit - CHAT_LIMIT.used);
+      qb.textContent = CHAT_LIMIT.used + ' / ' + CHAT_LIMIT.limit;
+      qb.title = CHAT_LIMIT.used + ' వాడినవి · ' + left + ' మిగిలినవి';
+      qb.classList.toggle('full', left<=0);
+    }
+  }
+  if(q) q.disabled=blocked;
+  if(sb) sb.disabled=blocked;
+  if(note){
+    note.textContent = blocked ? limitMsg() : '';
+    note.style.display = blocked ? 'block' : 'none';
+  }
+}
+function loadLimitState(){
+  if(!AUTH.sb || !AUTH.user) return Promise.resolve();
+  return AUTH.sb.from('app_users').select('chat_limit,chat_used').eq('user_id',AUTH.user.id).maybeSingle()
+    .then(function(r){
+      var row=r && r.data;
+      CHAT_LIMIT.limit = row ? row.chat_limit : null;
+      CHAT_LIMIT.used  = row ? (row.chat_used||0) : 0;
+      CHAT_LIMIT.loaded = true;
+      applyLimitState();
+    })
+    .catch(function(){});
+}
+/* Ask the server before spending a question; it counts and answers. */
+var _sending=false;
+function trySend(){
+  var q=$('q');
+  var text = q ? String(q.value||'').trim() : '';
+  if(!text){ return; }                        /* nothing asked: never counts */
+  if(_sending){ return; }                     /* a send is already in flight */
+  if(CHAT_LIMIT.loaded && limitReached()){ applyLimitState(); return; }
+  _sending=true;
+  AUTH.sb.rpc('app_chat_allow').then(function(r){
+    var row = Array.isArray(r.data) ? r.data[0] : r.data;
+    if(row){
+      CHAT_LIMIT.limit = row.lim;
+      CHAT_LIMIT.used  = row.used;
+      CHAT_LIMIT.loaded = true;
+    }
+    if(row && row.allowed === false){ _sending=false; applyLimitState(); return; }
+    Promise.resolve(send()).then(function(){ _sending=false; }, function(){ _sending=false; });
+  }).catch(function(){
+    /* never block the chat on a limiter error, but still only count once */
+    Promise.resolve(send()).then(function(){ _sending=false; }, function(){ _sending=false; });
+  });
+}
+function fillWho(){
+  var u=AUTH.user||{}; var md=u.user_metadata||{};
+  var nm=md.full_name||md.name||u.email||'';
+  var pic=md.avatar_url||md.picture||'';
+  var w=$('who'), n=$('who-name'), i=$('who-pic'), lo=$('logout');
+  if(n) n.textContent=nm;
+  if(i&&pic) i.src=pic;
+  if(w) w.style.display='flex';
+  if(lo) lo.style.display='inline-block';
+}
+/* Where the app opens. If chat is not permitted for this role, the chat view is
+   hidden entirely and గ్రంథము becomes the home page instead. */
+function goHome(){ if(AUTH.allowed['chat']) closePage(); else pageFor('text'); }
+function applyHome(){
+  var chatOK=!!AUTH.allowed['chat'];
+  var a=$('app'); if(a) a.style.display = chatOK ? '' : 'none';
+  var pc=$('page-close'); if(pc) pc.style.display = chatOK ? '' : 'none';
+  if(!chatOK) pageFor('text');
+}
+function applyPerms(){
+  document.querySelectorAll('#tools .tool').forEach(function(b){
+    b.style.display=AUTH.allowed[b.getAttribute('data-page')]?'':'none';
+  });
+  var first=null;
+  document.querySelectorAll('#tools .tool').forEach(function(b){ if(!first && b.style.display!=='none') first=b; });
+  if(first){ document.querySelectorAll('#tools .tool').forEach(function(x){ x.classList.remove('on'); }); first.classList.add('on'); }
+}
+function authBoot(){
+  if(!authInit()) return Promise.resolve(false);
+  var g=$('gate-google');
+  if(g) g.onclick=function(){
+    g.disabled=true; var e=$('gate-err'); if(e) e.textContent='';
+    AUTH.sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}})
+      .then(function(res){ if(res&&res.error){ g.disabled=false; gateShow(res.error.message); } });
+  };
+  return AUTH.sb.auth.getSession().then(function(s){
+    var sess=s&&s.data&&s.data.session;
+    if(!sess){ gateShow(''); return false; }
+    AUTH.user=sess.user;
+    return loadPerms().then(function(){
+      gateHide(); fillWho(); loadLimitState(); dbLoadChat().then(function(){ });
+      var lo=$('logout');
+      if(lo) lo.onclick=function(){ lo.disabled=true; AUTH.sb.auth.signOut().then(function(){ location.reload(); }); };
+      return true;
+    });
+  }).catch(function(e){ gateShow(String(e&&e.message||e).slice(0,200)); return false; });
+}
+function pageDashboard(){
+  if(!AUTH.allowed['dashboard']){ openPage('డాష్‌బోర్డ్','<p class="sh-sub">ఈ పేజీకి అనుమతి లేదు.</p>'); return; }
+  openPage('డాష్‌బోర్డ్','<div class="loading"><span class="dot"></span><span class="dot"></span><span class="dot"></span> తెస్తోంది…</div>');
+  Promise.all([
+    AUTH.sb.from('app_roles').select('key,label,sort_order').order('sort_order'),
+    AUTH.sb.from('app_pages').select('key,label,sort_order').order('sort_order'),
+    AUTH.sb.from('app_role_pages').select('role_key,page_key,allowed'),
+    AUTH.sb.from('app_users').select('user_id,email,name,picture,role_key,is_active,last_login,chat_limit,chat_used').order('created_at'),
+    AUTH.sb.from('app_invites').select('email,role_key').order('created_at')
+  ]).then(function(res){
+    var roles=res[0].data||[], pages=res[1].data||[], mat=res[2].data||[], users=res[3].data||[], invites=res[4].data||[];
+    function roleLabel(k){ for(var i=0;i<roles.length;i++) if(roles[i].key===k) return roles[i].label; return k; }
+    var look={}; mat.forEach(function(m){ look[m.role_key+'|'+m.page_key]=m.allowed; });
+    var html='<p class="sh-sub">పాత్రల ఆధారముగా ఏ పేజీలు కనిపించాలో టిక్ చేయండి. మార్పు వెంటనే సేవ్ అగును.</p>'
+      +'<div class="dash-wrap"><table class="dash"><thead><tr><th>పాత్ర</th>'
+      + pages.map(function(p){ return '<th>'+esc(p.label)+'</th>'; }).join('')+'</tr></thead><tbody>'
+      + roles.map(function(r){
+          return '<tr><th>'+esc(r.label)+'</th>'+pages.map(function(p){
+            return '<td><input type="checkbox" data-role="'+esc(r.key)+'" data-page="'+esc(p.key)+'"'+(look[r.key+'|'+p.key]?' checked':'')+'></td>';
+          }).join('')+'</tr>';
+        }).join('')
+      +'</tbody></table></div><p class="dash-note" id="dash-note"></p>'
+      +'<div class="sect">వినియోగదారులు ('+users.length+')'
+      +' <button class="pback" type="button" id="reset-usage">వాడినవి సున్నా చేయి</button></div>'
+      +'<div class="dash-wrap"><table class="dash"><thead><tr>'
+      +'<th>వినియోగదారు</th><th>ఇమెయిల్</th><th>పాత్ర</th><th>ప్రశ్నల పరిమితి</th><th>వాడినవి</th><th>క్రియాశీలం</th><th></th></tr></thead><tbody>'
+      +(users.length? users.map(function(u){
+          return '<tr>'
+            +'<td class="u-cell">'+(u.picture?'<img class="u-pic" src="'+esc(u.picture)+'" alt="">':'<span class="u-pic"></span>')
+            +'<span>'+esc(u.name||'(పేరు లేదు)')+'</span></td>'
+            +'<td class="u-mail">'+esc(u.email||'')+'</td>'
+            +'<td><select data-user="'+esc(u.user_id)+'">'
+            + roles.map(function(r){ return '<option value="'+esc(r.key)+'"'+(r.key===u.role_key?' selected':'')+'>'+esc(r.label)+'</option>'; }).join('')
+            +'</select></td>'
+            +'<td><select data-limit="'+esc(u.user_id)+'">'
+            +   [['','అపరిమితం'],['5','5'],['10','10'],['25','25'],['50','50'],['100','100'],['500','500']]
+                .map(function(o){ var v=(u.chat_limit==null?'':String(u.chat_limit));
+                  return '<option value="'+o[0]+'"'+(v===o[0]?' selected':'')+'>'+o[1]+'</option>'; }).join('')
+            +   (u.chat_limit!=null && ['5','10','25','50','100','500'].indexOf(String(u.chat_limit))===-1
+                  ? '<option value="'+esc(String(u.chat_limit))+'" selected>'+esc(String(u.chat_limit))+'</option>' : '')
+            +'</select></td>'
+            +'<td>'+(u.chat_used||0)+(u.chat_limit!=null?(' / '+u.chat_limit):'')+'</td>'
+            +'<td><input type="checkbox" data-active="'+esc(u.user_id)+'"'+(u.is_active?' checked':'')+'></td>'
+            +'<td><button class="pback" type="button" data-act="'+esc(u.user_id)+'" data-who="'+esc(u.name||u.email||'')+'">క్రియాశీలత</button></td>'
+            +'</tr>';
+        }).join('') : '<tr><td colspan="4" class="dash-note">ఇంకా ఎవరూ ప్రవేశించలేదు.</td></tr>')
+      +'</tbody></table></div><p class="dash-note" id="dash-note2"></p>'
+      +'<div class="sect">ఆహ్వానములు ('+invites.length+')</div>'
+      +'<p class="sh-sub">ఇమెయిల్ జోడించి పాత్ర ఎంచుకొండి. ఆ ఇమెయిల్‌తో ప్రవేశించినపుడు ఆ పాత్ర స్వయంగా ఇవ్వబడును.</p>'
+      +'<div class="invite-form">'
+      +'<input id="inv-email" type="email" placeholder="user@gmail.com" autocomplete="off">'
+      +'<select id="inv-role">'+roles.map(function(r){ return '<option value="'+esc(r.key)+'">'+esc(r.label)+'</option>'; }).join('')+'</select>'
+      +'<button class="btn primary" id="inv-add" type="button">జోడించండి</button>'
+      +'</div>'
+      +'<div class="dash-wrap"><table class="dash"><thead><tr><th>ఇమెయిల్</th><th>పాత్ర</th><th></th></tr></thead><tbody>'
+      +(invites.length? invites.map(function(v){
+          return '<tr><td class="u-mail">'+esc(v.email)+'</td><td>'+esc(roleLabel(v.role_key))+'</td>'
+               +'<td><button class="pback" type="button" data-uninvite="'+esc(v.email)+'">తొలగించు</button></td></tr>';
+        }).join('') : '<tr><td colspan="3" class="dash-note">ఇంకా ఎవరూ ఆహ్వానించబడలేదు.</td></tr>')
+      +'</tbody></table></div><p class="dash-note" id="dash-note3"></p>';
+    openPage('డాష్‌బోర్డ్',html,function(){
+      document.querySelectorAll('.dash input[type=checkbox]').forEach(function(cb){
+        cb.onchange=function(){
+          var r=cb.getAttribute('data-role'), pg=cb.getAttribute('data-page'), v=cb.checked;
+          var n=$('dash-note'); if(n) n.textContent='సేవ్ అవుతోంది…';
+          AUTH.sb.from('app_role_pages').upsert({role_key:r,page_key:pg,allowed:v},{onConflict:'role_key,page_key'})
+            .then(function(res){
+              var nn=$('dash-note');
+              if(nn) nn.textContent=res.error?('లోపం: '+res.error.message):'సేవ్ అయింది ✓';
+              if(!res.error && r===AUTH.role){ if(v) AUTH.allowed[pg]=1; else delete AUTH.allowed[pg]; applyPerms(); }
+            });
+        };
+      });
+      function note2(msg){ var n=$('dash-note2'); if(n) n.textContent=msg; }
+      document.querySelectorAll('.dash select[data-user]').forEach(function(sel){
+        if(AUTH.user && sel.getAttribute('data-user')===AUTH.user.id){
+          sel.disabled=true;
+          sel.title='మీ స్వంత పాత్రను ఇక్కడ మార్చలేరు.';
+        }
+        sel.onchange=function(){
+          if(AUTH.user && sel.getAttribute('data-user')===AUTH.user.id) return note2('మీ స్వంత పాత్రను మీరే మార్చుకోలేరు.');
+          note2('సేవ్ అవుతోంది…');
+          AUTH.sb.from('app_users').update({role_key:sel.value}).eq('user_id',sel.getAttribute('data-user'))
+            .then(function(res){
+              if(res.error) return note2('లోపం: '+niceErr(res.error.message));
+              note2('పాత్ర మార్చబడింది ✓');
+              if(AUTH.user && sel.getAttribute('data-user')===AUTH.user.id){ AUTH.role=sel.value; }
+            });
+        };
+      });
+      function note3(msg){ var n=$('dash-note3'); if(n) n.textContent=msg; }
+      var addBtn=$('inv-add');
+      if(addBtn) addBtn.onclick=function(){
+        var em=($('inv-email')||{}).value||''; em=em.trim().toLowerCase();
+        var rl=($('inv-role')||{}).value||'guest';
+        if(!em || em.indexOf('@')<1) return note3('సరైన ఇమెయిల్ ఇవ్వండి.');
+        addBtn.disabled=true; note3('జోడిస్తోంది…');
+        AUTH.sb.from('app_invites').upsert({email:em,role_key:rl},{onConflict:'email'})
+          .then(function(res){
+            addBtn.disabled=false;
+            if(res.error) return note3('లోపం: '+niceErr(res.error.message));
+            note3('జోడించబడింది ✓');
+            pageDashboard();
+          });
+      };
+      document.querySelectorAll('[data-uninvite]').forEach(function(b){
+        b.onclick=function(){
+          var em=b.getAttribute('data-uninvite'); note3('తొలగిస్తోంది…');
+          AUTH.sb.from('app_invites').delete().eq('email',em)
+            .then(function(res){ note3(res.error?('లోపం: '+res.error.message):'తొలగించబడింది ✓'); if(!res.error) pageDashboard(); });
+        };
+      });
+      document.querySelectorAll('[data-act]').forEach(function(b){
+        b.onclick=function(){ pageUserActivity(b.getAttribute('data-act'), b.getAttribute('data-who')); };
+      });
+      var rb=$('reset-usage');
+      if(rb) rb.onclick=function(){
+        rb.disabled=true; note2('సున్నా చేస్తోంది…');
+        AUTH.sb.rpc('app_reset_chat_used')
+          .then(function(res){
+            rb.disabled=false;
+            if(res.error) return note2('లోపం: '+niceErr(res.error.message));
+            note2('అందరి లెక్క సున్నా అయింది ✓');
+            CHAT_LIMIT.used=0; applyLimitState(); pageDashboard();
+          });
+      };
+      document.querySelectorAll('.dash select[data-limit]').forEach(function(sel){
+        sel.onchange=function(){
+          var v=sel.value; note2('సేవ్ అవుతోంది…');
+          AUTH.sb.from('app_users').update({chat_limit: v==='' ? null : Number(v)})
+            .eq('user_id', sel.getAttribute('data-limit'))
+            .then(function(res){
+              if(res.error) return note2('లోపం: '+niceErr(res.error.message));
+              note2('పరిమితి సేవ్ అయింది ✓');
+              if(AUTH.user && sel.getAttribute('data-limit')===AUTH.user.id){
+                CHAT_LIMIT.limit = v==='' ? null : Number(v);
+                applyLimitState();
+              }
+            });
+        };
+      });
+      document.querySelectorAll('.dash input[data-active]').forEach(function(cb){
+        cb.onchange=function(){
+          note2('సేవ్ అవుతోంది…');
+          AUTH.sb.from('app_users').update({is_active:cb.checked}).eq('user_id',cb.getAttribute('data-active'))
+            .then(function(res){ note2(res.error?('లోపం: '+niceErr(res.error.message)):'సేవ్ అయింది ✓'); });
+        };
+      });
+    });
+  }).catch(function(e){ openPage('డాష్‌బోర్డ్','<p style="color:#c0392b">లోపం: '+esc(String(e&&e.message||e).slice(0,200))+'</p>'); });
+}
+(function(){
+  /* The gate markup sits after this script in the document, so wait for the DOM
+     before looking for it — otherwise $('gate') is null and nothing is shown. */
+  function boot(){
+    const C=window.BALA_CONFIG||{};
+    const u=localStorage.getItem('bala_url')||C.supabaseUrl||PROJECT_URL;
+    const k=localStorage.getItem('bala_key')||C.supabaseAnonKey||'';
+    if(!(u&&k)){ connectScreen(u||'', k||'', 'Connection details were not found \u2014 enter the project URL and key to continue.'); return; }
+    CFG={url:u,key:k};
+    authBoot().then(function(ok){
+      if(ok){ initFs(); startChat(); applyPerms(); applyHome(); setHdrVar(); }
+      window.addEventListener('resize', setHdrVar);
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
+})();
+
+
+
+(function () {
+  const S = window.Converter;
+  let on = localStorage.getItem('bala_rts_on') !== '0';
+  let roman = '', rendered = '', busy = false;
+
+  function conv() {
+    if (!on) return roman;
+    try { return lekhini(roman); } catch (e) { return roman; }
+  }
+  function paint() {
+    document.querySelectorAll('#rtsbox').forEach(el => { el.checked = on; });
+    document.querySelectorAll('#rtswrap').forEach(el => {
+      el.style.color = on ? 'var(--accent)' : 'var(--ink-dim)';
+      el.style.fontWeight = on ? '600' : '400';
+    });
+  }
+  function redraw(q) {
+    if (!q) return;
+    busy = true;
+    rendered = conv();
+    q.value = rendered;
+    try { q.setSelectionRange(q.value.length, q.value.length); } catch (e) {}
+    busy = false;
+  }
+  document.addEventListener('input', e => {
+    if (busy || !e.target || e.target.id !== 'q' || !on) return;
+    const now = e.target.value;
+    if (now === rendered) return;
+    if (rendered.length > now.length && rendered.indexOf(now) === 0) {
+      roman = roman.slice(0, roman.length - (rendered.length - now.length));
+    } else if (now.length > rendered.length && now.indexOf(rendered) === 0) {
+      roman += now.slice(rendered.length);
+    } else {
+      roman = now;
+    }
+    redraw(e.target);
+  });
+  document.addEventListener('change', e => {
+    if (!e.target || e.target.id !== 'rtsbox') return;
+    on = e.target.checked;
+    localStorage.setItem('bala_rts_on', on ? '1' : '0');
+    const q = document.getElementById('q');
+    if (q && !on) { q.value = roman; } else { redraw(q); }
+    paint();
+    if (q) q.focus();
+  });
+  new MutationObserver(paint).observe(document.body, { childList: true, subtree: true });
+  paint();
+})();
+
+</script>
+<div id="gate" class="gate">
+  <div class="gate-card">
+    <img src="auchithyam-logo.png" alt="" class="gate-logo">
+    <h2>తెలుగు సంప్రదాయ వ్యాకరణ అధ్యయనం</h2>
+    <p>కొనసాగించుటకు Google ఖాతాతో ప్రవేశించండి.</p>
+    <button id="gate-google" class="gate-btn" type="button">Google తో ప్రవేశించండి</button>
+    <p id="gate-err" class="gate-err"></p>
+  </div>
+</div>
+</body>
+</html>
