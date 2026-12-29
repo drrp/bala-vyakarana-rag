@@ -662,7 +662,7 @@ label{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.
   <span class="sep">·</span>
   <span>© 2026</span>
   <span class="sep">·</span>
-  <span id="buildtag">build v100</span>
+  <span id="buildtag">build v101</span>
 </footer>
 
 <script>
@@ -1053,11 +1053,35 @@ async function send(override){
   try{
     const res=await fetch(CFG.url+FN,{method:'POST',
       headers:{'Content-Type':'application/json','Authorization':'Bearer '+CFG.key,'apikey':CFG.key},
-      body:JSON.stringify({messages:HISTORY, match_count:120, not_found:NOT_FOUND_TEMPLATE})});
-    const data=await res.json().catch(()=>({}));
+      body:JSON.stringify({messages:HISTORY, match_count:120, not_found:NOT_FOUND_TEMPLATE, stream:true})});
     if(res.status===401) throw new Error('401 Unauthorized — the key was rejected. Edge Functions only accept the legacy anon JWT key (starts with "eyJ…"), not the newer "sb_publishable_…" key. Get it from Supabase → Project Settings → API Keys → Legacy API keys, and paste that.');
-    if(!res.ok||data.error) throw new Error(data.error? (data.error+(data.detail?(' — '+data.detail):'')) : ('HTTP '+res.status));
-    const answer=data.answer||'(no answer)';
+    let answer='';
+    const ctype=res.headers.get('content-type')||'';
+    if(res.ok && ctype.indexOf('text/event-stream')>=0 && res.body){
+      const live=document.createElement('div'); live.className='bub';
+      live.innerHTML='<div class="md"></div>';
+      const liveMd=live.firstChild;
+      load.querySelector('.bub').replaceWith(live);
+      const rd=res.body.getReader(); const dec=new TextDecoder(); let buf='';
+      while(true){
+        const rr=await rd.read(); if(rr.done) break;
+        buf+=dec.decode(rr.value,{stream:true});
+        let k;
+        while((k=buf.indexOf('\n'))>=0){
+          const line=buf.slice(0,k).trim(); buf=buf.slice(k+1);
+          if(line.indexOf('data:')!==0) continue;
+          let o; try{ o=JSON.parse(line.slice(5).trim()); }catch(_){ continue; }
+          if(o.t){ answer+=o.t; liveMd.innerHTML=md(answer); }
+          if(o.final) answer=o.final;
+          if(o.error) throw new Error(o.error);
+        }
+      }
+    } else {
+      const data=await res.json().catch(()=>({}));
+      if(!res.ok||data.error) throw new Error(data.error? (data.error+(data.detail?(' — '+data.detail):'')) : ('HTTP '+res.status));
+      answer=data.answer||'(no answer)';
+    }
+    if(!answer) answer='(no answer)';
     HISTORY.push({role:'assistant', content:answer});
     load.remove();
     thread.appendChild(bubble('assistant',md(answer),{q:shown,a:answer}));
